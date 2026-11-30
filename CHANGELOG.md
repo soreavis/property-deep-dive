@@ -245,6 +245,22 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Vietnam's Housing Law passed, apartments only from 1 Jul 2027 ([#599](https://github.com/soreavis/property-deep-dive/pull/599)) — by @soreavis
 
+- fix(regwatch): Hungary's wealth tax adopted by parliament, not yet promulgated ([#604](https://github.com/soreavis/property-deep-dive/pull/604)) — by @soreavis
+
+- fix(regwatch): Greece's Law 5355/2026 enacts the 15% non-EU/EEA transfer tax ([#605](https://github.com/soreavis/property-deep-dive/pull/605)) — by @soreavis
+
+- fix(regwatch): TCMB cut Türkiye's policy rate to 36%, and other follow-ups ([#606](https://github.com/soreavis/property-deep-dive/pull/606)) — by @soreavis
+
+- fix(source-audit): Nigeria's stamp duty is a flat 1.5%, and other corrections ([#607](https://github.com/soreavis/property-deep-dive/pull/607)) — by @soreavis
+
+- fix(playbooks): Tier-A refresh of 11 playbooks, 450 refuted changes; re-date ES and UK ([#608](https://github.com/soreavis/property-deep-dive/pull/608)) — by @soreavis
+
+- fix(source-audit): Andorra's 6%/10% tax and €1M residency floor, and other corrections ([#609](https://github.com/soreavis/property-deep-dive/pull/609)) — by @soreavis
+
+- fix(regwatch): Ireland's short-let Bill has passed both Houses ([#610](https://github.com/soreavis/property-deep-dive/pull/610)) — by @soreavis
+
+- fix(regwatch): Budapest's District VIII has adopted its short-let caps ([#612](https://github.com/soreavis/property-deep-dive/pull/612)) — by @soreavis
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
