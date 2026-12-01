@@ -267,6 +267,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - chore(deps): bump pyyaml from 6.0.3 to 6.0.4 in /.github/requirements in the pip-minor-patch group across 1 directory ([#620](https://github.com/soreavis/property-deep-dive/pull/620)) — by @dependabot[bot]
 
+- chore(deps): bump pypdf from 6.21.4 to 7.2.0 ([#621](https://github.com/soreavis/property-deep-dive/pull/621)) — by @dependabot[bot]
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
