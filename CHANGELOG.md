@@ -263,6 +263,16 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Budapest's District VIII has adopted its short-let caps ([#612](https://github.com/soreavis/property-deep-dive/pull/612)) — by @soreavis
 
+- chore(deps): bump the actions-minor-patch group with 8 updates ([#619](https://github.com/soreavis/property-deep-dive/pull/619)) — by @dependabot[bot]
+
+- chore(deps): bump pyyaml from 6.0.3 to 6.0.4 in /.github/requirements in the pip-minor-patch group across 1 directory ([#620](https://github.com/soreavis/property-deep-dive/pull/620)) — by @dependabot[bot]
+
+- chore(deps): bump pypdf from 6.21.4 to 7.2.0 ([#621](https://github.com/soreavis/property-deep-dive/pull/621)) — by @dependabot[bot]
+
+- fix(ci): run the verifier and url-liveness tests on dependency bumps ([#622](https://github.com/soreavis/property-deep-dive/pull/622)) — by @soreavis
+
+- fix(regwatch): Hungary's wealth tax and Ireland's short-let Act are law ([#623](https://github.com/soreavis/property-deep-dive/pull/623)) — by @soreavis
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
