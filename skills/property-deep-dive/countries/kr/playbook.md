@@ -32,7 +32,7 @@ ISO2: `kr`. Status: ✅ Fully populated (researched 2026-05).
 - **국토교통부 실거래가 공개시스템 (RTMS — Real-estate Transaction Management System)** — mandatory disclosure of every contract price since 2006, residential apt; expanded to villa/officetel/single-family in stages
   - Portal: `https://rt.molit.go.kr/`
   - Granularity: 동 (dong) + 단지/번지 (apt complex / lot) + month + 전용면적 (exclusive area, 평형)
-  - Update cadence: contracts must be filed within 30 days; data appears 30–60 days post-contract
+  - Update cadence: a sale must be reported within 30 days of signing (2026-12-01 verified, source [찾기쉬운 생활법령 — 부동산거래 신고](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=649&ccfNo=4&cciNo=2&cnpClsNo=1)), so a deal can reach RTMS up to about a month after signing — est., from that filing window, so treat the latest month as incomplete
   - **Major transparency advantage** vs JP/EU: every transaction publicly visible by complex
 - **공시가격 (gongsi-gageok — Official Price)** — annual MOLIT/local-gov assessment, 1 January reference, published Q1
   - **공동주택 공시가격** (apartment): `https://www.realtyprice.kr/`
@@ -67,7 +67,7 @@ ISO2: `kr`. Status: ✅ Fully populated (researched 2026-05).
 | 인천 송도 (Songdo, Incheon) | ~₩7M–₩15M/m² | IFEZ free-zone effect |
 | 대구 수성구 | ~₩7M–₩14M/m² | "대구 강남" 학군 |
 | 세종특별자치시 | ~₩5M–₩10M/m² | 행정수도 효과 둔화 |
-| 제주특별자치도 | ~₩3M–₩8M/m² | 외국인 매수 제한 별도 검토 — 우도 designated a foreigner land-permit zone on 2026-08-20 (secondary) |
+| 제주특별자치도 | est. ~₩3M–₩8M/m² (calibration: HUG put the average Jeju new-build offering price (분양가) at 790만4000원 per m² of supply area over the 12 months to Feb 2025, secondary via [헤드라인제주](https://www.headlinejeju.co.kr/news/articleView.html?idxno=565229); no official resale average was read — verify at RTMS `https://rt.molit.go.kr/`) | 외국인 매수 제한 별도 검토 — 우도 designated a foreigner land-permit zone on 2026-08-20 (secondary) |
 | 지방 중소도시 평균 | ~₩2M–₩5M/m² | 지방 demographic decline 반영 |
 
 ⚠️ Korean convention is **₩/평** (1 평 = 3.3058 m²) for marketing; technical/legal docs use **₩/m²**. Conversion: ₩50M/평 ≈ ₩15.1M/m².
@@ -77,15 +77,15 @@ ISO2: `kr`. Status: ✅ Fully populated (researched 2026-05).
 1. Listing ₩/m² = listing price ÷ **전용면적 (jeonyong myeonjeok — exclusive/private area)** — NOT 공급면적 (gonggeup myeonjeok — supply area, includes proportional share of corridors/lobby) which Korean listings often headline
 2. **Trap**: 전용 vs 공급 vs 계약면적 — supply area is typically ~25–30 % larger than exclusive; quoted "32평" usually = 공급 105.8 m² ≈ 전용 84 m² for typical 국민주택 (national-standard housing)
 3. Compare to RTMS (last 6 months, same 단지 + same 평형 + same 동/층 if possible) — same-complex comps are unusually clean in KR vs other markets
-4. Cross-check 공시가격 (typically 60–80 % of market for apt; closer to 70 % post-2024 reform)
+4. Cross-check 공시가격 — MOLIT set the 2026 apartment 공시가격 at a 69 % 현실화율 (share of market value), the same as 2025, so 공시가격 ÷ 0.69 approximates MOLIT's own market-value estimate (2026 data, source [MOLIT via 정책브리핑 2026-04-29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156758976))
 5. **Trap**: 분양가 (bunyangga — pre-sale price for new builds) vs 시세 (sise — current market price) often diverges sharply post-입주 (move-in); 분양가상한제 (price cap) zones distort
-6. **Trap**: **로열층/로열동** (royal floor/building) — same complex same-area units vary 10–20 % by floor + view; check unit-level RTMS
-7. **Trap**: **재건축/재개발 (redevelopment)** premium baked into older 강남/목동/노원 complexes — the building's own valuation is partial; the redevelopment option value drives 30–50 % of price
+6. **Trap**: **로열층/로열동** (royal floor/building) — same complex same-area units can differ by est. 10–20 % by floor + view (rule of thumb, no official measure; calibrate on unit-level RTMS comps for the same 단지 + 평형)
+7. **Trap**: **재건축/재개발 (redevelopment)** premium baked into older 강남/목동/노원 complexes — the building's own valuation is partial; the redevelopment option value can drive est. 30–50 % of price (rule of thumb, no official measure; calibrate against the 조합's 분담금 projections and recent RTMS trades in comparable 재건축 단지)
 
 ### Trend Q4 2024 → Q1 2026
 
-- BOK base rate cut from 3.50 % (peak 2023) → 3.25 % Oct 2024 → 3.00 % Nov 2024 → 2.75 % Feb 2025 → 2.50 % May 2025 (BoK MPC) → held through 2026-Q1; mortgage rates following slowly ([BOK source](https://www.bok.or.kr/eng/main/main.do))
-- DSR (Debt Service Ratio) 40 % cap remains nationwide; **스트레스 DSR (stress DSR) 3단계** scheduled phasing — major LTV/DTI policy lever
+- BOK base rate cut from 3.50 % (peak 2023) → 3.25 % Oct 2024 → 3.00 % Nov 2024 → 2.75 % Feb 2025 → 2.50 % May 2025 (BoK MPC), held into mid-2026, then raised again: 2.75 % Jul 2026 → 3.00 % on 27 Aug 2026 → 3.25 % on 26 Nov 2026, citing inflation above target and household-debt and 수도권 house-price risks (2026-12-01 verified, source BoK statements via [KDI 2026-08-27](https://eiec.kdi.re.kr/policy/materialView.do?num=285862) + [KDI 2026-11-26](https://eiec.kdi.re.kr/policy/materialView.do?num=290206); July hike per [Hankyoreh21](https://h21.hani.co.kr/arti/economy/economy_general/59824.html), secondary; [BOK source](https://www.bok.or.kr/eng/main/main.do))
+- DSR (Debt Service Ratio) cap per borrower: 40 % at banks and 50 % at non-bank lenders (FSC rule in force since Jan 2022 — rates/figures may have changed since); **스트레스 DSR (stress DSR) 3단계** in force since 1 Jul 2025 adds a 1.50 % stress rate when sizing almost every household loan (not charged on the loan itself; 주담대 outside Seoul, Gyeonggi and Incheon kept 0.75 %, announced to run to end-2025 — check whether it still applies), raised to 3.0 % for 주담대 in 수도권 and 규제지역 by the 15 Oct 2025 measures (2026-12-01 verified, source [FSC 2025-05](https://www.fsc.go.kr/no010101/84617) + [정책브리핑 10·15 대책](https://www.korea.kr/news/policyNewsView.do?newsId=148950973) + [FSC 2021-10](https://www.fsc.go.kr/no010101/76740))
 - Seoul 25-ward apt prices: bull-flat through 2025; 강남3구 sustained mild gains; non-Seoul depopulation areas continuing decline
 - Jeonse market: post-2022 fraud crisis caused jeonse-to-월세 (monthly rent) shift; jeonse premium decay continues; HUG insurance cap (₩7B then reformed) remains buyer's verification gate
 
@@ -131,7 +131,7 @@ OSM `highway` class:
 
 ### Annual property tax — 재산세 (jaesanse — Property Tax)
 
-**Owner as of 1 June each year is liable.** Bills issued July (building share) + September (land share); paid in 2 instalments by July 31 and September 30 respectively (지방세법 § 114).
+**Owner as of 1 June each year is liable.** Housing (building + land taxed together): half the year's tax is due 16–31 July and half 16–30 September; a bill of ₩200K (20만원) or less may be collected in full in July. Non-housing buildings are billed in July and land in September (지방세법 § 114; due dates per the [Seoul city tax guide](https://news.seoul.go.kr/gov/archives/200106)).
 
 **Rates** ([Local Tax Act 지방세법 + 행정안전부 source](https://www.law.go.kr/법령/지방세법)):
 
@@ -141,11 +141,11 @@ OSM `highway` class:
 | | ₩60M–₩150M | ₩60K + 0.15 % on excess |
 | | ₩150M–₩300M | ₩195K + 0.25 % on excess |
 | | > ₩300M | ₩570K + 0.4 % on excess |
-| **별장 (villa/second home — designated)** | flat | 4.0 % (punitive) |
-| **나대지·별도합산토지** | progressive | 0.2 %–0.4 % |
+| **별장 (villa/second home)** | — | 4 % 중과 abolished by the 14 Mar 2023 지방세법 amendment ([law.go.kr](http://www.law.go.kr/LSW/lsRvsRsnListP.do?lsId=001649&chrClsCd=010102)); taxed as housing |
+| **나대지 (종합합산) · 별도합산토지** | progressive | 0.2 %–0.5 % (종합합산, e.g. bare land) / 0.2 %–0.4 % (별도합산) |
 | **분리과세토지 (separate-tax land)** | flat | 0.07 %–4.0 % depending on use |
 
-- **과세표준** = 공시가격 × **공정시장가액비율 (fair market value ratio)** — currently **45 %** for primary residence ≤₩900M; **60 %** for higher-value/multi-home owners (lowered from 60 % in 2022 reform; reverts gradually)
+- **과세표준** = 공시가격 × **공정시장가액비율 (fair market value ratio)** — **60 %** standard (multi-home owners, corporations); a 1세대 1주택 gets **43 %** (공시가격 ≤₩300M), **44 %** (₩300M–₩600M) or **45 %** (over ₩600M), a special ratio kept again for 2026 ([NTS](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7739&mi=2357); bands per [Hankyoreh 2026-04-21](https://www.hani.co.kr/arti/area/capital/1255212.html), secondary). Separately, a 1세대 1주택 with 시가표준액 ≤₩900M pays 특례세율 0.05 %p below the housing rates above
 - **도시지역분 (urban-area surcharge)**: **0.14 %** of 과세표준 in 도시지역 (urban planning zones)
 - **지방교육세 (local education tax)**: **20 %** of 재산세 액 (i.e., property tax × 1.20 effectively)
 
@@ -163,75 +163,75 @@ Federal-level wealth tax on aggregate residential property value above threshold
 
 - Multi-home punitive rates were cut materially in 2023 reform (Yoon administration); had peaked at 6 % under previous regime
 - **공정시장가액비율 (종부세)**: 과세표준 = (aggregate 공시가격 − deduction) × **60 %** for all holders, 1세대1주택 included (NTS; 45 % is the 재산세 single-home ratio, not the 종부세 one)
-- 1세대 1주택 long-term-holding deduction: up to 80 % off 종부세 액 if held + occupied 15 + years and aged 70+
+- 1세대 1주택 세액공제 (combined cap 80 %): by age — 60+ 20 %, 65+ 30 %, 70+ 40 % — plus by holding period (not occupation) — 5+ years 20 %, 10+ 40 %, 15+ 50 %; e.g. aged 70+ with 10+ years' holding reaches the cap (40 % + 40 % = 80 %)
 - **Foreigners**: subject to 종부세 same as residents on Korea-situs property
 - **PROPOSED — 2026 세제개편안 (bill, NOT law; announced 3 Aug 2026, Cabinet-revised 1 Sep 2026, kept in committee alternative 2223417 adopted 30 Nov 2026 and automatically referred to the 1 Dec plenary, not passed as of 1 Dec 2026 per [likms](https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_598BE529D2F245D490503A877AB907))**: house-value rate schedule replacing the house-count schedule from 2028; the 1세대1주택 holding-period 세액공제 becomes a residence-period credit (5+ years); 공정시장가액비율 60 % → 70 % in 2027, then from 2028 80 % for 3+ homes and other 조정대상지역 multi-home holders (70 % for 1세대1주택 and 1–2 homes outside the capital region); deductions — resident single home ₩1.2B → ₩1.4B, non-resident single home stays ₩1.2B, non-resident joint-owner couples ₩900M → ₩600M each, other holdings ₩900M → ₩400M + ₩500M × resident-home share; tax-burden cap stays 150 % ([재정경제부 2026 세제개편안](https://www.moef.go.kr/nw/mosfnw/detailInfograpView.do?searchNttId1=MOSF_000000000078819&menuNo=4040500) + [Newspim 2026-09-01](https://www.newspim.com/news/view/20260901001132), secondary). Re-check after the National Assembly budget-bill vote (revisit 2026-12-10).
 
 ### Capital Gains Tax — 양도소득세 (yangdosodeukse)
 
-Rates depend on holding period + property count + zone classification ([NTS source](https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?mi=11195&cntntsId=8315main.do), 소득세법 § 104):
+Rates depend on holding period + property count + zone classification ([NTS 양도소득세 세율](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2312&cntntsId=7711), 소득세법 § 104; current law as of 1 Dec 2026):
 
 | Scenario | Rate |
 |---|---|
 | **1세대 1주택, 2-yr+ resident holding, sale price ≤ ₩1.2B** | **Exempt** |
 | **1세대 1주택, 2-yr+ holding, sale price > ₩1.2B** | progressive 6–45 % on gain *above* ₩1.2B-equivalent base, with 장기보유특별공제 (long-term holding deduction) up to 80 % at 10 yrs; PROPOSED (2026 세제개편안): becomes a residence-based deduction (8 %/yr, max 80 %, from 2029) |
 | **General progressive (long-term, > 2 yrs)** | **6 %–45 %** national + 10 % local surcharge ≈ effective 6.6 %–49.5 % |
-| **Short-term: < 1 year holding** | **70 %** national |
-| **Short-term: 1–2 years** | **60 %** national |
+| **Short-term: < 1 year holding** | **70 %** national (housing; 50 % for other land and buildings) |
+| **Short-term: 1–2 years** | **60 %** national (housing; 40 % for other land and buildings) |
 | **다주택자 조정대상지역 2주택** | base + **20 %p** surcharge, no 장기보유특별공제 — **applies again since 10 May 2026** (suspension lapsed); PROPOSED: +5 %p (2027) / +10 %p (2028) for homes held 2+ yrs, back to +20 %p from 2029 |
 | **다주택자 조정대상지역 3주택+** | base + **30 %p** surcharge — **applies again since 10 May 2026**; PROPOSED: +10 %p (2027) / +15 %p (2028) for homes held 2+ yrs, back to +30 %p from 2029 |
 | **비사업용토지 (non-business land)** | base + 10 %p |
 
-- **장기보유특별공제 (long-term holding deduction)**: 6 %/yr from year 3 (max 30 % for non-residence) or 4 %/yr × 2 (max 80 % for owner-occupied 1세대 1주택); PROPOSED (2026 세제개편안): residence-based deduction for homes (1주택 8 %/yr, max 80 %, from 2029; per Samil PwC, secondary, capped at ₩2B in 2028 and ₩1B from 2029)
-- **양도세 multi-home surcharge moratorium EXPIRED 2026-05-09 without renewal** (Lee Jae-myung administration let it lapse). Multi-home owners selling **from 10 May 2026** face surcharges again, effective rate up to **82.5 %** (including local income surtax). (2026-05-27 verified, source [Seoul Economic Daily 2026-05-01](https://en.sedaily.com/finance/2026/05/01/koreas-capital-gains-tax-hike-on-multi-home-owners-returns) + [2026-05-09](https://en.sedaily.com/finance/2026/05/09/people-power-party-slams-end-of-multi-home-owner-tax)). Verify any one-off extensions at NTS pre-transaction. **PROPOSED (2026 세제개편안; kept in committee alternative 2223414 adopted 30 Nov 2026 and automatically referred to the 1 Dec plenary, not passed as of 1 Dec 2026 per [likms](https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_947B313C51A749D7A6E736ABB483DD))**: surcharge cut for 조정대상지역 homes held 2+ years on sales from 1 Jan 2027 — 2 homes +5 %p (2027) / +10 %p (2028), 3+ homes +10 %p / +15 %p, reverting to +20 / +30 %p from 2029; surcharge-paid sales from 10 May 2026 to be resettled at the 2027 rates at the 2027 interim or May 2027 final filing; 양도세 basic deduction ₩2.5M → ₩25M for a single home of 10+ years' residence sold for ₩3B or less ([재정경제부](https://www.moef.go.kr/nw/mosfnw/detailInfograpView.do?searchNttId1=MOSF_000000000078819&menuNo=4040500); [Samil PwC 2026-08-03](https://www.pwc.com/kr/ko/insights/tax-news-flash/samilpwc_tax-news-flash_260803_kr.pdf), secondary). **IN FORCE since 1 Oct 2026** (시행령 amendments adopted by the Cabinet 29 Sep 2026 — verify the decree text at law.go.kr): the 조정대상지역 일시적 2주택 window for 양도세 and 종부세 single-home relief is 2 years, not 3 (homes acquired, or contracted with a deposit paid, by 3 Aug 2026 keep 3 years); the surcharge exclusion for registered-rental apartments in 조정대상지역 applies only to sales by 31 Dec 2027 (later where the mandatory rental term or a redevelopment is still running).
+- **장기보유특별공제 (long-term holding deduction)**: 6 % after 3 years' holding, rising 2 %p a year to 30 % at 15+ years; for a 1세대 1주택 with 2+ years' residence, 4 %/yr of holding (max 40 %) + 4 %/yr of residence (max 40 %), up to 80 % ([NTS](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2311&cntntsId=7709)); PROPOSED (2026 세제개편안): residence-based deduction for homes (1주택 8 %/yr, max 80 %, from 2029; per Samil PwC, secondary, capped at ₩2B in 2028 and ₩1B from 2029)
+- **양도세 multi-home surcharge moratorium EXPIRED 2026-05-09 without renewal** (Lee Jae-myung administration let it lapse). Multi-home owners selling **from 10 May 2026** face surcharges again, effective rate up to **82.5 %** (including local income surtax). (2026-12-01 verified: NTS applies the base rate to 2+-year-held 조정대상지역 homes only for sales from 10 May 2022 to 9 May 2026 — [NTS 양도소득세 세율](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2312&cntntsId=7711); 82.5 % = (45 % top rate + 30 %p) × 1.1 with local income tax, computed; lapse context per [Seoul Economic Daily 2026-05-09](https://en.sedaily.com/finance/2026/05/09/people-power-party-slams-end-of-multi-home-owner-tax), secondary). Verify any one-off extensions at NTS pre-transaction. **PROPOSED (2026 세제개편안; kept in committee alternative 2223414 adopted 30 Nov 2026 and automatically referred to the 1 Dec plenary, not passed as of 1 Dec 2026 per [likms](https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_947B313C51A749D7A6E736ABB483DD))**: surcharge cut for 조정대상지역 homes held 2+ years on sales from 1 Jan 2027 — 2 homes +5 %p (2027) / +10 %p (2028), 3+ homes +10 %p / +15 %p, reverting to +20 / +30 %p from 2029; surcharge-paid sales from 10 May 2026 to be resettled at the 2027 rates at the 2027 interim or May 2027 final filing; 양도세 basic deduction ₩2.5M → ₩25M for a single home of 10+ years' residence sold for ₩3B or less ([재정경제부](https://www.moef.go.kr/nw/mosfnw/detailInfograpView.do?searchNttId1=MOSF_000000000078819&menuNo=4040500); [Samil PwC 2026-08-03](https://www.pwc.com/kr/ko/insights/tax-news-flash/samilpwc_tax-news-flash_260803_kr.pdf), secondary). **IN FORCE since 1 Oct 2026** (시행령 amendments adopted by the Cabinet 29 Sep 2026 — verify the decree text at law.go.kr): the 조정대상지역 일시적 2주택 window for 양도세 and 종부세 single-home relief is 2 years, not 3 (homes acquired, or contracted with a deposit paid, by 3 Aug 2026 keep 3 years); the surcharge exclusion for registered-rental apartments in 조정대상지역 applies only to sales by 31 Dec 2027 (later where the mandatory rental term or a redevelopment is still running).
 
 ### Acquisition Tax — 취득세 (chwideukse)
 
-Local tax (지방세) levied at contract / acquisition; paid within 60 days to 시·군·구 (지방세법 § 11-12):
+Local tax (지방세) due on acquisition — for a purchase, the actual balance-payment (잔금) date; filed and paid to the 시·군·구 within 60 days, or by registration if that comes first (rates: 지방세법 § 11 and § 13-2; [Seoul city tax guide](https://news.seoul.go.kr/gov/archives/200082)):
 
 | Property + buyer status | Rate |
 |---|---|
 | **주택, 1세대 1주택, sale price ≤ ₩600M** | **1.0 %** |
 | **주택, ₩600M–₩900M sliding** | **1.0 %–3.0 %** linear (formula: rate = (price/₩100M × 2/3 − 3) %) |
 | **주택, > ₩900M** | **3.0 %** |
-| **2주택 (조정대상지역)** | **8.0 %** (was 8 %, reduced 2024 to 1–3 % per non-조정 location) |
+| **2주택 (조정대상지역)** | **8.0 %** (일시적 2주택 excepted; a 2nd home outside 조정대상지역 pays the standard 1–3 %, a 3rd home there 8 %) |
 | **3주택+ (조정대상지역) OR 4주택+ anywhere** | **12.0 %** punitive |
 | **법인 (corporate buyer) of housing** | **12.0 %** flat |
 | **상가 / 토지** | **4.0 %** |
 | **농지 (farmland)** | **3.0 %** |
 
 - **농어촌특별세 (rural special tax)**: 0.2 % surcharge on housing acquisitions
-- **지방교육세 (local education tax)**: 0.4 % surcharge (or 0.1 % if reduced rate)
+- **지방교육세 (local education tax)**: housing bought at 1–3 %: 취득세 rate × 50 % × 20 % = 0.1–0.3 % of price; other property: (취득세 rate − 2 %) × 20 % = 0.4 % at the 4 % rate (지방세법 § 151)
 - **인지세 (stamp duty)** on contract: **₩150K–₩350K** flat by price band (over ₩1B = ₩350K)
 - **국민주택채권 (national housing bonds)** — buyer must purchase + immediately resell at market discount: effective cost ≈ 0.2–1.0 % of price depending on 시가표준액
 
-⚠️ Multi-home **8 %/12 % surcharge regime is the single largest fiscal lever** in KR property. **Status (2026-10-21 verified)**: 조정대상지역 + 투기과열지구 **re-EXPANDED 2025-10-15** to all 25 Seoul wards + 12 Gyeonggi areas, and from **1 Jul 2026** also 화성 동탄구, 용인 기흥구 and 구리시 — now **25 Seoul wards + 15 Gyeonggi areas** ([ChosunBiz 2026-10-13](https://biz.chosun.com/real_estate/real_estate_general/2026/10/13/Y6ETWIARNZD3FDP3FLQLHL7D4Q), secondary). **토지거래허가구역 — two overlapping layers, both expiring 31 Dec 2026**: (1) MOLIT zone (국토교통부공고 제2025-1219호, 15 Oct 2025; in force 20 Oct 2025 – 31 Dec 2026) — all 25 Seoul wards + 12 Gyeonggi areas (과천·광명·의왕·하남, 성남 분당·수정·중원, 수원 영통·장안·팔달, 안양 동안, 용인 수지), apartments and 연립·다세대 in complexes with at least one apartment block; (2) Seoul zone (서울특별시공고 제2025-2774호; 1 Oct 2025 – 31 Dec 2026) — apartments in 강남·서초·송파·용산 (source [korea.kr policy news 148950973](https://www.korea.kr/news/policyNewsView.do?newsId=148950973)). 경기도 added 화성 동탄구, 용인 기흥구 and 구리시 (apartments, 170.5 km²) from 5 Jul 2026 to 31 Dec 2027. A permitted buyer must in principle live in the home for 2 years and may not let it in that period (secondary). As of 20 Oct 2026 MOLIT had not decided on re-designation after 31 Dec 2026 (the Minister told the 7 Oct 2026 국정감사 there is some demand — [Yonhap](https://www.yna.co.kr/view/AKR20261007087651003), secondary). Foreign buyers also face the separate foreigner-only zone to 25 Aug 2027 (see Foreign-buyer regime above). Earlier "narrowed to 강남3구+용산" framing was Yoon-era and is now outdated. Verify current zone list via NTS at transaction time.
+⚠️ Multi-home **8 %/12 % surcharge regime is the single largest fiscal lever** in KR property. **Status (2026-12-01 verified)**: 조정대상지역 + 투기과열지구 **re-EXPANDED 2025-10-15** to all 25 Seoul wards + 12 Gyeonggi areas, and from **1 Jul 2026** also 화성 동탄구, 용인 기흥구 and 구리시 — now **25 Seoul wards + 15 Gyeonggi areas** ([ChosunBiz 2026-10-13](https://biz.chosun.com/real_estate/real_estate_general/2026/10/13/Y6ETWIARNZD3FDP3FLQLHL7D4Q), secondary). **토지거래허가구역 — two overlapping layers, both expiring 31 Dec 2026**: (1) MOLIT zone (국토교통부공고 제2025-1219호, 15 Oct 2025; in force 20 Oct 2025 – 31 Dec 2026) — all 25 Seoul wards + 12 Gyeonggi areas (과천·광명·의왕·하남, 성남 분당·수정·중원, 수원 영통·장안·팔달, 안양 동안, 용인 수지), apartments and 연립·다세대 in complexes with at least one apartment block; (2) Seoul zone (서울특별시공고 제2025-2774호; 1 Oct 2025 – 31 Dec 2026) — apartments in 강남·서초·송파·용산 (source [korea.kr policy news 148950973](https://www.korea.kr/news/policyNewsView.do?newsId=148950973)). 경기도 added 화성 동탄구, 용인 기흥구 and 구리시 (apartments, 170.5 km²) from 5 Jul 2026 to 31 Dec 2027. A permitted buyer must in principle live in the home for 2 years and may not let it in that period (secondary). As of 20 Oct 2026 MOLIT had not decided on re-designation after 31 Dec 2026 (the Minister told the 7 Oct 2026 국정감사 there is some demand — [Yonhap](https://www.yna.co.kr/view/AKR20261007087651003), secondary). Foreign buyers also face the separate foreigner-only zone to 25 Aug 2027 (see Foreign-buyer regime above). Earlier "narrowed to 강남3구+용산" framing was Yoon-era and is now outdated. Verify current zone list via NTS at transaction time.
 
 ### Example calculations (worked, transparent inputs)
 
-**Example A: ₩1.5B (15억원) 84 m² apt in 강남구, single-home owner-occupier, 공시가격 ₩1.05B (70 % of market)**
+**Example A: ₩1.5B (15억원) 84 m² apt in 강남구, single-home owner-occupier, 공시가격 ₩1.05B (70 % of market, close to the 69 % average 현실화율 MOLIT applied to 2026 공동주택 공시가격 — [korea.kr](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156758976); a given flat can differ)**
 
-- **취득세** (1세대 1주택 > ₩900M): ₩1.5B × 3 % = **₩45M** + 농특세 0.2 % ₩3M + 교육세 0.4 % ₩6M = **~₩54M one-time**
+- **취득세** (1세대 1주택 > ₩900M): ₩1.5B × 3 % = **₩45M** + 지방교육세 0.3 % (3 % × 50 % × 20 %) ₩4.5M + 농특세 ₩0 (84 m² is within the 85 m² exemption) = **~₩49.5M one-time**
 - **재산세 + 도시지역분 + 교육세** (annual, 과세표준 = ₩1.05B × 45 % = ₩472.5M):
   - 재산세: ₩570K + 0.4 % × (₩472.5M − ₩300M) = ₩570K + ₩690K = **₩1.26M**
   - 도시지역분: ₩472.5M × 0.14 % = **₩661K**
   - 지방교육세: ₩1.26M × 20 % = **₩252K**
   - Subtotal: **~₩2.17M/yr**
 - **종합부동산세** (1세대 1주택, exemption ₩1.2B, 공시 ₩1.05B): under threshold → **₩0**
-- **Total Y1 transaction**: ~₩54M; **Annual recurring**: ~₩2.17M (~€1,400)
+- **Total Y1 transaction**: ~₩49.5M; **Annual recurring**: ~₩2.17M (~€1,500 at the ECB reference rate of ₩1,447.85/€ on 1 Dec 2026)
 
 **Example B: ₩2.5B (25억원) 강남 apt, multi-home owner (2nd home, 강남구 = 조정대상지역)**
 
 - **취득세** (조정 2주택, 8 % regime if active): ₩2.5B × 8 % = **₩200M** one-time
-- **재산세** (공시 ₩1.75B × 60 % multi-home ratio = 과세표준 ₩1.05B): ₩570K + 0.4 % × ₩750M = **~₩3.57M/yr** + surcharges → **~₩4.6M/yr**
-- **종부세** (multi-home, 공시 over ₩900M threshold; (₩1.75B − ₩900M) × 60 % = 과세표준 ₩510M; 0.5 % to ₩300M then 0.7 % to ₩600M — 종부세법 art. 9(1)1, [law.go.kr](https://www.law.go.kr/법령/종합부동산세법), re-checked 2026-10-23): ₩1.5M + ₩210M × 0.7 % = **~₩2.97M/yr** before the art. 9(3) 재산세-overlap credit and other credits (current law; the PROPOSED 2026 세제개편안 would change the deduction and the 60 % ratio from 2027 — recompute on passage)
-- **Total Y1 transaction**: ~₩200M; **Annual recurring**: ~₩7.6M+ (₩4.6M 재산세 incl. surcharges + ₩2.97M 종부세; ~€4,900 est. at the ~₩1,550/€ implied in Example A)
+- **재산세** (공시 ₩1.75B × 60 % multi-home ratio = 과세표준 ₩1.05B): ₩570K + 0.4 % × ₩750M = **~₩3.57M/yr** + 도시지역분 ₩1.05B × 0.14 % = ₩1.47M + 지방교육세 ₩3.57M × 20 % = ₩714K → **~₩5.75M/yr**
+- **종부세** (multi-home, counting this home only — 종부세 adds up the 공시가격 of every home held; (₩1.75B − ₩900M) × 60 % = 과세표준 ₩510M; 0.5 % to ₩300M then 0.7 % to ₩600M — 종부세법 art. 9(1)1, [law.go.kr](https://www.law.go.kr/법령/종합부동산세법); deduction, ratio and rates per [NTS](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7739&mi=2357), 2026 data): ₩1.5M + ₩210M × 0.7 % = **~₩2.97M/yr** before the art. 9(3) 재산세-overlap credit and other credits (current law; the PROPOSED 2026 세제개편안 would change the deduction and the 60 % ratio from 2027 — recompute on passage)
+- **Total Y1 transaction**: ~₩200M; **Annual recurring**: ~₩8.7M+ (₩5.75M 재산세 incl. surcharges + ₩2.97M 종부세; ~€6,000 at the ECB reference rate of ₩1,447.85/€ on 1 Dec 2026)
 
 ⚠️ Examples illustrative; final numbers depend on 공시가격 (annual MOLIT release), exact 조정대상지역 status, household composition, and active deductions. Numbers cross-checked against NTS calculation flowchart but TAX FILING REQUIRES CPA (세무사) for non-residents.
 
 ### Inheritance Tax — 상속세 + Gift Tax — 증여세
 
-Progressive **10 %–50 %** on aggregate inheritance value above ₩1B–₩5B+ thresholds depending on heir relationship; among the world's higher inheritance regimes ([NTS source](https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?mi=11195&cntntsId=8315main.do)):
+Progressive **10 %–50 %** on the taxable estate after deductions — the larger of 기초공제 + other personal deductions or the ₩500M 일괄공제, plus the spouse deduction (배우자공제) and others; among the world's higher inheritance regimes ([NTS 상속세 세액계산흐름도](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2326&cntntsId=7720), current law as of 1 Dec 2026):
 
 | Bracket | Rate |
 |---|---|
@@ -243,7 +243,7 @@ Progressive **10 %–50 %** on aggregate inheritance value above ₩1B–₩5B+ 
 
 - **일괄공제** (lump-sum exemption): ₩500M; 배우자공제 spouse exemption up to ₩3B
 - **Non-resident heir of Korea-situs real estate**: taxable on KR property value regardless of residency; no spouse exemption if non-resident
-- 2025 government proposed cutting top rate to 40 % + restructuring brackets — **National Assembly reportedly passed 2025-12-02** ⚠️ effective date + final bracket math NOT YET PRIMARY-VERIFIED; bracket table above still reflects pre-amendment 10–50 % regime — verify at [NTS 상속세 안내](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2273&cntntsId=7708) before relying on for inheritance planning (2026-05-27 stale-marker)
+- A government proposal to cut the top rate to 40 % and restructure brackets is **not in force**: NTS still lists the 10 %–50 % schedule above (checked 1 Dec 2026); an earlier report that it passed on 2025-12-02 is not borne out — verify at [NTS 상속세 안내](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2273&cntntsId=7708) before relying on for inheritance planning (2026-05-27 stale-marker)
 - **2025–2026 reform proposal**: 유산취득세 (acquisition-by-heir) regime under discussion to replace 유산세 (estate-level) regime — would lower effective rate
 
 ### Future risk
@@ -263,7 +263,7 @@ Korea's rental market is bifurcated:
 
 | System | Mechanism | Tenant cash flow |
 |---|---|---|
-| **전세 (jeonse)** | Lump-sum deposit, typically **50–80 % of property value**, refundable in full at end of 2-yr term; landlord earns by reinvesting deposit | Zero monthly rent; capital lockup |
+| **전세 (jeonse)** | Lump-sum deposit, typically est. **50–80 % of property value** for apartments (rule of thumb; officetels run higher — REB put the national officetel 전세가율 at 86.46 % in Q3 2026, secondary via [Chosun Biz](https://biz.chosun.com/real_estate/real_estate_general/2026/10/15/SNIFPHRU4NADJJGRUSTAS4PMX4)), refundable in full at end of 2-yr term; landlord earns by reinvesting deposit | Zero monthly rent; capital lockup |
 | **월세 (wolse)** | Smaller deposit (~₩10M–₩100M) + monthly rent | Closer to global rental norm |
 | **반전세 / 보증부월세** | Hybrid: medium deposit + reduced monthly | Common post-2022 jeonse decline |
 
@@ -272,31 +272,31 @@ Korea's rental market is bifurcated:
 - **주택임대차보호법 (Housing Lease Protection Act)** — tenant protection statute; 2-yr default term + **계약갱신청구권 (1× renewal right)** for additional 2 yrs (effective 2020-07-31, "임대차 2법")
 - **전월세상한제** — rent/jeonse increase capped at **5 %** at renewal (within renewal-right window)
 - **확정일자 + 전입신고** — date-confirmation stamp at 주민센터 + resident registration creates **우선변제권** (priority claim) at landlord default; CRITICAL step
-- **전세권 등기 (jeonse-right registration)** at 등기소 — stronger than 확정일자, makes jeonse a registered encumbrance on title; ~0.2 % registration tax cost; **highly recommended for foreign tenants**
+- **전세권 등기 (jeonse-right registration)** at 등기소 — stronger than 확정일자, makes jeonse a registered encumbrance on title; cost: 등록면허세 of 0.2 % of the deposit plus 지방교육세 of 20/100 of that tax (computed: 0.2 % × 1.2 = 0.24 % of the deposit, before the court filing fee) (2026-12-01 verified, source [찾기쉬운 생활법령 — 전세권 설정등기](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=566&ccfNo=5&cciNo=2&cnpClsNo=2)); **highly recommended for foreign tenants**
 
 ### Jeonse fraud crisis (2022–2024) — 전세사기
 
 - Mass landlord defaults during 2022 rate-hike cycle; over 25,000+ identified victims as of 2024 ([MOLIT victim count](https://www.molit.go.kr/USR/policyData/m_34681/dtl.jsp?id=4694))
 - Pattern: speculative landlord buys property with jeonse deposit ≈ purchase price; market dips → landlord can't refund + can't sell at original price
-- **Special Act for Jeonse Fraud Victims** (2023-06-01) provides relief: government acquires victim claims; extended 2024 + 2025 with broader eligibility
+- **Special Act for Jeonse Fraud Victims** (2023-06-01) provides housing, financing and auction/public-sale relief to recognised victims; its validity was extended to 31 May 2027 (apply for victim status before then; tenants whose first lease was signed on or after 1 Jun 2025 are excluded), and since 13 Nov 2026 a 최소보장제 tops recovery up to at least one third of the deposit, paid via LH (2026-12-01 verified, source [정책브리핑 2025 extension](https://www.korea.kr/news/policyNewsView.do?newsId=148942753&call_from=openData) + [정책브리핑 2026-11-09](https://www.korea.kr/news/policyNewsView.do?newsId=148975298))
 - **Verification flow before signing jeonse**:
   1. **등기부등본** at IROS — check 근저당권 (mortgage) sum + 전세권 + 임차권 records on Section 을구
-  2. Compute **깡통전세 risk**: jeonse deposit + outstanding mortgages > 70 % of market price = HIGH RISK
-  3. **HUG 전세보증보험 (Housing & Urban Guarantee Corp jeonse-return insurance)** application — 2024 reform: insurable only if (mortgage + jeonse) ≤ **126 % of 공시가격** ([HUG source](https://www.khug.or.kr/))
+  2. Compute **깡통전세 risk**: jeonse deposit + outstanding mortgages > est. 70 % of market price = HIGH RISK (rule of thumb, not a legal threshold; check it against the HUG guarantee limit in step 3)
+  3. **HUG 전세보증보험 (Housing & Urban Guarantee Corp jeonse-return insurance)** application — 2024 reform: insurable only if (mortgage + jeonse) ≤ **126 % of 공시가격** (2023–2024 rule; could not be read for verification on 2026-12-01 — verify at [HUG](https://www.khug.or.kr/) — rates/figures may have changed since)
   4. **국세 완납증명 + 지방세 완납증명** — landlord tax clearance certs (delinquent taxes can supersede tenant claim)
 
 ### Yields (Q1 2026, gross, residential apt typical)
 
-> **est. ranges** — bands below are estimates from 월세 보증금→rent conversion at 전월세전환율 (no single REB/KB headline figure covers all these segments); verify per complex via RTMS 실거래가 + 임대 listings.
+> **est. ranges** — bands below are estimates from 월세 보증금→rent conversion at 전월세전환율 (no single REB/KB headline figure covers all these segments); verify per complex via RTMS 실거래가 + 임대 listings. Calibration: REB's Q3 2026 officetel survey put the national officetel 투자수익률 at 5.90 % and its 전월세전환율 at 6.56 % (secondary via [Chosun Biz 2026-10-15](https://biz.chosun.com/real_estate/real_estate_general/2026/10/15/SNIFPHRU4NADJJGRUSTAS4PMX4)).
 
-- **서울 강남3구 (Gangnam/Seocho/Songpa)**: gross yield ~2.0–3.0 % (월세 base; jeonse-only converts to ~0 yield by definition — capital gain play)
-- **서울 외곽구 (outer Seoul wards)**: ~2.5–4.0 %
-- **광역시 도심 (metro city centers)**: ~4.0–5.5 %
-- **지방 중소도시 (regional)**: ~5.0–8.0 %
-- **오피스텔 (officetel — mixed-use)**: typically ~4.5–7.0 % but higher vacancy + faster depreciation
-- **상가 (commercial)**: ~5–9 % gross; legal vacancy + tenant-default risk material
+- **서울 강남3구 (Gangnam/Seocho/Songpa)**: gross yield est. ~2.0–3.0 % (월세 base; jeonse-only converts to ~0 yield by definition — capital gain play)
+- **서울 외곽구 (outer Seoul wards)**: est. ~2.5–4.0 %
+- **광역시 도심 (metro city centers)**: est. ~4.0–5.5 %
+- **지방 중소도시 (regional)**: est. ~5.0–8.0 %
+- **오피스텔 (officetel — mixed-use)**: typically est. ~4.5–7.0 % (REB's Q3 2026 national officetel yield was 5.90 %, secondary via [Chosun Biz](https://biz.chosun.com/real_estate/real_estate_general/2026/10/15/SNIFPHRU4NADJJGRUSTAS4PMX4)) but higher vacancy + faster depreciation
+- **상가 (commercial)**: est. ~5–9 % gross (rule of thumb; calibration: REB's Q3 2026 survey put the quarterly 소득수익률 (net income return) at 0.58 % for 중대형 상가, 0.53 % for 소규모 상가 and 0.84 % for 집합 상가 (computed: 0.58 × 4 = 2.32, 0.53 × 4 = 2.12, 0.84 × 4 = 3.36 % a year), with 중대형 vacancy at 14.7 %, secondary via [뉴시티데일리](https://www.newcitydaily.com/news/articleView.html?idxno=637); net income runs well below this gross band); legal vacancy + tenant-default risk material
 
-⚠️ Yield calc is non-trivial in KR: need to convert jeonse-only or 반전세 to "rent equivalent" — convention is **전월세전환율 (jeonse-to-rent conversion rate)** capped at **BoK rate + 2 %p OR 5 %, whichever is lower** under 임대차보호법; market actual is often 3–5 %.
+⚠️ Yield calc is non-trivial in KR: need to convert jeonse-only or 반전세 to "rent equivalent" — convention is **전월세전환율 (jeonse-to-rent conversion rate)** capped at **BoK base rate + 2 %p or 10 %, whichever is lower** under 주택임대차보호법 art. 7-2; with the base rate at 3.25 % since 26 Nov 2026 the cap is 5.25 % (computed: 3.25 + 2 = 5.25) (2026-12-01 verified, source [찾기쉬운 생활법령](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=629&ccfNo=4&cciNo=1&cnpClsNo=2) + [KDI 2026-11-26](https://eiec.kdi.re.kr/policy/materialView.do?num=290206)). Officetel market rates sit above it — REB's national officetel 전월세전환율 was 6.56 % in Q3 2026 (secondary via [Chosun Biz](https://biz.chosun.com/real_estate/real_estate_general/2026/10/15/SNIFPHRU4NADJJGRUSTAS4PMX4)).
 
 ### Short-term rentals (Airbnb-style) — heavily restricted
 
@@ -304,7 +304,7 @@ Korea's rental market is bifurcated:
 
 | Regime | Statute | Permitted area | Notes |
 |---|---|---|---|
-| **외국인관광 도시민박업** (Foreign-Tourist Urban B&B, "도시민박") | 관광진흥법 § 4 + 시행령 | Owner-occupied dwelling, **Korean nationals as guests prohibited — foreigners only** | Must be owner's primary residence; ≤ 230 m²; permit at 시·군·구 청 관광과 |
+| **외국인관광 도시민박업** (Foreign-Tourist Urban B&B, "도시민박") | 관광진흥법 § 4 + 시행령 § 2(1)3바 | Home the operator lives in (단독·다가구 or 아파트·연립·다세대) in a 도시지역, **foreign tourists only — Korean guests not allowed** (sole exception: a 마을기업 under a 도시재생 plan) | The rule is residence, not ownership ("자신이 거주하고 있는 주택"); floor area under 230 m²; registration with the 시·군·구 (2026-12-01 verified, source [찾기쉬운 생활법령 — 민박](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=534&ccfNo=1&cciNo=3&cnpClsNo=2) + [KTO 세이프스테이](https://safestay.visitkorea.or.kr/usr/gostay/infosys/infoSysSelectDetail.kto?currentMenuSn=18)) |
 | **농어촌민박업** (Rural B&B) | 농어촌정비법 | 읍·면 areas only; ≤ 230 m²; owner-resident requirement | Some regions (제주) more permissive |
 | **한옥체험업** (Hanok Experience) | 한옥건축물 specific | Designated hanok | Niche |
 | **공유숙박업** (sharing-economy lodging) | 규제샌드박스 limited pilots | Seoul + select zones, capped nights | Pilot status; not yet permanent law |
@@ -343,15 +343,15 @@ Korea's rental market is bifurcated:
 ### Self-employment regimes
 
 - **개인사업자 (gaein sa-eopja — sole proprietor)**: register 사업자등록 at 세무서 within 20 days of starting; simple bookkeeping for revenue ≤ ₩48M (간편장부) → ₩48M+ (복식부기)
-- **간이과세자 (kani-gwasaeja — simplified VAT taxpayer)**: revenue ≤ ₩80M (raised 2024 from ₩48M); reduced VAT rate ~1.5–4 % effective
+- **간이과세자 (kani-gwasaeja — simplified VAT taxpayer)**: annual revenue under 10,400만원 since 1 Jul 2024 (was under ₩80M; ₩48M still applies to 부동산임대업 and 과세유흥장소); reduced VAT rate ~1.5–4 % effective (2026-12-01 verified, source [NTS 부가가치세 개요](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=2272) + [정책브리핑 2024-06-18](https://www.korea.kr/news/policyNewsView.do?newsId=148930428))
 - **일반과세자**: standard VAT 10 %
-- **법인 (corporation)**: 주식회사 minimum capital ₩100 (effectively no minimum since 2009); 23 %–25 % corporate tax + local surcharge
-- **국민건강보험 + 국민연금**: mandatory; rates ~7–9 % each on income up to caps
+- **법인 (corporation)**: 주식회사 — no minimum capital since the 2009 상법 amendment (in force 29 May 2010; previously 5000만원), par value at least ₩100 per share; corporate tax 10 % / 20 % / 22 % / 25 % by bracket for fiscal years starting on or after 1 Jan 2026, plus local income tax (2026-12-01 verified, source [NTS 법인세 세율](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7746) + [찾기쉬운 생활법령 — 주식회사](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=736&ccfNo=1&cciNo=1&cnpClsNo=2))
+- **국민건강보험 + 국민연금**: mandatory; 2026 rates — 국민연금 9.5 % of reported monthly income (rising 0.5 %p a year to 13 % in 2033), 건강보험 7.19 %, each on income up to caps; for employees the employer pays half of the pension contribution, while the self-employed (지역가입자) pay it in full (2026-12-01 verified, source [NPS](https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0006M0.do?menuId=MN24001107&tab=tab10) + [NPS 연금개혁 Q&A](https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0104M0.do) + [MOHW via KDI](https://eiec.kdi.re.kr/policy/materialView.do?num=270329))
 
 ### Foreign-worker visa interface (cross-section to `--visa`)
 
 - **E-7 (Special-Skilled)**: most common white-collar foreign worker; sponsor-based
-- **D-8 (Corporate Investment)**: foreign-direct-investor visa; ≥ ₩100M KRW investment in registered KR corp
+- **D-8 (Corporate Investment)**: foreign-direct-investor visa; ≥ ₩100M KRW investment in registered KR corp, holding at least 10 % of its shares (D-8-1; 2026-12-01 verified, source [Invest Korea FAQ](https://www.investkorea.org/ik-kr/bbs/i-267/list.do?pageIndex=2&searchStartDt=&searchEndDt=&searchKeyword=&searchCondition=&searchCl1=1&searchCl2=&searchMulti=&searchCl=&pageItm=10&searchKind=))
 - **D-10 (Job Seeker)**: 6-month → 12-month renewable; conversion to E-7 standard route
 - **F-2-7 (Long-term Resident, points-based)**: 80+ point system; 3-yr+ renewable; broad work rights
 - **F-5 (Permanent Resident)**: after 5 yrs F visa; broad work rights; near-citizen
@@ -425,11 +425,11 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 | **토지대장 + 토지이용계획확인원** | land use restrictions | gov.kr / 토지이음 |
 | **재산세 납부증명** | seller property tax cleared | 정부24 |
 | **국세 + 지방세 완납증명** | seller national + local tax cleared | 홈택스 + 위택스 |
-| **하자담보책임 (defect warranty)** | 민법 § 580 + 건설산업기본법 + 공동주택관리법 | 2 yr (interior) / 5 yr (구조부 finishes) / 10 yr (구조내력) for new builds |
+| **하자담보책임 (defect warranty)** | 민법 § 580 + 건설산업기본법 + 공동주택관리법 § 36 + 시행령 별표 4 | new 공동주택: 2 yr (마감공사 — plaster, paint, wallpaper, tiles, fitted kitchens), 3 yr (e.g. outdoor water and sanitary works), 5 yr (e.g. 대지조성, 철근콘크리트), 10 yr (내력구조부 — load-bearing structure) (2026-12-01 verified, source [찾기쉬운 생활법령 — 아파트 하자담보](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1222&ccfNo=3&cciNo=1&cnpClsNo=1)) |
 
 ### Earthquake insurance (지진보험)
 
-- **풍수해보험** (Wind/Flood Insurance) — government-subsidized via 행정안전부 + 5 private insurers; covers earthquake + flood + storm; subsidized 50–86 % depending on income tier
+- **풍수해·지진재해보험** (Wind/Flood & Earthquake Insurance) — policy insurance run by 행정안전부 and sold by 7 private insurers (DB, 현대, 삼성, KB, NH농협, 한화, 메리츠); covers 9 natural-hazard types incl. typhoon, heavy rain, heavy snow and earthquake for homes (tenants can join through their 시·군·구) and small-business premises; the state pays 55 % up to 100 % of the premium (2026-12-01 verified, source [행정안전부 2026-11-23](https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131124))
 - **지진보험** standalone or 화재보험 add-on — limited adoption
 - **건물 화재보험 (building fire)** is widely held; check 지진 담보 (earthquake rider) explicitly
 
@@ -440,7 +440,7 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 - 열대야 (tropical nights TN≥25°C): Seoul summer becomes near-continuous; southern coast 2x increase
 - Typhoon intensity: rise; track shift northward — 한반도 직접 상륙 빈도 + 강도 증가
 - Sea-level rise: +0.4–0.6 m by 2100 SSP2-4.5; +0.7–1.1 m SSP5-8.5 — 인천·서해안·낙동강 하구·제주 저지대 노출
-- Precipitation: 집중호우 events (1-hour 50 mm+) +30–50 % frequency by 2050; **Seoul Aug 2022 floods** killed 14 + ₩300B damage — one-in-100-yr event likelihood rising
+- Precipitation: for projected 집중호우 (1-hour 50 mm+) frequency, use KMA's climate-change scenarios at `https://www.climate.go.kr/`; the **Aug 2022 central-region floods** (동작구 recorded 141.5 mm in one hour, an unofficial record) killed 14 people nationwide, 8 of them in Seoul (중앙재난안전대책본부 count of 16 Aug 2022, secondary via [Water Journal](https://www.waterjournal.co.kr/news/articleView.html?idxno=63299) — rates/figures may have changed since)
 - Source: KMA 기후변화감시 + 기후정보포털 — `https://www.climate.go.kr/`
 
 ### Other hazards
@@ -465,8 +465,8 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 - 상수도 (water supply): per **시·도 또는 시·군·구 상수도사업본부** — Seoul Waterworks Authority (아리수), 부산상수도사업본부, K-water (rural/regional)
 - 하수도 (sewer): per 시·군·구 하수도사업소; 환경부 하수도법
 - Coverage:
-  - **상수도 보급률 (water supply)**: ~99 % nationally (2023, 환경부 상수도통계)
-  - **하수도 보급률 (sewer)**: ~95 % nationally (2023, 환경부 하수도통계) — 도시: 99 %; 농어촌: 75–85 %
+  - **상수도 보급률 (water supply)**: 99.5 % nationally, 96.5 % in rural 면 areas (2024 data, source [기후에너지환경부 2024 상수도통계](https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=200&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=&orgCd=&boardMasterId=1&boardCategoryId=&boardId=1836490&decorator=) — rates/figures may have changed since)
+  - **하수도 보급률 (sewer)**: 95.6 % nationally — 도시: 97.2 %; 농어촌 (읍·면): 78.8 % (2024 data, source [환경부 2024 하수도통계 via KDI](https://eiec.kdi.re.kr/policy/materialView.do?num=269281&pg=&pp=20&topic=L) + [Water Journal](https://www.waterjournal.co.kr/news/articleView.html?idxno=82288) — rates/figures may have changed since)
 - Where mains sewer absent, individual treatment via **개인하수처리시설** (individual sewage treatment) — regulated under 하수도법 § 34
 
 ### Verification
@@ -503,21 +503,21 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 | Item | Cost (₩) |
 |---|---:|
 | 법무사 (judicial scrivener / 등기 transfer) | ₩400K–₩1.5M typical residential |
-| 공인중개사 수수료 (max statutory, residential) | **0.4–0.9 %** by price band (≤₩50M: 0.6 %; ₩50M–₩500M: ₩250K + 0.5 %; ≥₩6B luxury: 0.7 % cap) — **negotiable** within statutory cap |
+| 공인중개사 수수료 (max statutory, residential sale) | **0.4–0.7 %** by price band (<₩50M: 0.6 %, max ₩250K; ₩50M–₩200M: 0.5 %, max ₩800K; ₩200M–₩900M: 0.4 %; ₩900M–₩1.2B: 0.5 %; ₩1.2B–₩1.5B: 0.6 %; ₩1.5B+: 0.7 %) — **negotiable** within the cap set by 시·도 조례 ([easylaw](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=534&ccfNo=2&cciNo=3&cnpClsNo=3)) |
 | 인지세 (stamp duty) | ₩150K–₩350K flat |
 | 취득세 (1세대 1주택, ≤₩600M) | 1.0 % × 매매가 |
 | 취득세 (1주택 ₩600M–₩900M sliding) | 1.0–3.0 % linear |
 | 취득세 (1주택 > ₩900M) | 3.0 % |
 | 취득세 (multi-home 조정) | 8 %–12 % punitive |
-| 농특세 + 교육세 surcharges | +0.6 % typical |
-| 국민주택채권 매입할인 effective cost | 0.2–1.0 % of price |
+| 농특세 + 교육세 surcharges | +0.1–0.5 % on homes bought at 1–3 % (교육세 0.1–0.3 % + 농특세 0.2 % above 85 m²); +0.6 % on other property at 4 % |
+| 국민주택채권 매입할인 effective cost | bond purchase **1.3–3.1 %** of 시가표준액 by value band and region (Seoul and 광역시, ₩600M+: 3.1 %), resold the same day at that day's discount; at the 10 % discount [easylaw](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=566&ccfNo=3&cciNo=1&cnpClsNo=3) uses in its worked example, cost = 0.13–0.31 % of 시가표준액 (computed) — est.; the discount changes daily, so confirm the day's cost with the bank or 법무사 |
 | 화재보험 (apt typical) | ₩100K–₩400K/yr |
 | 풍수해보험 (gov-subsidized) | ₩30K–₩150K/yr after subsidy |
 | 관리비 (apt monthly admin fee, 84 m² typical) | ₩200K–₩500K/mo |
 | 장기수선충당금 (long-term repair fund, monthly) | ₩30K–₩100K/mo (rises with age) |
 | Demolition (단독주택, ~100 m²) | ₩15M–₩40M |
 | Renovation (interior gutting + remodel, 84 m²) | ₩50M–₩150M |
-| **Total transaction cost (buyer side, residential 1세대 1주택)** | **~4–8 % of price** (multi-home 8–15 %+) |
+| **Total transaction cost (buyer side, residential 1세대 1주택)** | **est. ~2–5 % of price** — ≤₩600M: 1 % 취득세 + 0.1 % 교육세 + 0.4–0.6 % 중개 (+0.2 % 농특세 above 85 m²) + 법무사 and bond ≈ 2–3 %; >₩900M: 3 % + 0.3 % 교육세 + 0.5–0.7 % 중개 ≈ 3.8–4.0 %, +0.2 % 농특세 above 85 m², plus 법무사 and bond (≈ 0.2–0.4 % at this price, bond at a 10 % discount) ≈ 4–4.6 %; multi-home 조정: 8–12 % 취득세 plus higher 교육세/농특세 and the same fees ≈ 9–14 %+ — summed from the rows above, not a published figure |
 
 ## Active fiscal incentives (2025–26)
 
@@ -590,7 +590,7 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 - **Three different value concepts** for the same property:
   - **시세 (sise)** — current market asking
   - **실거래가 (RTMS)** — recorded transaction price
-  - **공시가격** — official government value (~60–80 % of market for apt)
+  - **공시가격** — official government value (MOLIT's 2026 현실화율 for apartments: 69 % of market value; 2026 data, source [정책브리핑 2026-04-29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156758976))
   - **감정평가액** (appraisal value) — bank/legal use
 - **재건축 vs 재개발**: 재건축 (apt-led, individual-property ownership); 재개발 (district-led, often single-family); both have major upside potential AND 분담금 (additional contribution) risk
 - **분양권 (bunyangkwon — pre-sale right)** vs **입주권 (ipjukwon — move-in right post-redevelopment)** — both are pre-completion contractual rights, traded actively; tax + transfer rules differ
@@ -645,3 +645,16 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 **Researched by**: Sonnet 4.6 + Opus 4.7 (parallel-subagent batch, 2026-05)
 
 **Notes**: Pricing/transaction-tax/cadastre/seismic-standard/RTMS sources all anchored to MOLIT / NTS / 법원 등기소 / KMA / BoK / HUG primary URLs with date-stamped numerics + transparent computations. HIGH for cadastre + national tax + RTMS transparency (single best transaction-price disclosure regime among the 62 covered countries) + seismic code watersheds (1988/2017) + jeonse legal framework. MEDIUM for current 다주택자 surcharge status (surcharge applies again since 10 May 2026; 2027–2028 easing PROPOSED, bill pending — verify 조정대상지역 list and status at NTS pre-transaction), exact ratios on 공정시장가액비율 (changes by Yoon administration ongoing), and short-let permitted scope (생활숙박 enforcement evolving 2024–2026). LOW only for unverifiable parcel-level claims (apt-complex-specific RTMS comps require live IROS lookup; 공시가격 changes annually each Q1).
+
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--price` | 2026-12-01 | 2026-12-01 maintenance run | The Bank of Korea has raised its base rate again, to 3.25 % on 26 Nov 2026 after hikes in July and August (BoK statements via KDI). FSC and 정책브리핑 confirm stage-3 stress DSR and the 3.0 % stress rate for capital-region mortgages, and MOLIT applied a 69 % 현실화율 to 2026 apartment 공시가격; the royal-floor, redevelopment and Jeju figures are rules of thumb marked est. |
+| `--work=<profession>` | 2026-12-01 | 2026-12-01 maintenance run | NTS confirms the 10,400만원 간이과세 threshold (since 1 Jul 2024) and the 10–25 % corporate-tax brackets for 2026; NPS and MOHW give the 9.5 % pension and 7.19 % health-insurance rates for 2026, and Invest Korea the D-8 test of ₩100M and a 10 % stake. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Defect-warranty periods (2/3/5/10 years) and the broker's 확인·설명 duty were checked against 찾기쉬운 생활법령, and the 풍수해·지진재해보험 subsidy (55–100 % of the premium, 7 insurers) against 행정안전부. The Aug 2022 flood toll is now 14 deaths nationwide, 8 in Seoul; the unsourced damage figure was removed. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | Coverage now uses the 2024 statistics: water supply 99.5 % (기후에너지환경부) and sewer 95.6 % nationally, with 78.8 % in rural 읍·면. The 하수도법 § 34 duty to install 개인하수처리시설 was confirmed via 찾기쉬운 생활법령. |
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--price`, `--work=<profession>`, `--risks`, `--mains`; still open `--tax`, `--rental`, Cost benchmarks (KR 2026).

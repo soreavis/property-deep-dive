@@ -27,8 +27,8 @@ ISO2: `jp`. Status: ✅ Fully populated (researched 2026-05).
 - **国土交通省 不動産価格指数 (MLIT Real Estate Price Index)** — monthly composite index, residential land + condominium + commercial separate series
   - Portal: `https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000085.html`
   - English summary: `https://www.mlit.go.jp/en/totikensangyo/totikensangyo_fr5_000014.html`
-  - Latest cited series: residential price index +5.00 % YoY (Nov 2025 release, MLIT)
-- **国土交通省 不動産情報ライブラリ (Real Estate Information Library)** — actual recorded transaction prices, surveyed from real transaction parties (NOT listings or estimates); replaced the 土地総合情報システム, which MLIT abolished at the end of March 2024, and carries ~5.47M cumulative records as at 31 Mar 2025 (2025 data, source MLIT; 2026-09-18 verified)
+  - Latest cited series: residential composite (住宅総合, 原系列, 2010 avg = 100) 151.3 in Apr 2026 vs 143.9 in Apr 2025 = +5.1 % YoY (computed: 151.3 ÷ 143.9 − 1 = 5.14 %); condominiums (マンション（区分所有）, 原系列) 237.1 vs 214.2 = +10.7 % YoY (computed: 237.1 ÷ 214.2 − 1 = 10.69 %). Preliminary figures, revised for 3 months; released 30 Nov 2026 after a publication delay, with May 2026 onward due in early Dec 2026 (2026 data, source [MLIT 不動産価格指数 令和8年4月分](https://www.mlit.go.jp/totikensangyo/content/002048358.pdf))
+- **国土交通省 不動産情報ライブラリ (Real Estate Information Library)** — actual recorded transaction prices, surveyed from real transaction parties (NOT listings or estimates); replaced the 土地総合情報システム, which MLIT abolished at the end of March 2024, and carries ~5.76M cumulative transaction records as at 31 Mar 2026 (2026 data, source [MLIT 不動産取引価格情報提供制度](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000069.html); 2026-12-01 verified)
   - Portal: `https://www.reinfolib.mlit.go.jp/realEstatePrices`
   - ⚠️ **No dedicated English site** — MLIT retired the English land-price service at the end of March 2024 and published no English replacement URL; the library's own in-page language control is the only English route (2026-09-18 verified)
   - Update cadence: quarterly with 3–6 month lag
@@ -36,7 +36,7 @@ ISO2: `jp`. Status: ✅ Fully populated (researched 2026-05).
   - Portal: `https://www.reinfolib.mlit.go.jp/landPrices`
 - **路線価 (rosenka — Route Land Value)** — annual, **国税庁 (NTA — National Tax Agency)**, used for inheritance + gift tax base
   - Portal: `https://www.rosenka.nta.go.jp/`
-  - Note: 路線価 is typically ~80 % of 公示地価 (deliberate gap for tax buffer)
+  - Note: NTA sets 路線価 at about 80 % of a value based on 地価公示価格等, valued at 1 January (2026 data, source [NTA 令和8年分の路線価等について](https://www.nta.go.jp/information/release/kokuzeicho/2026/rosenka/index.htm))
 - **REINS (不動産流通標準情報システム)** — closed agent-only system; agents must register listings (per 宅地建物取引業法). Buyer-side agents pull comps here. Public sees only aggregated REINS Market Information at `http://www.reins.or.jp/`.
 
 ### Listing platforms (consumer-facing)
@@ -47,23 +47,25 @@ ISO2: `jp`. Status: ✅ Fully populated (researched 2026-05).
 - **Yahoo!不動産** — `https://realestate.yahoo.co.jp/`
 - **GaijinPot Apartments** + **Real Estate Japan / RealEstate.co.jp** — English-language, foreigner-friendly: `https://apartments.gaijinpot.com/en/rent` ❌ DEPRECATED — primary source removed; verify with GaijinPot Housing (commercial listings aggregator, not a government source) and `https://realestate.co.jp/`
 
-### Premium-area benchmarks (Q1-Q2 2025 reference, MLIT 公示地価 + Recruit Suumo new-build aggregates)
+### Premium-area benchmarks (基準地価 at 1 Jul 2026 + Oct 2026 condo data)
 
-| Ward / area | 2025 公示地価 trend | New-build apt (¥/m², est.) |
+Ward and 23-ward rows: residential 基準地価 (都道府県地価調査, valued 1 Jul 2026), average change and average price per ward (2026 data, source [TMG 令和8年東京都基準地価格の概要](https://www.zaimu1.metro.tokyo.lg.jp/kijun/R8nen/01-01_r8gaiyou.pdf)); regional rows: [MLIT 令和8年都道府県地価調査の概要](https://www.mlit.go.jp/totikensangyo/content/002021832.pdf). A land price per m² of site is not a condo price per m² of floor — check condo sales in [不動産情報ライブラリ](https://www.reinfolib.mlit.go.jp/realEstatePrices).
+
+| Ward / area | Residential land price change, YoY (基準地価 2026) | Price level |
 |---|---|---:|
-| 港区 (Minato) | +13.7 % YoY residential ([PLAZA HOMES analysis of MLIT 2025 公示地価](https://www.realestate-tokyo.com/news/standard-land-prices-tokyo-2025/)) | ~¥3.0–6.4M/m² central |
-| 千代田区 (Chiyoda) | central wards +12.0 % avg | ~¥2.5–5.0M/m² |
-| 中央区 (Chūō) | central wards +12.0 % avg | ~¥2.0–4.0M/m² |
-| 渋谷区 (Shibuya) | central wards +12.0 % avg | ~¥2.0–4.5M/m² |
-| 新宿区 (Shinjuku) | central wards +12.0 % avg | ~¥1.5–3.0M/m² |
-| 23 区 average residential | +7.9 % YoY | new-build avg ~¥1.7M/m² (Statista 2025 series) |
-| 23 区 highest land point | ¥5.9M/m² (赤坂, Minato-ku, 2025 公示地価) | — |
-| Tokyo metro greater area new-build (Mar 2025) | — | avg ¥104.85M total unit (+37.5 % YoY, MLIT-affiliated Recruit aggregate) |
-| Tokyo 23-ward new-build (Apr 2025) | — | avg ¥90M total unit (–7 % YoY post-March spike) |
-| Tokyo 23-ward used apt (Apr 2025) | — | avg ¥44.51M total (+28.3 % YoY) |
-| Hokkaidō (Sapporo, Niseko ex-resort) | regionally mixed; Niseko +20–30 % resort surge | ~¥0.5–1.5M/m² Sapporo central |
-| 京都市 (Kyoto) | +6–10 % core | ~¥1.0–2.5M/m² central; landmark/景観 zones restricted |
-| 沖縄県 (Okinawa) | +5–8 % | ~¥0.4–1.0M/m² Naha; **重要土地等調査法 注視区域 designated near US bases** |
+| 港区 (Minato) | +16.3 % (2025: +13.7 %), highest of the 23 wards | avg residential land ¥3,082,000/m² (10 sites, top ¥7,500,000) |
+| 千代田区 (Chiyoda) | +11.4 % (central 5 wards avg +13.2 %) | avg residential land ¥4,302,500/m² (4 sites) |
+| 中央区 (Chūō) | +10.5 % | avg residential land ¥1,855,000/m² (4 sites) |
+| 渋谷区 (Shibuya) | +11.6 % | avg residential land ¥1,761,000/m² (10 sites) |
+| 新宿区 (Shinjuku) | +13.5 % | avg residential land ¥1,125,800/m² (12 sites) |
+| 23 区 average residential | +8.7 % (2025: +8.3 %); all 350 continuing ward sites rose | avg residential land ¥842,800/m² (354 sites) |
+| 23 区 highest residential point | ¥7,500,000/m² (赤坂一丁目, 港区; +16.6 % from ¥6,430,000) | — |
+| 首都圏 (1 都 3 県) new-build (Oct 2026) | — | avg ¥93.08M per unit, ¥1.377M/m² (−5.9 % / −10.5 % YoY, 998 units; industry data, source [不動産経済研究所](https://www.fudousankeizai.co.jp/share/mansion/693/g8GauCn1.pdf)) |
+| Tokyo 23-ward new-build (Oct 2026) | — | avg ¥129.37M per unit, ¥1.944M/m² (−15.5 % / −23.0 % YoY, 377 units, 32.9 % first-month take-up; a monthly mix average, not a like-for-like price; industry data, source 不動産経済研究所) |
+| Tokyo 23-ward used apt, closed sales (Oct 2026) | — | avg ¥73.16M, ¥1.2969M/m², 55.12 m², 27.37 yrs old (−5.2 % / −4.0 % YoY, 1,343 sales; source [REINS East 月例速報](http://www.reins.or.jp/mw_202610_summary.pdf)) |
+| Hokkaidō (Sapporo, resort areas) | pref. residential −0.3 %, 札幌市 +0.7 %; the national top residential riser is a Hokkaidō site (富良野市北の峰町 +32.0 %) | 札幌市 used condo, closed sales Oct 2026: ¥366,000/m², avg ¥26.56M (+15.2 % / +9.7 % YoY, 225 sales, a small and volatile monthly sample; source [REINS East 月例速報](http://www.reins.or.jp/mw_202610_summary.pdf)); resort areas: verify at [不動産情報ライブラリ](https://www.reinfolib.mlit.go.jp/realEstatePrices) |
+| 京都市 (Kyoto) | city residential +2.8 %, commercial +8.5 % | condo ¥/m²: not in this table — verify at 不動産情報ライブラリ; landmark/景観 zones restricted |
+| 沖縄県 (Okinawa) | pref. residential +5.3 %, 那覇市 +5.3 % | condo ¥/m²: not in this table — verify at 不動産情報ライブラリ; **重要土地等調査法 注視区域 designated near US bases** |
 
 ### Compute
 
@@ -71,7 +73,7 @@ ISO2: `jp`. Status: ✅ Fully populated (researched 2026-05).
 2. Compare to 不動産情報ライブラリ (last 4 quarters, same 駅 station + 区 ward)
 3. Compare to 路線価 (NTA) for inheritance-tax-equivalent valuation
 4. Cross-check 公示地価 for 1 Jan reference benchmark on the same 区
-5. **Trap**: 新築 (shinchiku — new) carries a 10–30 % premium over equivalent 築浅 (chiku-asa — recently built) — disappears within 5–10 years for wood-frame; persists longer for RC tower
+5. **Trap**: 新築 (shinchiku — new) carries a premium over equivalent 築浅 (chiku-asa — recently built), est. 10–30 % — disappears within 5–10 years for wood-frame; persists longer for RC tower. No official series isolates this premium (model inference); for scale, Oct 2026 23-ward new-build sold at ¥1.944M/m² (不動産経済研究所) against ¥1.2969M/m² for closed used-condo sales averaging 27.37 years old (REINS East) (computed: 1.944 ÷ 1.2969 − 1 = 49.9 %), a gap that mixes age, location and spec, so it does not measure the 築浅 premium — compare same-station 築浅 sales in 不動産情報ライブラリ
 6. **Trap**: 専有面積 vs 登記面積 (registered area, often smaller — net of internal walls, used for tax). Confirm both before per-m² math
 7. **Trap**: 共用部分 (common-area share) charges 管理費 + 修繕積立金 are NOT in the listing price — sum monthly cost separately
 
@@ -132,8 +134,8 @@ OSM `highway` class:
 
 | Tax | Standard rate (標準税率) | Cap (制限税率) | Base (課税標準額) |
 |---|---|---|---|
-| **固定資産税 (kotei shisanzei — fixed asset tax)** | **1.4 %** | none — municipalities may set higher (e.g., 一部 1.5–1.7 %) | 固定資産税評価額 (assessed value, ~60–70 % of market) |
-| **都市計画税 (toshi keikaku zei — city planning tax)** | **0.3 %** | 0.3 % | same base; only inside 市街化区域 (urbanization promotion zone) |
+| **固定資産税 (kotei shisanzei — fixed asset tax)** | **1.4 %** (2026 data, source [MLIT 土地の保有に係る税制](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000073.html)) | none — a municipality may set a higher rate by ordinance (e.g., 名張市, Mie: 1.7 % from FY2027, ordinance passed 2026-09-30; sources [名張市](https://www.city.nabari.lg.jp/s003/110/010/100/500/501/20260525185527.html) + [伊賀タウン情報 YOU](https://www.iga-younet.co.jp/2026/09/30/119830), news-only) | 固定資産税評価額 (assessed value; land is assessed at ~70 % of the 地価公示 level, 2026 data, source [MLIT 主な公的土地評価一覧](https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000042.html)) |
+| **都市計画税 (toshi keikaku zei — city planning tax)** | **0.3 %** in Tokyo's 23 wards (each municipality sets its own rate up to the cap) | 0.3 % (2026 data, source [MLIT 土地の保有に係る税制](https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000073.html) + [東京都主税局](https://www.tax.metro.tokyo.lg.jp/kazei/real_estate/kotei_tosi)) | same base; only inside 市街化区域 (urbanization promotion zone) |
 
 ### Special land exemption (住宅用地特例)
 
@@ -144,17 +146,17 @@ OSM `highway` class:
 
 ### Example calculations (worked, transparent inputs)
 
-**Example A: 70 m² Tokyo Minato-ku condo, market price ¥150 M, 評価額 ¥90 M (60 % of market) — ¥80 M building / ¥10 M land share (20 m² land share via senshū-shoyū equivalent)**
+**Example A: 70 m² Tokyo Minato-ku condo, market price ¥150 M, 評価額 ¥90 M (60 % of market) — ¥80 M building / ¥10 M land share (20 m² land share via senshū-shoyū equivalent)** — hypothetical inputs for illustration (computed: ¥90 M ÷ ¥150 M = 60 %); the real 評価額 split is on the seller's 課税明細書 (tax statement)
 
-- 固定資産税 building: ¥80 M × 1.4 % = **¥1,120,000/yr** before depreciation adjustments
-- 固定資産税 land: ¥10 M × 1/6 (small-site exemption) × 1.4 % = **¥23,333/yr**
-- 都市計画税 building: ¥80 M × 0.3 % = **¥240,000/yr**
-- 都市計画税 land: ¥10 M × 1/3 × 0.3 % = **¥10,000/yr**
-- **Total ~¥1.39 M/yr (~€8,400/yr)** — figures are illustrative; actual depends on 評価額 from local 課税課
+- 固定資産税 building: ¥80 M × 1.4 % = **¥1,120,000/yr** before depreciation adjustments (computed)
+- 固定資産税 land: ¥10 M × 1/6 (small-site exemption) × 1.4 % = **¥23,333/yr** (computed)
+- 都市計画税 building: ¥80 M × 0.3 % = **¥240,000/yr** (computed)
+- 都市計画税 land: ¥10 M × 1/3 × 0.3 % = ¥10,000, halved to **¥5,000/yr** by Tokyo's own 23-ward relief on 小規模住宅用地 (computed: ¥10,000 × 1/2 = ¥5,000; FY2026 relief, source [東京都主税局](https://www.tax.metro.tokyo.lg.jp/kazei/real_estate/kotei_tosi))
+- **Total ~¥1.39 M/yr (€7,962/yr)** — computed: ¥1,120,000 + ¥23,333 + ¥240,000 + ¥5,000 = ¥1,388,333; ¥1,388,333 ÷ ¥174.37/€ = €7,962 (ECB reference rate 2026-12-01, [ECB](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)); figures are illustrative; actual depends on 評価額 from local 課税課
 
-**Example B: 100 m² akiya in rural 町, market ¥3 M (renovation needed), 評価額 ¥1.5 M (50 % of market) split ¥1 M building / ¥0.5 M land 250 m²**
+**Example B: 100 m² akiya in rural 町, market ¥3 M (renovation needed), 評価額 ¥1.5 M (50 % of market) split ¥1 M building / ¥0.5 M land 250 m²** — hypothetical inputs for illustration (computed: ¥1.5 M ÷ ¥3 M = 50 %)
 
-- 固定資産税 building: ¥1 M × 1.4 % = **¥14,000/yr**
+- 固定資産税 building: ¥1 M × 1.4 % = **¥14,000/yr** (computed)
 - 固定資産税 land: ¥0.5 M × 1/3 (>200 m² portion partial) × 1.4 % ≈ **~¥2,500/yr**
 - 都市計画税 typically not applicable in non-市街化区域 rural town
 - **Total ~¥16,500/yr (~€100/yr)** — if a 管理不全空家 勧告 removes the 住宅用地特例, the land line rises to at most ¥0.5 M × 70 % × 1.4 % = ¥4,900/yr, total ≤ ~¥18,900/yr (computed; first-year est. lower where 負担調整措置 phases it in)
@@ -163,37 +165,37 @@ OSM `highway` class:
 
 | Tax | Rate | Base |
 |---|---|---|
-| **不動産取得税 (real-estate acquisition tax)** | **3 %** land and residential buildings, **4 %** non-residential buildings (reduced rate effective until 2027-03-31, [Housing Japan summary](https://housingjapan.com/blog/property-taxes-in-japan-2025/)); MLIT's FY2027 tax-reform requests (Aug 2026) ask to extend the 3 % rate and the halved 宅地評価土地 base to 2030-03-31 — **requested, NOT adopted** ([MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | 固定資産税評価額 |
-| **登録免許税 (registration tax)** — land transfer | 2 % standard; **1.5 % reduced rate** until 2029-03-31 (extended 3 years by the FY2026 reform act promulgated 2026-03-31, 租税特別措置法 art.72; 2026 data, source [MLIT 令和8年度税制改正概要](https://www.mlit.go.jp/page/content/001975596.pdf)) | 評価額 |
-| **登録免許税** — building (新築 owner-occupied) | 0.4 % standard; **0.15 %** reduced (residential, until 2027-03-31; MLIT's FY2027 requests ask for a 2-year extension to 2029-03-31 with the floor-area minimum cut from 50 m² to 40 m² and new builds in disaster red zones excluded — **requested, NOT adopted**) | 評価額 |
-| **登録免許税** — building (中古 owner-occupied) | 0.3 % reduced (standard 2 %; residential, until 2027-03-31; same requested extension to 2029-03-31, NOT adopted) | 評価額 |
-| **印紙税 (stamp duty)** | flat ¥10,000–¥60,000 typical for residential contracts ¥10M–¥500M (MLIT's FY2027 requests ask to extend the reduced 印紙税 on 不動産譲渡契約書 to 2030-03-31 — NOT adopted) | contract face value |
-| **司法書士 (judicial scrivener) fee** | ~¥50,000–¥150,000 typical residential | flat schedule |
-| **仲介手数料 (agent commission, max)** | **3 % + ¥60,000 + 消費税 10 %** when sale price > ¥4 M | sale price; statutory cap per 宅建業法 |
+| **不動産取得税 (real-estate acquisition tax)** | **3 %** land and residential buildings, **4 %** non-residential buildings (reduced rate effective until 2027-03-31; 2026 data, source [東京都主税局](https://www.tax.metro.tokyo.lg.jp/kazei/real_estate/fudosan)); MLIT's FY2027 tax-reform requests (Aug 2026) ask to extend the 3 % rate and the halved 宅地評価土地 base to 2030-03-31 — **requested, NOT adopted** ([MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | 固定資産税評価額 |
+| **登録免許税 (registration tax)** — land transfer | 2 % standard; **1.5 % reduced rate** until 2029-03-31 (extended 3 years by the FY2026 reform act promulgated 2026-03-31, 租税特別措置法 art.72; 2026 data, source [NTA No.7191](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm) + [MLIT 令和8年度税制改正概要](https://www.mlit.go.jp/page/content/001975596.pdf)) | 評価額 |
+| **登録免許税** — building (新築 owner-occupied) | 0.4 % standard; **0.15 %** reduced (residential, until 2027-03-31; MLIT's FY2027 requests ask for a 2-year extension to 2029-03-31 with the floor-area minimum cut from 50 m² to 40 m² and new builds in disaster red zones excluded — **requested, NOT adopted**; 2026 data, source [NTA No.7191](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | 評価額 |
+| **登録免許税** — building (中古 owner-occupied) | 0.3 % reduced (standard 2 %; residential, until 2027-03-31; same requested extension to 2029-03-31, NOT adopted; 2026 data, source [NTA No.7191](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | 評価額 |
+| **印紙税 (stamp duty)** | flat ¥10,000–¥60,000 typical for residential contracts ¥10M–¥500M at the reduced rates for contracts made by 2027-03-31 (standard 2万円–10万円) (MLIT's FY2027 requests ask to extend the reduced 印紙税 on 不動産譲渡契約書 to 2030-03-31 — NOT adopted; 2026 data, source [NTA No.7108](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm) + [NTA No.7140](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7140.htm) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | contract face value |
+| **司法書士 (judicial scrivener) fee** | ~¥50,000–¥150,000 typical residential (est.; 日司連 survey averages: 56,678円 for a sale transfer of land + building assessed at 1,000万円, 94,887円 when the scrivener also prepares an identity-verification report (本人確認情報) on a seller they have not met; 2024 data, source [日司連 報酬アンケート](https://www.shiho-shoshi.or.jp/cms/wp-content/uploads/2024/11/2a2e2c594bc4cd9ff2ca0f6d916db85e.pdf) — rates/figures may have changed since) | set by each office — ask for a quote |
+| **仲介手数料 (agent commission, max)** | **3 % + ¥60,000 + 消費税 10 %** when sale price > ¥4 M; for 低廉な空家等 (物件価格 800万円以下) the cap is up to 30万円 × 1.1 (2024 data, source [MLIT](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001749923.pdf) — rates/figures may have changed since) | sale price; statutory cap per 宅建業法 |
 
-⚠️ Flat-rate ¥60,000 is the simplified equivalent of the tiered 5 %/4 %/3 % bands on the first ¥4 M ([Plaza Homes guide](https://www.realestate-tokyo.com/news/agents-commission/), 宅建業法 § 46).
+⚠️ Flat-rate ¥60,000 is the simplified equivalent of the tiered 5 %/4 %/3 % bands on the first ¥4 M (computed: ¥2 M × 5 % + ¥2 M × 4 % − ¥4 M × 3 % = ¥60,000; tax-inclusive bands 5.5 %/4.4 %/3.3 % set by ministerial notice under 宅建業法 第46条 (2024 data, source [MLIT](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001749923.pdf) — rates/figures may have changed since); see also [Plaza Homes guide](https://www.realestate-tokyo.com/news/agents-commission/)).
 
 ### Capital gains (譲渡所得税)
 
 | Holding period | Rate (national + local + reconstruction surtax) |
 |---|---|
-| **Short-term** (≤5 years as of 1 Jan of sale year) | **39.63 %** (30.63 % national income tax + 復興特別所得税 + 9 % 住民税) |
-| **Long-term** (> 5 years) | **20.315 %** (15.315 % national + 5 % 住民税) |
-| **超長期** (>10 years, 自己居住用 with conditions) | partial reductions; up to ¥30 M owner-occupied gain exemption (居住用財産特別控除) |
+| **Short-term** (≤5 years as of 1 Jan of sale year) | **39.63 %** (30.63 % national = 30 % income tax incl. the 2.1 % 復興特別所得税 surtax, + 9 % 住民税; computed: 30 × 1.021 = 30.63, 30.63 + 9 = 39.63; 2026 data, source [NTA No.1440](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1440.htm) + [PwC](https://taxsummaries.pwc.com/japan/individual/income-determination)) |
+| **Long-term** (> 5 years) | **20.315 %** (15.315 % national incl. the 2.1 % surtax + 5 % 住民税; computed: 15 × 1.021 = 15.315, 15.315 + 5 = 20.315; 2026 data, source [NTA No.1440](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1440.htm) + [PwC](https://taxsummaries.pwc.com/japan/individual/income-determination)) |
+| **超長期** (>10 years, 自己居住用 with conditions) | **14.21 %** on the taxable gain up to 6,000万円 (10.21 % national + 4 % 住民税; computed: 10 × 1.021 = 10.21, 10.21 + 4 = 14.21; 2026 data, source [NTA No.3305](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3305.htm); 住民税 rate 2024 data, source [東京都主税局 guide](https://www.tax.metro.tokyo.lg.jp/book/fudosan/data/fudosan2024_03.pdf) — rates/figures may have changed since); the up to ¥30 M owner-occupied gain deduction (居住用財産特別控除) applies whatever the holding period ([NTA No.3302](https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3302.htm)) |
 
 Source: [PwC Worldwide Tax Summaries — Japan](https://taxsummaries.pwc.com/japan/individual/income-determination); [Housing Japan 2025](https://housingjapan.com/blog/property-taxes-in-japan-2025/). **Watch (NOT adopted)**: MLIT's FY2027 requests (Aug 2026) ask for a study of measures to curb speculative trading in new condominiums, with no tax, rate or scope named; press reports (TV Asahi 2026-09-04, news-only) say a sharp rise in the tax on short-term (≤5-year) land and building sales is being floated — check the FY2027 税制改正大綱 (expected mid-December 2026).
 
 ### Inheritance tax (相続税) — significant exposure
 
-Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exemption: **¥30 M + ¥6 M × number of statutory heirs**.
+Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exemption: **¥30 M + ¥6 M × number of statutory heirs** (2026 data, source [NTA No.4155](https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4155.htm) + [NTA No.4152](https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4152.htm)).
 
 - **Non-resident heir of Japan-situs real estate**: always taxable on the JP property regardless of residency or visa status — among the world's strictest inheritance regimes for foreign heirs of JP assets ([NTA No.15001](https://www.nta.go.jp/english/taxes/others/02/15001.htm); [PwC Japan Other Taxes](https://taxsummaries.pwc.com/japan/individual/other-taxes))
-- **路線価 (NTA route-land value)** is the inheritance-tax base, ~80 % of 公示地価 — condo units are further adjusted by the 2024 区分所有補正率, and a draft rule from 2027-01-01 would value rental property bought within 5 years at market (see Future risk below)
+- **路線価 (NTA route-land value)** is the inheritance-tax base, ~80 % of 公示地価 (2026 data, source [NTA 令和8年分路線価](https://www.nta.go.jp/information/release/kokuzeicho/2026/rosenka/01.pdf) + [MLIT 主な公的土地評価一覧](https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000042.html)) — condo units are further adjusted by the 2024 区分所有補正率, and a draft rule from 2027-01-01 would value rental property bought within 5 years at market (see Future risk below)
 - Foreign heirs without Japan-resident statutory representative face procedural complications + possible Japanese-language notarized translation requirements
 
 ### Future risk
 
-- **2024 民法改正** mandatory inheritance registration (3 years from **knowing of the acquisition**; penalty **up to ¥100,000** if unregistered without justification — 10万円以下の過料, 不登法164①, **not** ¥50,000; pre-2024 inheritances backstop **2027-03-31**) hits non-resident heirs hardest — easy to miss ([法務省](https://www.moj.go.jp/MINJI/minji05_00599.html), 2026-08-07 verified)
+- **2024 相続登記義務化** (mandatory inheritance registration under the 民法等改正法 amending 不動産登記法; 3 years from **knowing of the acquisition**; penalty **up to ¥100,000** if unregistered without justification — 10万円以下の過料, 不登法164①, **not** ¥50,000; pre-2024 inheritances backstop **2027-03-31**) hits non-resident heirs hardest — easy to miss (2026 data, source [法務省](https://www.moj.go.jp/MINJI/minji05_00599.html))
 - **Condo valuation already reformed (IN FORCE)**: for condo units acquired by inheritance, bequest or gift on or after 2024-01-01, the 路線価 / 固定資産税評価額 value is multiplied by a 区分所有補正率 (building age, total floors, unit floor, site-share); where the 評価水準 is below 0.6 it lifts the value to 60 % of the NTA's regression-predicted market level (NTA 個別通達 令和5年9月28日付課評2-74; 2026 data, source [NTA No.4667](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hyoka/4667.htm))
 - **Rental property bought within 5 years — DRAFT, NOT final**: an NTA draft 法令解釈通達 「貸付用不動産の評価について」 (e-Gov 410080055, comments closed 2026-10-18) would value let buildings and their sites acquired or newly built for consideration within 5 years before an inheritance or gift at normal transaction value, or at 80 % of a purchase-price-based figure where the price was a normal one (land × 地価変動率; building less straight-line depreciation), for inheritances and gifts on or after 2027-01-01; 特定小口化商品 (fractional real-estate products) at transaction value regardless of holding period — if adopted, recently bought rentals lose the 路線価 discount (2026 data, source [e-Gov パブリック・コメント](https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=410080055&Mode=0))
 - **管理不全空家 勧告** — extra annual fixed-asset tax = the land's 評価額 × 70% × 1.4% minus the current land bill (computed upper bound before 負担調整措置; Example B above: ≈ ¥4,900 − ¥2,500 = +¥2,400/yr) once a 勧告 is issued and not remedied by the 1 Jan 賦課期日 (applies from the following fiscal year's bill, not retroactively)
@@ -205,18 +207,18 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 ### Long-term residential (賃貸 / chintai)
 
 - **借地借家法 (Land and Building Lease Act)** — strong tenant protection: standard 普通借家契約 makes refusing renewal nearly impossible without 正当事由 (valid cause); 定期借家契約 (fixed-term) allows clean exit
-- **Customary tenant payments at signing** (declining in newer leases but still 60–80 % of Tokyo市場):
+- **Customary tenant payments at signing** — of households that moved into a private rental in the three major metro areas, 51.9 % paid a 敷金/保証金 and 43.1 % paid 礼金, most often exactly 1 month (64.4 % and 73.4 % of payers) (2025 data, source [MLIT 令和7年度住宅市場動向調査](https://www.mlit.go.jp/report/press/content/002012180.pdf)):
   - **敷金 (shikikin — security deposit)**: 1–2 months
   - **礼金 (reikin — key money, gift to landlord)**: 0–2 months — falling fast in 2020s; many Tokyo 23-ward newbuilds zero-礼金
   - **更新料 (kōshinryō — renewal fee)**: ~1 month every 2 years (regional; uncommon in Kansai)
   - **保証会社費用 (guarantor company)**: 0.5–1 month + annual fee — replacing 連帯保証人 (personal guarantor) requirement
   - **Agent fee**: typically 1 month + 消費税 (statutory cap, 宅建業法)
-- **Income tax on rental** — 不動産所得 (real-estate income) reported on 確定申告 (annual tax return); progressive 5 %–45 % national + 10 % 住民税 + 復興特別所得税
-- Yields (Q1 2026, Tokyo 23 ward, est. — inference: rent comps ÷ asking price):
-  - **Central 5 ward (港・千代田・中央・渋谷・新宿)**: gross yield 3.0–4.0 %
-  - **Outer 23 ward**: 4.0–5.5 %
-  - **Tokyo metro outside 23 ward**: 5.5–7.0 %
-  - **Rural 政令市 (Sapporo, Sendai, Hiroshima, Fukuoka)**: 6.0–9.0 %
+- **Income tax on rental** — 不動産所得 (real-estate income) reported on 確定申告 (annual tax return); progressive 5 %–45 % national (7 brackets) + 復興特別所得税 at 2.1 % of the income tax + 10 % 住民税 (4 % prefectural + 6 % municipal; 2 % + 8 % in a 政令指定都市); from 2027 a new 防衛特別所得税 is added and the 復興 rate is cut, with the combined rate unchanged (2026 data, source [NTA No.2260](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm) + [総務省 個人住民税](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_06.html))
+- Yields (Q1 2026, est. — inference: rent comps ÷ asking price; calibrated against investors' expected yields (期待利回り) on whole rental buildings in [JREI's 第55回 不動産投資家調査](https://www.reinet.or.jp/pdf/REIS/published-document_main_the-japanese-real-estate-investor-survey_202610.pdf), Oct 2026, industry survey — a different measure from the gross yield on a single unit):
+  - **Central 5 ward (港・千代田・中央・渋谷・新宿)**: gross yield est. 3.0–4.0 % (JREI expected yield, one-room building, 東京・城南 — not a central-ward series: 3.6 %)
+  - **Outer 23 ward**: est. 4.0–5.5 % (same JREI 東京・城南 reference: 3.6 %)
+  - **Tokyo metro outside 23 ward**: est. 5.5–7.0 % (JREI expected yield, one-room building, 横浜: 4.2 %)
+  - **Rural 政令市 (Sapporo, Sendai, Hiroshima, Fukuoka)**: est. 6.0–9.0 % (JREI expected yield, one-room building: 札幌 4.9 %, 仙台 5.0 %, 広島 5.0 %, 福岡 4.5 %)
   - **Akiya districts**: technically high yield but liquidity zero — exit risk dominant
 
 ### Short-term rentals (民泊 / minpaku)
@@ -225,7 +227,7 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 
 | Regime | Statute | Cap | Notes |
 |---|---|---|---|
-| **住宅宿泊事業 (jūtaku shukuhaku jigyō)** — Minpaku Law Type 1 | 住宅宿泊事業法 art.2(3) (2018-06-15) | **180 nights/year** (一年間で百八十日; Apr 1 → Apr 1, counted by nights) — **unchanged and in force**, re-checked against the e-Gov consolidated text (2026-08-07 verified); a ceiling — an art.18 条例 may cut it, to zero days for new filings since the 2026-07-15 technical advice | National regime; register with prefecture/政令市 health centre 保健所 |
+| **住宅宿泊事業 (jūtaku shukuhaku jigyō)** — Minpaku Law Type 1 | 住宅宿泊事業法 art.2(3) (2018-06-15) | **180 nights/year** (一年間で百八十日; Apr 1 → Apr 1, counted by nights) — **unchanged and in force**, re-checked against the e-Gov consolidated text, with the noon-to-noon count from 1 April set by 施行規則 art.3 (2026-12-01 verified); a ceiling — an art.18 条例 may cut it, to zero days for new filings since the 2026-07-15 technical advice | National regime; register with prefecture/政令市 health centre 保健所 |
 | **国家戦略特区民泊 (tokku minpaku)** — Special Zone | 国家戦略特別区域法 | min 2-night stay; no annual cap in designated zones | Zones: Tokyo Ōta-ku, Ōsaka-shi/Ōsaka-fu, Niigata-shi, Kitakyūshū-shi, etc. **Ōsaka-shi ENDED new certification (and room-adding or floor-area changes) on 2026-05-29 — an end, not a pause; already-certified facilities keep operating; Ōsaka-fu also closed it in 29 municipalities and part of Kawachinagano, leaving Izumisano, Kaizuka, Habikino and the rest of Kawachinagano** (2026 data, source [大阪市 特区民泊](https://www.city.osaka.lg.jp/kenko/page/0000341012.html) + [大阪府 特区民泊](https://www.pref.osaka.lg.jp/o100090/kankyoeisei/minpaku/index.html)) |
 | **旅館業法 (Ryokan Gyōhō)** — Hotel/Inn Business Act | 1948 + 2018 reform | no nightly cap | Full hotel/旅館 or 簡易宿所 (kani shukusho — simplified guesthouse) license; municipal 保健所 license; building must satisfy 旅館業法 facility standards (washbasins, fire systems) |
 
@@ -238,11 +240,11 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 ### Tax + reporting obligations (民泊)
 
 - **Income**: 不動産所得 if passive minpaku-host operator only; **事業所得 (jigyō shotoku — business income)** if running multiple units / providing meals / employing staff (event-based test)
-- **消費税 (consumption tax 10 %)**: registered if revenue > ¥10 M/year (mandatory 課税事業者); below threshold → 免税事業者 default. Inbound インボイス制度 (qualified invoice system, effective 2023-10) raised pressure to register
+- **消費税 (consumption tax 10 %)**: 課税事業者 (mandatory) when taxable sales in the base period — for an individual, the year two years earlier — exceed ¥10 M, or exceed ¥10 M in the 特定期間; below that → 免税事業者 by default. The インボイス制度 (qualified invoice system, from 2023-10-01) raised pressure to register (2026 data, source [NTA No.6501](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm) + [No.6498](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm) + [No.6303](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm))
 - **個人事業主開業届** at 税務署 (tax office) within 1 month of starting business
 - **宿泊税 (lodging tax)**: Tokyo, Ōsaka, Kyoto, Fukuoka, Kanazawa. **Kyoto reform 1 March 2026** (top band ¥1,000 → ¥10,000 = 10×): tiers **¥200 (<¥6,000/night) / ¥400 / ¥1,000 / ¥4,000 / ¥10,000 (≥¥100,000/night)** (2026-05-27 verified, source [Kyoto City announcement](https://kyoto.travel/en/news/tax-change/) + [Japan Travel](https://en.japantravel.com/news/kyoto-lodging-taxes-to-increase-from-march-2026/71333)). **Tokyo reform ADOPTED, applies to stays from 1 Apr 2027**: the ¥100 (¥10,000–15,000) / ¥200 (¥15,000+) per person per night fixed bands become **3 % of the room-only charge** with no cap, the exemption threshold rises from under ¥10,000 to under ¥13,000/night, and 簡易宿所 plus 民泊 (特区民泊 / 新法民泊) stays become taxable — minpaku operators must register as 特別徴収義務者 (registration open since 1 Jul 2026). Ordinance passed 27 Mar 2026, 総務大臣 consent 30 Jun 2026, promulgated 1 Jul 2026 (2026 data, source [TMG press release 2026-06-30](https://www.metro.tokyo.lg.jp/information/press/2026/06/2026063004) + [主税局 宿泊税の見直し](https://www.tax.metro.tokyo.lg.jp/kazei/leisure/shuk/shuk_minaoshi)). Other cities: ¥100–¥1,000/night pre-reform. **Ōsaka 特区民泊 新規受付 ended 2026-05-29** (in Ōsaka-fu only Izumisano, Kaizuka, Habikino and part of Kawachinagano still accept; existing certified facilities may operate) (2026-10-21 verified, source [大阪市 民泊](https://www.city.osaka.lg.jp/kenko/page/0000382418.html) + [大阪府 特区民泊](https://www.pref.osaka.lg.jp/o100090/kankyoeisei/minpaku/index.html))
 - **観光庁 民泊制度ポータルサイト**: `https://www.mlit.go.jp/kankocho/minpaku/`
-- **届出番号 (notification number)** from prefecture must be displayed on every Airbnb/Booking listing — platforms enforce since 2018-06-15 cleanup
+- **届出番号 (notification number)**: issued on filing by the prefecture or the health-centre city / Tokyo ward that runs the Act (施行規則 art.4(7)); the host must give it to any booking platform or travel agency it entrusts (住宅宿泊仲介業者, 施行規則 art.10) and post the official 標識 sign at the property (Act art.13) (2026 data, source [e-Gov 住宅宿泊事業法施行規則](https://laws.e-gov.go.jp/law/429M60000900002) + [住宅宿泊事業法](https://laws.e-gov.go.jp/law/429AC0000000065))
 
 ### Strategic notes
 
@@ -259,7 +261,7 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 - **doda** — `https://doda.jp/` (Persol-owned, broadest mid-career)
 - **マイナビ転職** — `https://tenshoku.mynavi.jp/`
 - **リクルートエージェント / リクナビNEXT** — `https://www.r-agent.com/`, `https://next.rikunabi.com/`
-- **BizReach** — `https://www.bizreach.jp/` (executive / ¥7M+ JPY)
+- **BizReach** — `https://www.bizreach.jp/` (executive and management roles; over half of its listed jobs pay ¥10M+/yr, as at end-Jan 2026 per BizReach's own site)
 - **LinkedIn Japan** — strong for IT, finance, foreign companies, English-language
 - **GaijinPot Jobs** — `https://jobs.gaijinpot.com/` (English-speaking foreigner-friendly)
 - **ハローワーク (Hello Work)** — public job centre, `https://www.hellowork.mhlw.go.jp/`
@@ -267,26 +269,26 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 ### Self-employment regimes
 
 - **個人事業主 (kojin jigyōnushi — sole proprietor)**: register 個人事業の開業・廃業等届出書 at 税務署 within 1 month
-- **青色申告 (blue-form filing)**: best regime — ¥650,000 special deduction (e-Tax + double-entry); apply within 2 months of opening
+- **青色申告 (blue-form filing)**: best regime — ¥650,000 special deduction (double-entry books + e-Tax filing or 電子帳簿保存; otherwise ¥550,000 or ¥100,000); apply within 2 months of opening when the business starts on or after 16 Jan. NTA says the requirements and amounts change from the 2027 tax-year return (令和9年分) — check NTA before relying on them (2026 data, source [NTA No.2072](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2072.htm) + [No.2070](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm))
 - **白色申告**: simpler bookkeeping, no special deduction
-- **消費税 (10 %)**: 課税事業者 mandatory if revenue > ¥10 M/yr (lookback); voluntary registration possible to claim input credits; 免税事業者 default below threshold
-- **インボイス制度 (qualified invoice system, effective 2023-10-01)**: B2B clients increasingly require qualified-invoice issuer status → pushes small earners to register early
-- **国民健康保険 (kokuho — national health insurance)** + **国民年金 (kokumin nenkin — national pension)** mandatory; rates set by 市区町村 (varies, typically combined ~15–25 % of income up to caps)
+- **消費税 (10 %)**: 課税事業者 mandatory if taxable sales in the base period (the year two years earlier) exceed ¥10 M; voluntary registration possible to claim input credits; 免税事業者 default below threshold (2026 data, source [NTA No.6501](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm))
+- **インボイス制度 (qualified invoice system, effective 2023-10-01)**: B2B clients increasingly require qualified-invoice issuer status → pushes small earners to register early (2026 data, source [NTA No.6498](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm))
+- **国民健康保険 (kokuho — national health insurance)** + **国民年金 (kokumin nenkin — national pension)** mandatory. 国民年金 is a flat ¥17,920/month in FY2026 (computed: 17,920 × 12 = 215,040 a year), i.e. 5.4 % of a ¥4M income (computed: 215,040 ÷ 4,000,000 = 5.4 %) (2026 data, source [日本年金機構](https://www.nenkin.go.jp/service/kokunen/hokenryo/hokenryo.html)); 国保 is set by each 市区町村, so a combined share of income is data not publicly available as a national figure — verify at the 市区町村's 国保 page
 
 ### Foreign worker visa interface (cross-section to `--visa`)
 
 - **Highly Skilled Professional (HSP, 高度専門職)** — 70-point system; fastest PR (1–3 years)
 - **Engineer/Specialist in Humanities/International Services (技人国)** — most common white-collar
-- **Business Manager (経営・管理)** — for self-employed / company owners; ¥5 M JPY capital + office
+- **Business Manager (経営・管理)** — for self-employed / company owners; since 2025-10-16: ¥30 M+ capital (for a sole proprietor, ¥30 M invested in the business) + at least 1 full-time employee who is Japanese, a special permanent resident or a 別表第二 resident (PR, spouse or long-term resident) + B2-level Japanese (applicant or a full-time employee) + a doctorate, master's or professional degree in a relevant field or 3+ years' management experience + an office; current holders are not refused renewal for missing the new bar alone until 2028-10-16 (2026 data, source [ISA 「経営・管理」改正](https://www.moj.go.jp/isa/applications/resources/10_00237.html))
 - **Skilled Worker (技能)** — trades, e.g., chef
 - Applicable visa determines mortgage eligibility (banks demand PR or stable JP income history)
 
-### Salaried benchmarks (median monthly gross 2025, MHLW 賃金構造基本統計調査 — pending 2025 release; 2024 cited)
+### Salaried benchmarks (average monthly scheduled earnings 所定内給与額, June 2025, MHLW 賃金構造基本統計調査 令和7年, published 24 Mar 2026)
 
-- 東京都: ~¥360,000–¥420,000 (median FT regular employee, all-industry)
-- 政令市: ~¥310,000–¥360,000
-- 地方都市: ~¥260,000–¥310,000
-- **最低賃金 (minimum hourly wage, FY2025 national weighted avg)**: ¥1,055/hr; 東京都: ¥1,163/hr ([MHLW source](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/minimumichiran/))
+- 東京都: ¥418,300, the highest prefecture (an average, not a median; full-time 一般労働者, all industries); national ¥340,600 (2025 data, source [MHLW 令和7年 賃金構造基本統計調査 — 都道府県別](https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/11.pdf))
+- 政令市: est. ~¥310,000–¥360,000 — MHLW publishes prefecture, not city, figures; calibration: only 東京都, 神奈川県, 愛知県 and 大阪府 are above the national ¥340,600, so most 政令市 sit in prefectures below it (2025 data, source MHLW, same table)
+- 地方都市: est. ~¥260,000–¥310,000 — no city-level series; calibrate against the city's prefecture figure in the same MHLW table (43 of 47 prefectures are below the national ¥340,600; computed: 47 − 4 = 43)
+- **最低賃金 (minimum hourly wage, FY2026 national weighted avg)**: ¥1,177/hr (FY2025: ¥1,121); 東京都: ¥1,280/hr from 2026-10-01 (FY2025: ¥1,226); prefectural rates take effect between 1 Oct and 2 Dec 2026 (2026 data, source [MHLW 令和8年度 地域別最低賃金 全国一覧](https://www.mhlw.go.jp/content/11200000/001753404.pdf), listed on the [MHLW minimum-wage page](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/minimumichiran/))
 
 ### Catchment heuristics
 
@@ -314,10 +316,10 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 
 ### J-SHIS verdict bands (30-year probability of JMA震度6弱以上, 確率論的地震動予測地図)
 
-- 🟢 < 3 % (interior Honshū, Hokkaidō ex-Tokachi)
-- 🟡 3–6 % (most western Japan inland)
-- 🟠 6–26 % (太平洋沿岸 — Tōkai, Nankai trough catchment)
-- 🔴 > 26 % (静岡, 高知, 和歌山, 千葉房総, 宮城沿岸 — Nankai/Tōnankai/関東 trough)
+- 🟢 < 3 % (HERP's two lowest classes, under 0.1 % and 0.1–3 %; HERP still calls 0.1–3 % やや高い, "somewhat high". Nearby sites can differ sharply with ground conditions, so read the exact site on J-SHIS)
+- 🟡 3–6 % (3 % ≈ once in ~1,000 years and 6 % ≈ once in ~500 years for 震度6弱 or stronger, HERP's rough equivalence; read the exact site on J-SHIS)
+- 🟠 6–26 % (26 % ≈ once in ~100 years, HERP's rough equivalence; read the exact site on J-SHIS)
+- 🔴 > 26 % (look first in the areas [HERP's 全国地震動予測地図2020年版](https://www.jishin.go.jp/evaluation/seismic_hazard_map/shm_report/shm_report_2020/) names as high-probability: 北海道南東部, parts of the 仙台平野, 首都圏, the Pacific side from 東海 to 四国, and around the 糸魚川–静岡構造線 fault zone; probabilities as of 2020-01-01, still the latest national edition — rates/figures may have changed since)
 
 ⚠️ Source: [J-SHIS portal](https://www.j-shis.bosai.go.jp/en/shm); 確率論的地震動予測地図 ("Probabilistic Seismic Hazard Maps") at the link.
 
@@ -326,20 +328,20 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 | Era | Code basis | Hazard rating |
 |---|---|---|
 | **Pre-1981 (旧耐震基準)** | 1950 建築基準法 (original) | 🔴 **Significant risk** — designed only to withstand JMA 5– without collapse; banks often refuse mortgage; ~25–40 % discount est. (inference: mortgage-refusal + collapse-risk depresses resale) |
-| **1981–2000 (新耐震基準)** | 1981 amendment effective 1981-06-01 | 🟡 Acceptable — withstand JMA 5+ without significant damage, JMA 6+ without collapse (per [building-code reference](https://resources.realestate.co.jp/buy/earthquake-building-codes-and-technology-in-japan/)) |
+| **1981–2000 (新耐震基準)** | 1981 amendment effective 1981-06-01 | 🟡 Acceptable — designed for almost no damage in a 震度5強 (JMA 5 Upper) quake and no life-threatening collapse in 震度6強–7 (JMA 6 Upper–7) (per [林野庁 summary of the 建築基準法 targets](https://www.rinya.maff.go.jp/j/mokusan/taishin.html), 2026) |
 | **2000+ (改正新耐震 / for wood-frame: 平成12年改正)** | 2000 amendment, particularly tightened wood-frame foundation + connector requirements | 🟢 Modern; introduced 住宅性能表示制度 with 耐震等級 1/2/3 (1.0×/1.25×/1.5× legal min) |
 | **2008+ tower 高層 RC** | 2007 改正 + JSCA-led base-isolation diffusion | 🟢 Many use 免震 (base isolation) or 制震 (damping) — outperform code |
 
-⚠️ The **1981 watershed is the single most material datum** in JP building diligence. Confirm 建築確認申請日 (building permit date — pre vs post 1981-06-01) on registry/contract; 完成 (kanseii — completion) date alone misleads.
+⚠️ The **1981 watershed is the single most material datum** in JP building diligence. The test is the 建築確認 date: the 確認済証交付年月日 printed on the 確認済証 or 検査済証 (on or after 1981-06-01 = new code). Without either certificate, MLIT's 重要事項説明 guidance falls back to the 表題登記 date and treats houses registered on or before 1981-12-31 (condominiums and business buildings: on or before 1983-05-31) as pre-1981 for the 耐震診断 disclosure ([MLIT 宅地建物取引業法の解釈・運用の考え方](https://www.mlit.go.jp/totikensangyo/const/content/001855526.pdf), edition in force 2025-04-01). For 住宅ローン控除 on a used home, the NTA accepts a build date of 1982-01-01 or later shown on the 登記事項証明書 ([NTA No.1211-3](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-3.htm)). 完成 (kansei — completion) date alone misleads.
 
 ### Mandatory disclosures (at sale)
 
 | Document | Required because | Source |
 |---|---|---|
-| **重要事項説明書 (jūyō jikō setsumeisho)** | 宅建業法 § 35 — must be explained by 宅地建物取引士 (Takken Shujisha) BEFORE contract | covers location, zoning, water/sewer, mortgage, defect history |
+| **重要事項説明書 (jūyō jikō setsumeisho)** | 宅建業法 § 35 — a 宅地建物取引士 (takken-shi) must explain it and hand it over BEFORE the contract is concluded | covers registered rights (incl. mortgages), planning and zoning limits, water/power/gas supply and drainage, and recent building-inspection results; MLIT's rules add where the property sits on the flood hazard maps (水防法) |
 | **物件状況等報告書** (property condition disclosure) | 宅建業法 standard practice | seller's known defects |
 | **設備表 (setsubi-hyō — equipment table)** | standard | what's included / functional status |
-| **既存住宅状況調査 (kichūshin)** | 2018 改正 宅建業法 § 34-2 — agent must offer + report results | not mandatory, but agents must inform buyer; ¥50,000–¥150,000 cost |
+| **建物状況調査 (既存住宅状況調査 — home inspection)** | 宅建業法 § 34-2 (1)(iv) — the brokerage contract must state whether the agent will arrange an inspector; § 35 then requires a recent inspection's results to be explained | not mandatory; no official fee scale — MLIT gives about ¥60,000 and up as a guide, varying with property size and inspector ([MLIT 建物状況調査活用の手引き](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001735147.pdf), April 2024 — rates/figures may have changed since) |
 | **既存住宅瑕疵保険 (existing-home defect insurance)** | optional, 5-year defect coverage typical | available post-kichūshin pass |
 | **管理に係る重要事項調査報告書** (for condos) | required for 区分所有 | 管理組合 financials, 修繕積立金 status, 大規模修繕 history |
 
@@ -349,8 +351,8 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 
 - Run by JER (Japan Earthquake Reinsurance) — public-private scheme, government as ultimate backstop
 - **Add-on to 火災保険 (fire insurance)** — cannot be standalone
-- Coverage cap: 50 % of fire-policy sum; max ¥50 M building / ¥10 M contents
-- Premiums vary 2–10× by 都道府県 (highest: 千葉, 東京, 神奈川, 静岡, 高知, 徳島, 和歌山, 三重)
+- Coverage cap: 30–50 % of the fire-policy sum (chosen within that band); max ¥50 M building / ¥10 M contents ([MOF 地震保険制度の概要](https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm), 2026)
+- Premiums vary up to ~3.8× by 都道府県 (computed: 27,500円 ÷ 7,300円 = 3.77 per 1,000万円 of cover on イ構造; highest rates in 千葉, 東京, 神奈川, 静岡, with 埼玉, 茨城, 徳島, 高知 close behind; 2026 data, source [MOF 基本料率](https://www.mof.go.jp/policy/financial_system/earthquake_insurance/standard_premiums.html))
 
 ### Climate change projections (JMA 気候変動監視レポート + IPCC AR6)
 
@@ -359,7 +361,7 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 - 熱帯夜 (tropical nights TN≥25°C): Tokyo summer becomes near-continuous tropical-night
 - Super-typhoons: intensity rise; track shift northward; Kyūshū, 紀伊半島, 関東 increasing exposure
 - Sea-level rise: +0.3–0.6 m by 2100 RCP4.5; +0.5–1.0 m RCP8.5 — Tokyo Bay, Ōsaka Bay coastal land + Kanagawa湾岸 + 沖縄 low-lying atolls
-- Precipitation: extreme rain events (1-hour 50 mm+) +20–30 % frequency by 2050
+- Precipitation: 1-hour 50 mm+ downpours are already about 1.5× as frequent (about 226 → 334 a year per 1,300 AMeDAS stations, 1976–85 vs 2015–24 averages); projected about 1.8× (2 °C scenario, RCP2.6) or 3.0× (4 °C, RCP8.5) for 2076–95 vs 1980–99, national averages ([JMA 日本の気候変動2025](https://www.data.jma.go.jp/cpdinfo/ccj/2025/html_honpen/cc2025_honpen_5.html))
 - Source: JMA reports — `https://www.data.jma.go.jp/cpdinfo/monitor/index.html` and IPCC AR6 East Asia Atlas
 
 ---
@@ -376,8 +378,8 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 - 上水道 (water supply): per **市町村 水道事業者** (municipal water utility) — ~1,300 entities. Major: 東京都水道局, 大阪市水道局, 横浜市水道局
 - 下水道 (sewer): per 市町村 公共下水道; some 流域下水道 (basin-wide) operated by 都道府県
 - Coverage:
-  - **上水道 普及率 (water coverage)**: ~98 % nationally (2023, MLIT)
-  - **下水道 普及率 (sewer coverage)**: ~81 % nationally (2023, MLIT) — **but heavily skewed**: 政令市 95–99 %, rural 町村 often 30–60 %, some <20 %
+  - **上水道 普及率 (water coverage)**: 98.3 % nationally (FY2024, as of 31 Mar 2025, [MLIT 水道普及率](https://www.mlit.go.jp/mizukokudo/watersupply/content/002007227.pdf))
+  - **下水道 普及率 (sewer coverage)**: 82.2 % nationally (FY2025, as of 31 Mar 2026, [MLIT/MAFF/MoE 汚水処理人口普及状況](https://www.mlit.go.jp/report/press/content/002017551.pdf)) — **but heavily skewed**: 99.5 % in municipalities of 1 M+ people, 70.9 % at 50,000–100,000 and 55.6 % under 50,000; by prefecture 東京 99.7 % vs 徳島 19.8 % (computed: 14,058 ÷ 14,102 = 99.7 % and 136 ÷ 687 = 19.8 %, thousand people on sewer ÷ population); 浄化槽 serve 9.5 % of the population nationally
 - Where mains sewer absent, individual treatment via **浄化槽 (jōkasō)** — combined-flow septic system, regulated by 浄化槽法 (1983); 5-人槽 to 50-人槽; annual maintenance contract with 保守点検業者 + 法定検査
 
 ### Verification
@@ -394,12 +396,12 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 
 | Scenario | Cost (JPY) |
 |---|---:|
-| Connection where mains available | ¥300,000–¥800,000 |
-| Mains sewer extension to property (if road has trunk) | ¥1,000,000–¥3,000,000 |
-| 浄化槽 install (5-人槽, new) | ¥800,000–¥1,500,000 |
-| 浄化槽 annual maintenance + 法定検査 | ¥30,000–¥60,000/yr |
-| 浄化槽 → mains conversion (full demolish + reconnect) | ¥1,500,000–¥3,500,000 |
-| 井戸 (well) → 上水 conversion | ¥500,000–¥1,500,000 |
+| Connection where mains available | est. ¥300,000–¥800,000 (no national fee scale — connection charges are set by each 市町村 water/sewer utility and the plumbing by the contractor; range not from a price source, ask the 上下水道課 for its schedule and get quotes) |
+| Mains sewer extension to property (if road has trunk) | est. ¥1,000,000–¥3,000,000 (contractor range, not from a price source; scales with pipe run and road works — get ≥2 quotes) |
+| 浄化槽 install (5-人槽, new) | ¥837,000 (通常型) to ¥1,020,000 (高度処理型) standard installation cost ([環境省 浄化槽整備に係る予算制度](https://www.env.go.jp/recycle/jokaso/grant/pdf/yosanseido.pdf); same figures in its July 2024 briefing — rates/figures may have changed since); site conditions move actual quotes |
+| 浄化槽 annual maintenance + 法定検査 | ¥51,343/yr average for a conventional (構造例示型) 5-人槽 in municipal 公共浄化槽 schemes (保守点検 + 清掃 + 11条検査), ¥66,992 with blower electricity; privately installed tanks of the same type averaged ¥44,717 for 保守点検 + 清掃 alone ([環境省 浄化槽の法定検査及び維持管理の実態把握 調査報告書](https://www.env.go.jp/recycle/jokaso/manual/report/hotei_seibi/pdf/r05_hotei_seibi.pdf), March 2024 — rates/figures may have changed since) |
+| 浄化槽 → mains conversion (full demolish + reconnect) | est. ¥1,500,000–¥3,500,000 (contractor range, not from a price source; for scale, 環境省 subsidises up to ¥300,000 of in-house re-piping when a 単独 septic tank is replaced by a 合併処理浄化槽, a septic upgrade rather than a mains hookup — get ≥2 quotes) |
+| 井戸 (well) → 上水 conversion | est. ¥500,000–¥1,500,000 (contractor range, not from a price source; depends on the distance to the water main and the utility's connection charge — get quotes) |
 
 ---
 
@@ -407,20 +409,20 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 
 | Item | Cost (JPY) |
 |---|---:|
-| 司法書士 (judicial scrivener, residential transfer) | ¥50,000–¥150,000 |
-| 仲介手数料 (agent commission, max statutory) | 3 % + ¥60,000 + 消費税 |
-| 印紙税 (stamp duty, ¥10M–¥100M sale contract; reduced rate for contracts made by 2027-03-31, standard ¥20,000–¥60,000; extension to 2030-03-31 requested, NOT adopted; 2026 data, source [NTA No.7108](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | ¥10,000–¥30,000 |
+| 司法書士 (judicial scrivener, residential transfer; est.; 日司連 survey average 56,678円 for a sale transfer of land + building assessed at 1,000万円, 94,887円 when the scrivener also prepares an identity-verification report (本人確認情報) on a seller they have not met; 2024 data, source [日司連 報酬アンケート](https://www.shiho-shoshi.or.jp/cms/wp-content/uploads/2024/11/2a2e2c594bc4cd9ff2ca0f6d916db85e.pdf) — rates/figures may have changed since) | ¥50,000–¥150,000 |
+| 仲介手数料 (agent commission, max statutory; 低廉な空家等 at 800万円 or less: up to 30万円 × 1.1 (2024 data, source [MLIT](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001749923.pdf) — rates/figures may have changed since)) | 3 % + ¥60,000 + 消費税 |
+| 印紙税 (stamp duty, ¥10M–¥100M sale contract; reduced rate for contracts made by 2027-03-31, standard ¥20,000–¥60,000; extension to 2030-03-31 requested, NOT adopted; 2026 data, source [NTA No.7108](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm) + [NTA No.7140](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7140.htm) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | ¥10,000–¥30,000 |
 | 不動産取得税 (land + residential buildings, until 2027-03-31, 宅地等 on ½ 評価額; non-residential buildings 4 %; extension to 2030-03-31 requested, NOT adopted; 2026 data, source [東京都主税局](https://www.tax.metro.tokyo.lg.jp/kazei/real_estate/fudosan) + [MLIT 令和9年度税制改正要望](https://www.mlit.go.jp/page/content/002018722.pdf)) | 3 % × 評価額 |
-| 登録免許税 (land 1.5 %; building 0.15–0.3 %) | reduced rates until 2029-03-31 (land) / 2027-03-31 (building) |
-| 既存住宅状況調査 (kichūshin home inspection) | ¥50,000–¥150,000 |
-| 火災保険 (fire ins. 5-yr lump for ¥30M structure) | ¥30,000–¥80,000/yr equivalent |
-| 地震保険 add-on (varies by 都道府県) | ¥10,000–¥120,000/yr |
-| 管理費 (condo monthly admin fee) | ¥10,000–¥40,000/mo |
-| 修繕積立金 (sinking fund, condo monthly) | ¥10,000–¥30,000/mo (rises sharply with age) |
-| Akiya renovation (interior+system, 100 m² wood) | ¥5M–¥15M typical |
-| Akiya full structural rebuild | ¥15M–¥30M |
-| Demolition (100 m² wood) | ¥1.5M–¥3M |
-| **Total transaction cost (buyer side, residential)** | **~6–10 % of price** |
+| 登録免許税 (land 1.5 %; building 0.15–0.3 %; 2026 data, source [NTA No.7191](https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm)) | reduced rates until 2029-03-31 (land) / 2027-03-31 (building) |
+| 既存住宅状況調査 (kizon jūtaku jōkyō chōsa — home inspection; est., not calibrated against a published fee survey — get quotes; qualified inspectors can be found through the search pages listed by [MLIT](https://www.mlit.go.jp/jutakukentiku/house/kisonjutakuinspection.html)) | ¥50,000–¥150,000 |
+| 火災保険 (fire ins. 5-yr lump for ¥30M structure; est., not calibrated against published premiums: [GIROJ](https://www.giroj.or.jp/ratemaking/fire/) computes fire reference pure rates (参考純率) by building structure and location but does not publish them, and each insurer sets its own loading — compare quotes) | ¥30,000–¥80,000/yr equivalent |
+| 地震保険 add-on (varies by 都道府県; computed for the maximum cover on a ¥30M structure, ¥30M × 50 % = ¥15 M: 7,300円–41,100円 per 1,000万円 × 1.5 = ¥10,950–¥61,650, before 10–50 % discounts; 2026 data, source [MOF 基本料率](https://www.mof.go.jp/policy/financial_system/earthquake_insurance/standard_premiums.html) + [MOF 地震保険](https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm)) | ¥10,950–¥61,650/yr |
+| 管理費 (condo monthly admin fee; est. range; national average 11,503円 per unit excluding parking-fee transfers, 2023 data, source [MLIT 令和5年度マンション総合調査](https://www.mlit.go.jp/jutakukentiku/house/content/001750161.pdf) — rates/figures may have changed since) | ¥10,000–¥40,000/mo |
+| 修繕積立金 (sinking fund, condo monthly; est. range; national average 13,054円 per unit, and 47.1 % of condos use a stepped-increase plan (段階増額積立方式); 2023 data, source [MLIT 令和5年度マンション総合調査](https://www.mlit.go.jp/jutakukentiku/house/content/001750161.pdf) — rates/figures may have changed since) | ¥10,000–¥30,000/mo (often stepped up over time) |
+| Akiya renovation (interior+system, 100 m² wood; est., not calibrated against a published cost survey — get contractor quotes after a 既存住宅状況調査) | ¥5M–¥15M typical |
+| Akiya full structural rebuild (est., not calibrated against a published cost survey — get contractor quotes) | ¥15M–¥30M |
+| Demolition (100 m² wood; est., not calibrated against a published cost survey — get contractor quotes) | ¥1.5M–¥3M |
+| **Total transaction cost (buyer side, residential; est.: the commission alone at ¥50 M is (¥50 M × 3 % + ¥60,000) × 1.1 = ¥1,716,000 = 3.4 % (computed); registration and acquisition taxes, 司法書士, stamp duty and loan fees make up the rest)** | **~6–10 % of price** |
 
 ## Active fiscal incentives (2025–26)
 
@@ -481,7 +483,7 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 | **保健所 (hokenjō)** | 民泊 license verification + 旅館業 license |
 | **国税庁 + 税務署** | 路線価, 確定申告, 譲渡所得 |
 | **司法書士 (judicial scrivener)** | Final transfer, registration filing |
-| **宅地建物取引士 (Takken Shujisha)** | 重要事項説明 — must be explained by licensed agent in person |
+| **宅地建物取引士 (takken-shi)** | 重要事項説明 — must be explained by licensed agent in person |
 | **全国宅地建物取引業協会連合会 (ハトマーク)** + **全日本不動産協会 (ウサギマーク)** | Agent licensing verification |
 | **マンション管理組合** (for condos) | 修繕積立金 status, 長期修繕計画, 大規模修繕 history |
 | **内閣府 — 重要土地等調査法担当** | 注視区域 / 特別注視区域 designation check |
@@ -540,12 +542,22 @@ Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jut
 **Confidence**: **HIGH** for cadastre/seismic-standard/national-tax/transaction-cost (all 国税庁 + MLIT primary, multi-source corroborated). **MEDIUM** for current akiya market dynamics (highly local, 1,700+ municipalities — start with municipal akiya bank for parcel-level), municipal-level minpaku rules (per-ward overlay on top of the national 180-day cap, which an art.18 条例 may cut to zero days for new filings since the 2026-07-15 technical advice; Tokyo ward 条例 change between Oct 2026 and Jan 2027; verify via 保健所), and condominium 修繕積立金 trajectory (per-building, requires 管理組合 financials review).
 **Last verified**: 2026-08-07 (the two `--price` MLIT primary-source bullets re-verified 2026-09-18 — 不動産情報ライブラリ replaced the 土地総合情報システム from 1 Apr 2024; the +5.00 % YoY figure on the same section was not re-checked). BoJ policy-rate path and 重要土地等調査法 notification duty re-verified 2026-09-24 in the October regwatch wave; Flat 35 figures not re-checked. Finance / rental / tax tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Finance / rental / risks / tax tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). `--rental` minpaku overlay (2026-07-15 zero-day advice, Kyoto, Ōsaka, Tokyo wards) and `--tax` transaction-tax rows plus the inheritance-valuation notes re-verified 2026-10-21 (sources inline; Tokyo-ward limbs partly secondary, flagged in place). `--rental` Tokyo-ward limbs for 渋谷区, 港区, 中野区 and 新宿区's current rule re-verified 2026-10-28 against ward and ward-assembly sources (中野区 amendment passed 2026-10-16, in force 2027-04-01).
 
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| Cost benchmarks (JP 2026) | 2026-12-01 | 2026-12-01 maintenance run | Registration, stamp-duty and commission rows confirmed against 国税庁 and MLIT. The earthquake-insurance range is recomputed from the MOF rate table, condo fees are anchored to MLIT's 2023 マンション総合調査 averages, scrivener fees to the 2024 日司連 survey, and the renovation, demolition, inspection and fire-insurance ranges are marked as estimates. |
+
 ## Extension TODOs (deepen on first real run)
 
 - [ ] Per-都道府県 路線価 extraction tooling (NTA publishes annual JSON-ish PDF maps July)
 - [ ] 23-ward minpaku ordinance scrape (each Tokyo 区 has its own 条例; priority — ward rules change between Oct 2026 and Jan 2027, see the Tokyo entries in shared/regulatory-watch.md)
 - [ ] 自治体 akiya bank aggregator (LIFULL covers ~700+; ~1,000 municipalities still self-host)
-- [ ] 1981 vs 2000 build-era flag automation from 不動産登記簿 (建築確認年月日 field)
+- [ ] 1981 vs 2000 build-era flag automation from the 確認済証交付年月日 (fallback: the registry's 表題登記 date with MLIT's 1981-12-31 / 1983-05-31 cut-offs)
 - [ ] 重要土地等調査法 注視区域 polygon overlay (内閣府 publishes zone maps as PDF; geocoding TODO)
 - [ ] 浄化槽 vs mains sewer signal extraction from listing 重要事項説明 boilerplate
 - [ ] 旧法借地権 vs 新法借地権 inheritance complications playbook
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed Cost benchmarks (JP 2026); still open `--price`, `--tax`, `--rental`, `--work=<profession>`, `--risks`, `--mains`.

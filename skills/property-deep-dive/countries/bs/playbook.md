@@ -2,7 +2,7 @@
 
 ISO2: `bs`. Status: ✅ Fully populated (researched 2026-05-07).
 
-> **Critical framing — read first**: The Bahamas is a **no-income-tax common-law jurisdiction** with English-style conveyancing inherited from the British era. There is **NO personal income tax, NO capital gains tax, NO inheritance / estate tax, NO gift tax, NO wealth tax, and NO general corporate income tax for non-financial businesses**. What IS taxed: **annual Real Property Tax (RPT)**, **Stamp Duty + VAT on conveyances** (combined ~10% on most transactions, split by convention), **annual business licence + Business Licence Tax**, and **VAT (10%) on most goods and services since 2022**. **Foreign buyers** purchase on broadly equal footing with Bahamians under the **International Persons Landholding Act 1993 (IPLA)**, with a **registration vs permit** distinction depending on parcel size and use. The **currency (BSD)** is **pegged 1:1 to the USD** since 1973 — USD circulates interchangeably in property transactions. **Hurricane risk is the dominant physical risk** — the Atlantic hurricane belt traverses the archipelago annually (Jun–Nov, peak Aug–Oct); **Hurricane Dorian (Sep 2019)** destroyed an estimated 75%+ of homes on parts of Abaco and Grand Bahama and remains the calibration event for insurance + building-code conversations. **Confirm** any IPLA registration / permit requirement, the **Real Property Tax** band applicable, the **Stamp Duty + VAT split** at the contract stage, and the **insurance availability + cost** for the specific island/parcel **BEFORE any binding step**. Authoritative primary sources: **[Department of Inland Revenue (DIR)](https://inlandrevenue.finance.gov.bs/value-added-tax/about-vat/)**, **[Bahamas Investment Authority (BIA, Office of the Prime Minister)](https://www.bahamas.gov.bs/investment)**, **[Central Bank of The Bahamas (CBOB)](https://www.centralbankbahamas.com/)**, **[Bahamas National Statistical Institute (BNSI)](https://www.bahamas.gov.bs/statistics)**, **[Department of Lands and Surveys](https://www.bahamas.gov.bs/)**, **[Registrar General's Department](https://www.bahamas.gov.bs/)**.
+> **Critical framing — read first**: The Bahamas is a **no-income-tax common-law jurisdiction** with English-style conveyancing inherited from the British era. There is **NO personal income tax, NO capital gains tax, NO inheritance / estate tax, NO gift tax, NO wealth tax, and NO general corporate income tax for non-financial businesses**. What IS taxed: **annual Real Property Tax (RPT)**, **VAT on conveyances** (it replaced stamp duty on land transfers: 10% for foreign buyers, 2.5–10% by value band for Bahamian buyers, split by convention), **annual business licence + Business Licence Tax**, and **VAT (10%) on most goods and services since 2022**. **Foreign buyers** purchase on broadly equal footing with Bahamians under the **International Persons Landholding Act 1993 (IPLA)**, with a **registration vs permit** distinction depending on parcel size and use. The **currency (BSD)** is **pegged 1:1 to the USD** since 1973 — USD circulates interchangeably in property transactions. **Hurricane risk is the dominant physical risk** — the Atlantic hurricane belt traverses the archipelago annually (Jun–Nov, peak Aug–Oct); **Hurricane Dorian (Sep 2019)** affected more than 75% of dwellings on Abaco and severely damaged about 57% (far fewer on Grand Bahama — IDB/ECLAC assessment) and remains the calibration event for insurance + building-code conversations. **Confirm** any IPLA registration / permit requirement, the **Real Property Tax** band applicable, the **conveyance-VAT rate and split** at the contract stage, and the **insurance availability + cost** for the specific island/parcel **BEFORE any binding step**. Authoritative primary sources: **[Department of Inland Revenue (DIR)](https://inlandrevenue.finance.gov.bs/value-added-tax/about-vat/)**, **[Bahamas Investment Authority (BIA, Office of the Prime Minister)](https://www.bahamas.gov.bs/investment)**, **[Central Bank of The Bahamas (CBOB)](https://www.centralbankbahamas.com/)**, **[Bahamas National Statistical Institute (BNSI)](https://www.bahamas.gov.bs/statistics)**, **[Department of Lands and Surveys](https://www.bahamas.gov.bs/)**, **[Registrar General's Department](https://www.bahamas.gov.bs/)**.
 
 ## Country profile
 
@@ -21,7 +21,7 @@ ISO2: `bs`. Status: ✅ Fully populated (researched 2026-05-07).
 - **Title concept**: **Freehold (fee simple)** dominant; **leasehold** (typically Crown Land 21–99 years) common on certain Family Islands and developmental sites; **commonage** (a Bahamian peculiarity — see Title Chain section) materially affects parts of Eleuthera, Cat Island, Long Island, Exuma.
 - **Recent reforms (12-month watchlist)**:
   - **VAT rate 10%** since 1 Jan 2022 (7.5% on 1 Jan 2015 → 12% on 1 Jul 2018 → reduced to 10% on 1 Jan 2022). Verify at [DIR — About VAT](https://inlandrevenue.finance.gov.bs/value-added-tax/about-vat/).
-  - **Stamp Duty / VAT-on-conveyance restructuring** — historically 10% Stamp Duty was the conveyance tax; subsequent reforms migrated most of this into VAT-on-conveyance to align with VAT framework. **Foreign buyers pay flat 10%** VAT-on-Conveyance on the full purchase price; Bahamian first-time / domicile (BDR) buyers access a graduated 2.5% → 10% scale. The 50/50 buyer/seller split is still customary, but the flat 10% applies first (2026-05-27 verified, source Higgs & Johnson 2025 + BREA + bahamas.gov.bs DIR procedures PDF).
+  - **Stamp Duty / VAT-on-conveyance restructuring** — stamp duty on real property was replaced by VAT on 1 Jul 2019, and the Stamp (Amendment) Act 2022 removed transfers of land from the Stamp Act. **Foreign buyers pay flat 10%** VAT-on-Conveyance on the full value (VAT Act Third Schedule item (3A), in force 1 Jul 2023); Bahamian buyers (citizens and permanent residents with a right to work) pay a graduated 2.5% → 10% scale. The 50/50 buyer/seller split is still customary (2026-12-01 verified, source VAT (Amendment) Acts 2022 + 2023, BREA, Lennox Paton).
   - **2025 VAT real-estate procedure reform** (eff. **1 Jul 2025**): VAT invoice from DIR **required before completing** the transaction; **30-day declaration** window when conveying beneficial interests; **3% joint-and-several penalty** on non-compliance; B$1,000 deposit for advance-ruling applications (2026-05-27 verified, source Higgs & Johnson tax legislative updates 2025).
   - **Real Property Tax (RPT) bands** indexed by Ministry of Finance / DIR via annual budget communication — verify current bands at [DIR — Real Property Tax](https://inlandrevenue.finance.gov.bs/real-property-tax/).
   - **Economic Permanent Residence (EPR) threshold**: minimum real-estate investment **B$1,000,000** effective **1 Jan 2025** (raised from B$750,000; **10-year minimum-hold clawback rule** — Immigration Board may revoke residence status if investment liquidated within 10 years) — verify current threshold + accelerated-processing investment band at [BIA](https://www.bahamas.gov.bs/investment) (2026-05-27 verified, source Fragomen + UNCTAD Investment Policy Monitor).
@@ -52,7 +52,7 @@ This section determines whether a transaction is even legally possible — and w
 | **Bahamian permanent resident with right to work** | Full freehold; no IPLA registration required |
 | **International (non-Bahamian) buyer — residential ≤ 5 acres for owner-occupation OR rental within a defined development** | **Registration only** (post-completion filing with the Registrar General + IPLA registration with DIR). No prior permit required. This is the standard pathway for most foreign buyers of single-family homes or condominiums in subdivisions. |
 | **International buyer — undeveloped land OR property > 5 acres OR commercial OR for development/rental outside a defined development** | **Permit required** from the Bahamas Investment Authority (BIA) **before** completion. Application + government processing fee + due-diligence; processing typically 60–120 days (verify current SLA at BIA). |
-| **Bahamian Domicile Resolution (BDR)** beneficiary | Specific reduced Stamp Duty/VAT rate available where the buyer formally resolves Bahamian domicile under the [Stamp Act / Domicile Act framework] — verify exact current eligibility + reduced-rate at DIR / Ministry of Finance |
+| **Bahamian buyer** (citizen or permanent resident with a right to work) | Graduated 2.5% → 10% VAT-on-Conveyance scale instead of the flat 10% foreign-person rate; a citizen buying a first home can claim the first-home rate (VAT Act Third Schedule items (2), (3)) — verify current criteria at DIR |
 | **Trust / IBC / corporate holding** | Permitted; subject to **Beneficial Ownership Register** disclosure (Register of Beneficial Ownership Act 2018, as amended). Bahamian holding companies often used for estate-planning + privacy + asset protection. A conveyance into a trust is currently subject to VAT but exempt from stamp tax (DIR VAT Guidance for Land and Property, 2015); removal of VAT on transfers into trusts for specified beneficiaries incl. family members was announced 23 Sep 2026 and is not yet legislated — see § Future risk. |
 
 (Source: [International Persons Landholding Act 1993](http://laws.bahamas.gov.bs/) + BIA practice notes — *verify current acreage/use thresholds at BIA before contract*)
@@ -115,35 +115,35 @@ The Bahamas operates an **Economic Permanent Residence (EPR)** route administere
 
 | Market / area | USD/m² (typical, mid-market) | USD/sqft equivalent | Notes |
 |---|---:|---:|---|
-| **Lyford Cay (New Providence — gated luxury)** | $9,000–$25,000+ | ~$840–$2,300+ | Premium gated; oceanfront commands top end |
-| **Albany (New Providence — gated luxury)** | $8,000–$20,000+ | ~$745–$1,860+ | Tiger Woods / Justin Timberlake-era development |
-| **Ocean Club Estates (Paradise Island)** | $9,000–$22,000+ | ~$840–$2,050+ | Luxury gated; golf + beach |
-| **Old Fort Bay (New Providence)** | $7,000–$18,000+ | ~$650–$1,675+ | Premium gated west coast |
-| **Cable Beach / West Bay Street (New Providence)** | $3,500–$7,000 | ~$325–$650 | Established mid-luxury beachfront |
-| **Sandyport (New Providence)** | $4,000–$7,500 | ~$370–$700 | Gated waterway community |
-| **Nassau central / east (mid-market)** | $1,500–$3,500 | ~$140–$325 | Local-market typical |
-| **Paradise Island condos** | $4,500–$9,000 | ~$420–$835 | Beach/marina-front |
-| **Baker's Bay (Great Guana Cay, Abaco — luxury gated)** | $9,000–$22,000+ | ~$840–$2,050+ | Discovery Land Co. development |
-| **Abaco central / Marsh Harbour (post-Dorian recovering)** | $1,500–$4,500 | ~$140–$420 | Material discount post-2019; market re-pricing |
-| **Eleuthera (Harbour Island / Pink Sands premium)** | $5,000–$15,000+ | ~$465–$1,395+ | Iconic pink-sand premium |
-| **Eleuthera (mainland — Governor's Harbour, Tarpum Bay)** | $1,500–$4,500 | ~$140–$420 | Family-Island typical |
-| **Exuma (Great Exuma — Emerald Bay / Grand Isle)** | $3,500–$8,000+ | ~$325–$745+ | Emerald Bay development premium |
-| **Exuma (mainland Family Island)** | $1,500–$4,000 | ~$140–$370 | Outside developments |
-| **Grand Bahama / Freeport (post-Dorian + economic-decline)** | $1,000–$3,000 | ~$95–$280 | Material discount; long-term recovery thesis |
-| **Long Island / Cat Island / San Salvador (remote Family Islands)** | $800–$2,500 | ~$75–$235 | Thin market; access constrained |
+| **Lyford Cay (New Providence — gated luxury)** | est. $9,000–$25,000+ | ~$840–$2,300+ | Premium gated; oceanfront commands top end |
+| **Albany (New Providence — gated luxury)** | est. $8,000–$20,000+ | ~$745–$1,860+ | Tiger Woods / Justin Timberlake-era development |
+| **Ocean Club Estates (Paradise Island)** | est. $9,000–$22,000+ | ~$840–$2,050+ | Luxury gated; golf + beach |
+| **Old Fort Bay (New Providence)** | est. $7,000–$18,000+ | ~$650–$1,675+ | Premium gated west coast |
+| **Cable Beach / West Bay Street (New Providence)** | est. $3,500–$7,000 | ~$325–$650 | Established mid-luxury beachfront; Q3 2026 closed-sale averages: West Bay Street $473/sqft (11 sales), Cable Beach $904/sqft (3 sales) — Cable Beach above this range |
+| **Sandyport (New Providence)** | est. $4,000–$7,500 | ~$370–$700 | Gated waterway community |
+| **Nassau central / east (mid-market)** | est. $1,500–$3,500 | ~$140–$325 | Local-market typical; New Providence's Q3 2026 closed-sale average was $487/sqft across all areas, luxury included (48 sales) |
+| **Paradise Island condos** | est. $4,500–$9,000 | ~$420–$835 | Beach/marina-front |
+| **Baker's Bay (Great Guana Cay, Abaco — luxury gated)** | est. $9,000–$22,000+ | ~$840–$2,050+ | Discovery Land Co. development |
+| **Abaco central / Marsh Harbour (post-Dorian recovering)** | est. $1,500–$4,500 | ~$140–$420 | Material discount post-2019; market re-pricing; Q3 2026 closed-sale averages: Abaco $531/sqft (20 sales), Treasure Cay $457/sqft (9 sales) — above this range |
+| **Eleuthera (Harbour Island / Pink Sands premium)** | est. $5,000–$15,000+ | ~$465–$1,395+ | Iconic pink-sand premium; Harbour Island & Spanish Wells averaged $254/sqft on 3 closed sales in Q3 2026 — too few to re-price the range |
+| **Eleuthera (mainland — Governor's Harbour, Tarpum Bay)** | est. $1,500–$4,500 | ~$140–$420 | Family-Island typical; Eleuthera averaged $482/sqft on 8 closed sales in Q3 2026 — above this range |
+| **Exuma (Great Exuma — Emerald Bay / Grand Isle)** | est. $3,500–$8,000+ | ~$325–$745+ | Emerald Bay development premium |
+| **Exuma (mainland Family Island)** | est. $1,500–$4,000 | ~$140–$370 | Outside developments; Exuma averaged $733/sqft on 7 closed sales in Q3 2026, all areas |
+| **Grand Bahama / Freeport (post-Dorian + economic-decline)** | est. $1,000–$3,000 | ~$95–$280 | Material discount; long-term recovery thesis; Q3 2026 closed-sale average $142/sqft (14 sales) |
+| **Long Island / Cat Island / San Salvador (remote Family Islands)** | est. $800–$2,500 | ~$75–$235 | Thin market; access constrained; Long Island's one residential sale in Q3 2026 closed at $175/sqft |
 
-(Sources: MLS Bahamas + HG Christie + Damianos Sotheby's + Global Property Guide Q3 2024 + Knight Frank Caribbean Insight 2024 — secondary-aggregator data; *per listing — verify with attorney + DLS survey on visit*)
+(Ranges: est. from listing platforms — MLS Bahamas, HG Christie, Damianos Sotheby's — not re-derived from closed sales. Calibration: Graham Real Estate's Q3 2026 report, a broker's closed-sale data (secondary tier), gives an average of $461/sqft across Abaco, Eleuthera, Exuma, Grand Bahama, Long Island and New Providence (98 sales) and $487/sqft for New Providence; the per-area averages in the Notes column come from the same report, which does not break out the gated estates (2026 data, source [Graham Real Estate Q3 2026](https://grahamrealestate.com/blog/q3-2026-bahamas-real-estate-market-report)). At 10.764 sqft per m², $461/sqft is about $4,962/m² (computed: 461 × 10.764 ≈ 4,962). *Per listing — verify with attorney + DLS survey on visit*)
 
 ### Trend 2022 → 2026
 
-- **Luxury New Providence + Paradise Island + branded estates**: appreciating ~5–10% YoY in USD-denominated transactions (Sotheby's + Knight Frank commentary; *secondary tier*) — driven by US/Canadian/UK foreign-buyer demand + tax-haven structural appeal.
-- **Abaco recovery**: Hurricane Dorian (Sep 2019) caused ~75%+ residential damage on parts of Abaco + Grand Bahama; subsequent 2020–2024 price recovery uneven; **Baker's Bay recovered fastest**; Marsh Harbour / Treasure Cay / Hope Town slower.
+- **Luxury New Providence + Paradise Island + branded estates**: appreciating est. ~5–10% YoY in USD-denominated transactions (broker commentary, secondary tier; no official price index was found) — driven by US/Canadian/UK foreign-buyer demand + tax-haven structural appeal. Calibration: across all segments of the islands Graham Real Estate covers, the median sale price rose 14.7% year on year, from $643,000 to $737,500, in Q3 2026 (2026 data, source [Graham Real Estate Q3 2026](https://grahamrealestate.com/blog/q3-2026-bahamas-real-estate-market-report)).
+- **Abaco recovery**: Hurricane Dorian (Sep 2019) affected more than 75% of dwellings on Abaco and severely damaged about 57%; on Grand Bahama, of 2,879 affected houses 8.0% had catastrophic and 8.5% significant structural damage (2019 data, source [IDB/ECLAC Dorian assessment](https://publications.iadb.org/publications/english/document/Assessment-of-the-Effects-and-Impacts-of-Hurricane-Dorian-in-the-Bahamas.pdf) — rates/figures may have changed since). The 2020–2024 price recovery was uneven (est., broker commentary — no official price series was found): **Baker's Bay recovered fastest**; Marsh Harbour / Treasure Cay / Hope Town slower.
 - **Grand Bahama / Freeport**: structural decline pre-Dorian (Hutchison Whampoa exit + post-2008 financial crisis); Dorian compounded; recovery thesis depends on reinvestment.
 - **Family Islands** (Eleuthera mainland, Long Island, Cat Island): thin market, episodic sales; pricing highly individual (waterfront vs interior; access vs remote).
 
 ### Compute
 
-1. USD/m² = price ÷ built-area m² (usually quoted in **square feet** in The Bahamas — convert: 1 m² = 10.764 sqft).
+1. USD/m² = price ÷ built-area m² (usually quoted in **square feet** in The Bahamas — convert: 1 ft = 0.3048 m exactly, so 1 m² = 1 ÷ 0.09290304 ≈ 10.764 sqft, computed).
 2. Compare to ≥ 3 active MLS Bahamas + HG Christie + Damianos comparables in the same community / subdivision (community + waterfront-status matter more than island average).
 3. **Listing convention**: most listings quote **price in USD** (or USD-equivalent BSD given the 1:1 peg) + **square footage built** + **lot square footage**. Clarify which.
 4. **Trap — area definitions**: built-up area (BUA / heated/cooled), gross area (incl. covered porches), lot area (land only). Listings often quote the largest of these without flagging.
@@ -161,7 +161,7 @@ The Bahamas operates an **Economic Permanent Residence (EPR)** route administere
 - **Crown Land**: state-owned land; lease terms 21 / 99 years typical; buyback/extension at Crown discretion
 - **IPLA Registration / Permit**: post- or pre-completion filing for international buyers
 - **Real Property Tax (RPT)**: annual tax, banded by use + value
-- **Stamp Duty / VAT-on-Conveyance**: combined transaction tax (~10% above B$100k threshold)
+- **VAT-on-Conveyance**: the transaction tax that replaced stamp duty on land transfers (10% flat for foreign buyers; 2.5–10% by value band for Bahamian buyers)
 
 ---
 
@@ -207,13 +207,13 @@ The Bahamas does **NOT publish a public AADT (Annual Average Daily Traffic) port
 
 ## Section: `--tax`
 
-> **Headline**: The Bahamas has **NO personal income tax**, **NO capital gains tax**, **NO inheritance / estate / gift tax**, **NO wealth tax**, **NO withholding tax on dividends/interest**, and **NO general corporate income tax for non-financial domestic businesses**. What IS taxed: **annual Real Property Tax (RPT)**, **Stamp Duty + VAT on conveyances**, **VAT (10%) on most goods/services since 2022**, **Business Licence Tax** (turnover-based), **import duties** on most goods, and **National Insurance contributions** (employment-related). This makes the Bahamas one of the world's lowest-tax jurisdictions for individual property owners.
+> **Headline**: The Bahamas has **NO personal income tax**, **NO capital gains tax**, **NO inheritance / estate / gift tax**, **NO wealth tax**, **NO withholding tax on dividends/interest**, and **NO general corporate income tax for non-financial domestic businesses**. What IS taxed: **annual Real Property Tax (RPT)**, **VAT on conveyances** (it replaced stamp duty on land transfers: 10% for a foreign buyer, 2.5–10% by value band for Bahamian buyers), **VAT (10%) on most goods/services since 2022**, **Business Licence Tax** (turnover-based), **import duties** on most goods, and **National Insurance contributions** (employment-related). This makes the Bahamas one of the world's lowest-tax jurisdictions for individual property owners.
 
 ### Annual property tax — Real Property Tax (RPT)
 
 Governed by the **[Real Property Tax Act, Chapter 375](http://laws.bahamas.gov.bs/)** + annual budget amendments. Administered by the **[Department of Inland Revenue (DIR)](https://inlandrevenue.finance.gov.bs/real-property-tax/)**.
 
-**Owner-occupied residential property — Bahamians and holders of a certificate of permanent residence with a right to work only** (Real Property Tax (Amendment) Act 2026, No. 21 of 2026, in force 1 Jul 2026; foreign permit-holders fall in the separate foreign owner-occupied class below) — graduated bands (verify current bands at DIR; figures reflect Real Property Tax Act consolidated framework as commonly published 2024–2025):
+**Owner-occupied residential property — Bahamians and holders of a certificate of permanent residence with a right to work only** (Real Property Tax (Amendment) Act 2026, No. 21 of 2026, in force 1 Jul 2026; foreign permit-holders fall in the separate foreign owner-occupied class below) — graduated bands (2026 data, source [DIR RPT FAQ](https://inlandrevenue.finance.gov.bs/real-property-tax/faqs-rpt/) Q10; the 2026 Act amended eligibility and the cap proviso, not these bands — verify at DIR):
 
 | Market value (B$) | Annual RPT rate |
 |---|---|
@@ -222,7 +222,7 @@ Governed by the **[Real Property Tax Act, Chapter 375](http://laws.bahamas.gov.b
 | **Above $500,000** | **1.0%** (DIR RPT FAQ Q10) |
 | **Annual cap** | total owner-occupied tax "shall not exceed one hundred and fifty thousand dollars" — **B$150,000** (2026 data, source Real Property Tax (Amendment) Act 2026 No. 21 of 2026 s.3(a)); a 0.5% band above $5M is not in DIR RPT FAQ Q10 — `data not publicly available — verify at DIR` |
 
-(Sources: [DIR RPT FAQ](https://inlandrevenue.finance.gov.bs/real-property-tax/faqs-rpt/) Q10 for bands + [Real Property Tax (Amendment) Act 2026](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2026/2026-0021A/2026-0021A.pdf) for eligibility and cap — *the DIR FAQ has not been updated for the 2026 Act; confirm with DIR in writing*.) **Foreign owner-occupied property (new class, in force 1 Jul 2026)**: a non-Bahamian holding a residence permit / annual work permit (Immigration Act Ch. 191) or a Home Owner Resident Permit (IPLA Ch. 140) who occupies the property exclusively as a dwelling on a permanent or seasonal basis pays **0.625% on value up to B$1,000,000 and 1% above**, annual cap **B$200,000** — no exempt first slice in the Act text (2026 data, source Act No. 21 of 2026 s.3(b)). A foreign owner without such a permit is not owner-occupied — confirm the applicable schedule with DIR.
+(Sources: [DIR RPT FAQ](https://inlandrevenue.finance.gov.bs/real-property-tax/faqs-rpt/) Q10 for bands + [Real Property Tax (Amendment) Act 2026](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2026/2026-0021A/2026-0021A.pdf) for eligibility and cap — *the DIR FAQ has not been updated for the 2026 Act; confirm with DIR in writing*.) **Foreign owner-occupied property (new class, in force 1 Jul 2026)**: a non-Bahamian holding a residence permit / annual work permit (Immigration Act Ch. 191) or a Home Owner Resident Permit (IPLA Ch. 140) who occupies the property exclusively as a dwelling on a permanent or seasonal basis pays **0.625% on value up to B$1,000,000 and 1% above** ("five-eighths of one per centum" up to "one million dollars", "one per centum" above), annual cap **B$200,000** ("two hundred thousand dollars") — no exempt first slice in the Act text (2026 data, source Act No. 21 of 2026 s.3(b)). A foreign owner without such a permit is not owner-occupied — confirm the applicable schedule with DIR.
 
 **Residential non-owner-occupied (≤4 units)** — per DIR FAQ:
 
@@ -246,20 +246,20 @@ Governed by the **[Real Property Tax Act, Chapter 375](http://laws.bahamas.gov.b
 **Filing + payment**:
 - **Annual valuation** by DIR Valuations Section; assessment notice issued.
 - **Payment due 31 March** of each year for the calendar year (verify current due-date at DIR — has shifted historically).
-- **Discount for early payment** (typically 10% if paid by the deadline) — verify.
+- **Discount for full payment**: **10%** if the year's tax is paid in full by **31 March** (2026 data, source [DIR RPT FAQ](https://inlandrevenue.finance.gov.bs/real-property-tax/faqs-rpt/) Q14, "Full Payment Benefit").
 - **Late-payment penalty**: surcharge + interest accrual.
 - **Lien**: unpaid RPT becomes a charge on the property; transfers blocked at RGD until cleared.
 - **Bahamian-owner exemption — primary residence portion**: First B$300,000 exempt for owner-occupied (DIR RPT FAQ Q10) — from 1 Jul 2026 the owner-occupied class covers only Bahamians and permanent residents with a right to work (Act No. 21 of 2026); foreign permit-holders pay the foreign owner-occupied schedule with no exempt slice.
 
 ### Transaction taxes (one-time at purchase)
 
-The conveyance tax has been **restructured multiple times** since the introduction of VAT in 2015. The **current effective combined rate is ~10% on consideration above B$100,000**, structured as a combination of **Stamp Duty + VAT-on-Conveyance**. The exact split is set by the **Stamp Act + VAT Act** and amended by annual budget — **verify at DIR before contract**.
+The conveyance tax has been **restructured multiple times** since the introduction of VAT in 2015: stamp duty on real property was replaced by VAT on 1 Jul 2019, and the Stamp (Amendment) Act 2022 removed transfers of land from the Stamp Act. The rates now sit in the **VAT Act Third Schedule** and turn on the buyer's status and the value; budgets amend the Schedule — **verify at DIR before contract**.
 
-**Foreign buyers**: **flat 10% VAT-on-Conveyance** on full purchase price (no graduated bands; no first-time-buyer relief).
+**Foreign buyers** (a "foreign person": an individual who is neither a citizen nor a permanent resident with a right to work, any company incorporated abroad, or a Bahamian company, partnership or trust with any non-Bahamian owner, member, trustee, beneficiary or controller): **flat 10% VAT-on-Conveyance** on the full value (no graduated bands; no first-home relief) (2026-12-01 verified, source [VAT (Amendment) Act 2023](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2023/2023-0020/2023-0020.pdf) Third Schedule item (3A), in force 1 Jul 2023).
 
-**Bahamian first-time / domicile (BDR) buyers**: graduated 2.5% → 10% scale (commonly published: 2.5% under $100k → 4% $100,001–$300k → 6% $300,001–$500k → 8% $500,001–$700k → 9% $700,001–$1M → 10% over $1M; qualifying first-time Bahamian buyers can apply for VAT relief):
+**Bahamian buyers** (a "Bahamian" individual — a citizen or a permanent resident with a right to work — or a Bahamian company used solely by the owner to hold real property): graduated 2.5% → 10% scale by value band (2.5% up to $100k → 4% $100,001–$300k → 6% $300,001–$500k → 8% $500,001–$700k → 9% $700,001–$1M → 10% over $1M; VAT Act Third Schedule item (2)); a citizen of The Bahamas buying a first home can use the item (3) first-home rate instead:
 
-| Transaction value | BDR-only graduated scale |
+| Transaction value | Bahamian-buyer graduated scale (Third Schedule item (2)) |
 |---|---|
 | Up to **B$100,000** | **2.5%** |
 | **B$100,001 – B$300,000** | **4.0%** |
@@ -268,34 +268,34 @@ The conveyance tax has been **restructured multiple times** since the introducti
 | **B$700,001 – B$1,000,000** | **9.0%** |
 | **Above B$1,000,000** | **10%** |
 
-(2026-05-27 verified, source Higgs & Johnson 2025 + BREA + bahamas.gov.bs DIR procedures + KRA Bahamas. Foreign-buyer flat 10% applies first; the historical 10% Stamp Duty concept is fully migrated into VAT-on-Conveyance under the VAT Act since the 2019 reforms.)
+(2026-12-01 verified, source [VAT (Amendment) Act 2022](http://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2022/2022-0027/2022-0027.pdf) Third Schedule item (2), in force 1 Jul 2022, as limited to Bahamian buyers by the [VAT (Amendment) Act 2023](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2023/2023-0020/2023-0020.pdf). Stamp duty on real property was replaced by VAT at the same rates on 1 Jul 2019 ([Lennox Paton](https://www.lennoxpaton.com/lxp-insights/new-tax-reforms-coming-in-july-2019) — secondary); the Stamp (Amendment) Act 2022 removed transfers of land from the Stamp Act ([BREA](https://www.breabahamas.com/page.php?page=4) — secondary).)
 
-**Convention**: Stamp Duty + VAT-on-Conveyance is **conventionally split 50/50 between buyer and seller**, but is negotiable in the Sale Agreement. Always confirm split clause.
+**Convention**: VAT-on-Conveyance is **conventionally split 50/50 between buyer and seller** (BREA "Gross Sale"), but is negotiable in the Sale Agreement. Always confirm split clause.
 
-### Bahamian Domicile Resolution (BDR)
+### First-home relief (citizens of The Bahamas)
 
-A reduced Stamp Duty / VAT-on-Conveyance rate is available where the buyer formally resolves **Bahamian domicile** (typically Bahamian citizens or permanent residents purchasing first or primary home; eligibility periodically extended). Verify current BDR-reduced-rate schedule + eligibility at DIR + Ministry of Finance.
+The VAT Act Third Schedule sets the conveyance rate by the buyer's status (Bahamian individual or holding company, other Bahamian company or entity, or foreign person) and by value; it uses no "domicile resolution" test. A **citizen of The Bahamas buying a first home** can claim the item (3) first-home rate; permanent residents with a right to work pay the item (2) scale, and permanent residents without one are foreign persons at the flat 10%. Verify the current first-home threshold and criteria at DIR before contract.
 
-### Closing-cost stack (typical foreign-buyer purchase, non-BDR, B$500k–B$2M residential)
+### Closing-cost stack (typical foreign-buyer purchase, B$500k–B$2M residential)
 
 | Item | Rate / amount | Who pays (custom) |
 |---|---|---|
-| Stamp Duty + VAT-on-Conveyance | **~10% combined** above B$100k | **50/50 buyer/seller** by convention |
-| Buyer attorney's fees | **2.5%** of price (sliding; min B$3,000–B$5,000) | Buyer |
-| Seller attorney's fees | **2.5%** of price (sliding) | Seller |
-| Real estate agent commission | **6%** typical (developed property) / **10%** (vacant land) | **Seller** |
-| BIA permit fee (if permit-required) | B$500–B$1,000 (verify current scale) | Buyer |
-| BIA registration fee (if registration-only) | **B$250** + recording fee (permit fee B$500 if permit-required) | Buyer (2026-05-27 verified, source BFSB IPLA Guidelines + bahamas.gov.bs IPLA forms) |
-| Recording / Stamp Duty filing | included in transaction tax | Buyer |
-| DLS survey (if needed) | B$1,500–B$5,000+ depending on parcel | Buyer (if commissioned) |
-| Title insurance (optional but advisable) | ~0.5% of value (one-time premium) | Buyer |
-| **Buyer subtotal (typical, non-BDR)** | **~7.5–8.5% of price** | Buyer |
+| VAT-on-Conveyance (stamp duty no longer applies to land transfers) | **10%** of the full value (VAT Act Third Schedule item (3A)) | **50/50 buyer/seller** in a BREA "Gross Sale" — negotiable |
+| Buyer attorney's fees | **~2.5%** of price plus VAT (2026 data, secondary: Rio Times "about 2.5 per cent plus VAT"; no published fee scale or minimum fee — data not publicly available, confirm in the engagement letter) | Buyer |
+| Seller attorney's fees | **~2.5%** of price plus VAT (est. — same basis as the buyer side; BREA puts the vendor's legal fees on the seller; data not publicly available) | Seller |
+| Real estate agent commission | **6%** developed property / **10%** undeveloped land (BREA minimum commission schedule, 2026) | **Seller** (BREA "Gross Sale") |
+| BIA permit fee (if permit-required) | **B$500** (IPLA Ch. 140 Schedule, 2017 consolidation — rates/figures may have changed since) | Buyer |
+| BIA registration fee (if registration-only) | **B$250** + recording fee (permit fee B$500 if permit-required) | Buyer (2026-12-01 verified, source [IPLA Ch. 140 Schedule](http://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1993/1993-0041/1993-0041_2.pdf), 2017 consolidation — rates/figures may have changed since) |
+| Recording / conveyance-VAT filing | conveyance VAT is the transaction tax above; recording fees on the conveyance are a separate buyer cost per [BREA](https://www.breabahamas.com/page.php?page=5) — confirm the amount with the attorney | Buyer |
+| DLS survey (if needed) | B$1,500–B$5,000+ depending on parcel (est. — not a quoted or published figure; survey fees scale with parcel size, terrain and access, so get a licensed land surveyor's quote) | Buyer (if commissioned) |
+| Title insurance (optional but advisable) | ~0.5% of value (one-time premium; est. — not a quoted or published figure; premiums vary by insurer and title risk, so get the insurer's quote) | Buyer |
+| **Buyer subtotal (typical foreign buyer)** | **~7.75% of price** before survey and title insurance (est.: 5% buyer half of the conveyance VAT + 2.5% attorney fee + 0.25% VAT on that fee = 7.75%; the attorney fee is the uncertain input, so confirm it in the engagement letter) | Buyer |
 
-(Source: Bahamas Bar Association attorney fee scale; Bahamas Real Estate Association commission norms; DIR transaction-tax schedule — *figures indicative; sliding scales apply at lower price-points; verify with attorney's engagement letter*)
+(Sources: VAT Act Third Schedule for the conveyance VAT; [BREA](https://www.breabahamas.com/page.php?page=5) for the commission schedule and the "Gross Sale" cost split; IPLA Ch. 140 Schedule for BIA fees; attorney fees from a secondary source — *figures indicative; verify with attorney's engagement letter*)
 
 ### VAT (general, on goods/services)
 
-- **Standard rate**: **10%** since **1 January 2022** (introduced at 7.5% on 1 Jan 2015; raised to 12% on 1 Jul 2018; **reduced to 10% effective 1 Jan 2022 via VAT (Amendment)(No. 2) Act 2021**, published Official Gazette 13 Dec 2021) — the 2022 move was a **cut, not an increase**, and the 10% standard rate was **still in force as at the FY2026/27 Budget Communication (27 May 2026)** (2026-08-07 verified, primary source [DIR — VAT Guidance on 2021 Amendments](https://inlandrevenue.finance.gov.bs/wp-content/uploads/2021/12/VAT-Guidance-2021-Amendments.pdf); secondary VATupdate + Orbitax + vatcalc).
+- **Standard rate**: **10%** since **1 January 2022** (introduced at 7.5% on 1 Jan 2015; raised to 12% on 1 Jul 2018; **reduced to 10% effective 1 Jan 2022 via VAT (Amendment)(No. 2) Act 2021**, published Official Gazette 13 Dec 2021) — the 2022 move was a **cut, not an increase**, and 10% is **still the standard rate** on DIR's About VAT page (2026-12-01 verified, primary sources [DIR — VAT Guidance on 2021 Amendments](https://inlandrevenue.finance.gov.bs/wp-content/uploads/2021/12/VAT-Guidance-2021-Amendments.pdf), [DIR — 2018 Transitional Arrangements Guide](https://inlandrevenue.finance.gov.bs/wp-content/uploads/2018/07/2018-7-1-Transitional-Arrangements-Guide.pdf) for the 7.5% → 12% step on 1 Jul 2018, and [DIR — About VAT](https://inlandrevenue.finance.gov.bs/value-added-tax/about-vat/)).
 - **VAT registration threshold**: B$100,000 turnover.
 - **VAT on rental income**: long-term residential rental **exempt**; short-term rental + hotel-style accommodation **taxable** (see `--rental`).
 - **VAT on other property-related supplies**: the 10% standard rate applies to property-related supplies including **commercial rent** and — explicitly listed — **HOA / management fees**; treat gated-estate HOA and managing-agent quotes as VAT-bearing unless the quote states otherwise (2026-08-07 verified, source DIR VAT FAQ — verify at [DIR — About VAT](https://inlandrevenue.finance.gov.bs/value-added-tax/about-vat/)).
@@ -310,22 +310,22 @@ A reduced Stamp Duty / VAT-on-Conveyance rate is available where the buyer forma
 
 This is the **structural appeal of Bahamian property** for international buyers — the *only* annual tax on the property itself is RPT.
 
-### Corporate tax — 0% (general) but Business Licence Tax + 15% Corporate Income Tax for MNEs
+### Corporate tax — 0% (general) but Business Licence Tax + 15% Domestic Minimum Top-up Tax for large MNEs
 
 - **General corporate income tax**: **NONE** for domestic non-financial businesses.
 - **Business Licence Tax**: turnover-based annual fee; varies by turnover band; relevant for short-term-rental businesses operating commercially.
-- **Corporate Income Tax (CIT) at 15%**: introduced for **multinational enterprises (MNEs) within scope of the OECD Pillar Two Global Minimum Tax** — effective for fiscal years starting **on or after 1 January 2025** (verify at DIR; legislation enacted 2024). Does NOT affect individual property owners or domestic Bahamian businesses below the OECD MNE threshold (€750M consolidated revenue).
+- **Domestic Minimum Top-up Tax (DMTT) at 15%**: imposed by the [Domestic Minimum Top-Up Tax Act 2024](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0058/2024-0058_1.pdf) on Bahamian entities of **multinational enterprise (MNE) groups within scope of OECD Pillar Two** — enacted 29 Nov 2024 and deemed in force from **1 January 2024** (rate, scope and enactment date per [Higgs & Johnson](https://higgsjohnson.com/the-domestic-minimum-top-up-tax-act) — secondary; verify at DIR). Does NOT affect individual property owners or domestic Bahamian businesses below the OECD MNE threshold (€750M consolidated revenue).
 - **Bank & Trust Companies Regulation Act + Insurance Act**: financial-services-sector specific levies.
 
 ### Future risk
 
-- **OECD Pillar Two CIT 15%** for MNEs — already enacted; verify scope if structuring through a multinational.
+- **OECD Pillar Two DMTT 15%** for large MNEs — enacted by the Domestic Minimum Top-Up Tax Act 2024; verify scope if structuring through a multinational.
 - **VAT on residential conveyance** — has been adjusted twice since 2018; further changes plausible in budgets.
-- **VAT on transfers into family trusts — announced, not legislated** (news only, as at 2026-10-21): on 23 Sep 2026 (AIBT Nassau Conference) the Minister of Economic Affairs announced that VAT will be removed from trust services at the end of 2026 and from transfers of property into trusts for specified classes of beneficiaries, including family members; restated 19 Oct 2026. No amending bill tabled. Until an amending Act is gazetted, a conveyance into a trust stays VAT-chargeable; arm's-length foreign purchases are outside the announcement and stay at the flat 10% VAT-on-Conveyance ([ZNS](https://znsbahamas.com/government-to-remove-vat-from-trust-services-and-launch-family-office-programme), [Eye Witness News](https://ewnews.com/government-targets-asian-wealth-with-special-investment-agreements-for-family-offices); see `shared/regulatory-watch.md` BS).
+- **VAT on transfers into family trusts — announced, not legislated** (news only, as at 2026-12-01): on 23 Sep 2026 (AIBT Nassau Conference) the Minister of Economic Affairs announced that VAT will be removed from trust services at the end of 2026 and from transfers of property into trusts for specified classes of beneficiaries, including family members; restated 19 Oct 2026. On 12 Nov 2026 [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/11/bahamas-vat-trust-services-real-property-transfers.html) still reported the guidance and legislative amendments as "planned before year-end". Until an amending Act is gazetted, a conveyance into a trust stays VAT-chargeable; arm's-length foreign purchases are outside the announcement and stay at the flat 10% VAT-on-Conveyance ([ZNS](https://znsbahamas.com/government-to-remove-vat-from-trust-services-and-launch-family-office-programme), [Eye Witness News](https://ewnews.com/government-targets-asian-wealth-with-special-investment-agreements-for-family-offices); see `shared/regulatory-watch.md` BS).
 - **Foreign-owner RPT differential** — has been a recurring policy-debate item; current foreign-owner vacant-land rates may be revised.
 - **Hurricane levy** debated periodically — not enacted.
 
-⚠️ Verification: request seller's last **RPT receipt + RPT account statement** AND their **Real Property Tax Assessment Notice**. Confirm current rate bands + BDR eligibility + IPLA permit/registration category at DIR + attorney before contract.
+⚠️ Verification: request seller's last **RPT receipt + RPT account statement** AND their **Real Property Tax Assessment Notice**. Confirm current rate bands + first-home relief eligibility + IPLA permit/registration category at DIR + attorney before contract.
 
 ---
 
@@ -344,7 +344,7 @@ Governed by the **[Rent Control Act (Chapter 187)](http://laws.bahamas.gov.bs/)*
 ### Short-term rentals (Vacation Rental — Airbnb / VRBO / direct)
 
 - **Regulatory status**: short-term rentals are **legal and widely operated**; the regime tightened materially **2018–2024**.
-- **VAT registration**: required if turnover ≥ B$100,000; **VAT 10% on the rental** (vs long-term residential which is exempt).
+- **VAT registration**: the general threshold is taxable activity over B$100,000 in the past or next 12 months, but a **foreign homeowner who supplies a vacation home rental must register regardless of the threshold**, as must a vacation-rental marketplace; **VAT 10% on the rental** (vs long-term residential which is exempt) (2026 data, source [DIR VAT FAQ](https://inlandrevenue.finance.gov.bs/value-added-tax/faqs/); vacation-rental registration rule: 2024 data, source [VAT Act reprint as at 1 Jul 2024, s. 19(2)](https://inlandrevenue.finance.gov.bs/wp-content/uploads/2024/11/Value-Added-Tax-Act.pdf) — rates/figures may have changed since).
 - **Vacation Rental Business Licence**: required from local administrator / municipality + Ministry of Tourism, Investments & Aviation (MOTIA) — verify current procedure at [Ministry of Tourism](https://www.bahamas.com/) (industry portal) + Department of Inland Revenue.
 - **Hotel Encouragement Act benefits**: do NOT apply to ordinary owner-operated short-term rentals; reserved for full hotel developments.
 - **HOA / strata reality**: in Lyford Cay, Albany, Old Fort Bay, Ocean Club Estates, Baker's Bay, Emerald Bay (Exuma), Sandyport, Treasure Cay etc., **HOA / Owners Association rules typically restrict or prohibit short-term rentals** — read the Declaration / By-Laws **before** pricing a yield model.
@@ -354,18 +354,18 @@ Governed by the **[Rent Control Act (Chapter 187)](http://laws.bahamas.gov.bs/)*
 
 | Market | Long-let gross yield (typical) | Short-let gross yield (typical, mature operation) |
 |---|---:|---:|
-| Nassau central / mid-market | 6–9% | 8–12% |
-| Cable Beach / Sandyport mid-luxury | 4–6% | 6–10% |
-| Lyford Cay / Albany / Old Fort Bay | 3–5% (HOA may prohibit STR) | n/a (HOA-restricted) |
-| Paradise Island condo | 4–6% | 7–11% |
-| Baker's Bay / Ocean Club Estates | 2–4% (HOA may restrict STR) | n/a (HOA-restricted) |
-| Eleuthera (Harbour Island) | 4–7% | 8–14% (premium STR market) |
-| Exuma (Emerald Bay / mainland) | 4–6% | 6–10% |
-| Abaco (post-Dorian recovery) | 4–7% | 6–12% |
-| Grand Bahama / Freeport | 6–10% | 5–9% (thin demand) |
-| Family Islands remote (Long Island, Cat Island) | 4–8% | 4–8% (thin demand, episodic) |
+| Nassau central / mid-market | est. 6–9% | est. 8–12% |
+| Cable Beach / Sandyport mid-luxury | est. 4–6% | est. 6–10% |
+| Lyford Cay / Albany / Old Fort Bay | est. 3–5% (HOA may prohibit STR) | n/a (HOA-restricted) |
+| Paradise Island condo | est. 4–6% | est. 7–11% |
+| Baker's Bay / Ocean Club Estates | est. 2–4% (HOA may restrict STR) | n/a (HOA-restricted) |
+| Eleuthera (Harbour Island) | est. 4–7% | est. 8–14% (premium STR market) |
+| Exuma (Emerald Bay / mainland) | est. 4–6% | est. 6–10% |
+| Abaco (post-Dorian recovery) | est. 4–7% | est. 6–12% |
+| Grand Bahama / Freeport | est. 6–10% | est. 5–9% (thin demand) |
+| Family Islands remote (Long Island, Cat Island) | est. 4–8% | est. 4–8% (thin demand, episodic) |
 
-(Source: MLS Bahamas + AirDNA Caribbean + HG Christie + Damianos Sotheby's market commentary 2024–2025 — *secondary aggregator data; yields gross of vacancy + management + insurance + RPT; verify per-property*)
+(Ranges: est. from listing-platform and short-let market commentary — MLS Bahamas, AirDNA, HG Christie, Damianos Sotheby's — not re-derived from rent data. Calibration: a 2026 market guide quotes Nassau gross rental yields at 5–7% (2026 data, source [Pan Caribbean, 30 Sep 2026](https://pan-caribbean.com/insights/bahamas-property-prices-where-the-market-stands-in-2026/100) — secondary). *Yields gross of vacancy + management + insurance + RPT; verify per-property*)
 
 ### Strategic notes
 
@@ -406,11 +406,11 @@ The Bahamas is **not a primary local-employment destination** for most foreign b
 
 > Source: Department of Statistics Labour Force Survey + Bahamas Hotel & Tourism Association wage tables — *verify current at BNSI*.
 
-- **National median monthly gross 2024**: ~**B$2,500–3,500** (Department of Statistics Labour Force Survey; *verify*).
-- **Minimum wage**: **B$260/week** (~B$1,127/month) effective 1 Jan 2023 (raised from B$210/week; verify current at Ministry of Labour).
-- **Hospitality**: tipped roles multiply base via service charge; senior hotel roles B$4,000–10,000/month + benefits.
-- **Financial services (Nassau central)**: USD **B$3,500–10,000+/month** mid-senior; offshore banking + trust + fund administration sector.
-- **Construction trades** (Nassau urban): B$2,500–5,000/month skilled; Family Islands rates lower.
+- **National median monthly gross**: est. ~**B$2,500–3,500** — a national median wage could not be found in BNSI's published labour statistics (verify at [BNSI Labour Force Statistics](https://bnsistats.gov.bs/statistics/labour-force-statistics)). Calibration: BNSI's 2023 wage report for New Providence's accommodation and food service industry gives an average basic wage of $544/week, about B$2,357/month (computed: 544 × 52 ÷ 12 ≈ 2,357), gratuities excluded (2023 data, source [BNSI, Occupations and Wages 2023](https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/HOTEL2023ReportFinal-20250407110642.pdf) — rates/figures may have changed since).
+- **Minimum wage**: **B$260/week** (about B$1,127/month, computed: 260 × 52 ÷ 12 ≈ 1,127) for the private sector from January 2023, raised from B$210/week (2022 data, news: [Bahamas Chronicle](https://bahamaschronicle.com/extra-pay-in-your-pocket-260-minimum-wage-from-january) reporting the Prime Minister's announcement — rates/figures may have changed since; the floor rests on the Minimum Wages Act, Ch. 321B — verify at [Labour Acts and Laws](https://www.bahamas.gov.bs/labour-acts-and-laws)).
+- **Hospitality**: tipped roles multiply base via service charge; senior hotel roles est. B$4,000–10,000/month + benefits. Calibration: managers in New Providence's accommodation and food service industry earned an average basic $1,102/week in 2023, about B$4,775/month (computed: 1,102 × 52 ÷ 12 ≈ 4,775) (2023 data, source [BNSI, Occupations and Wages 2023](https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/HOTEL2023ReportFinal-20250407110642.pdf) — rates/figures may have changed since).
+- **Financial services (Nassau central)**: est. **B$3,500–10,000+/month** mid-senior; offshore banking + trust + fund administration sector (data not publicly available — no official pay series for the sector was found; check current postings and verify at [BNSI Labour Force Statistics](https://bnsistats.gov.bs/statistics/labour-force-statistics)).
+- **Construction trades** (Nassau urban): est. B$2,500–5,000/month skilled; Family Islands rates lower (data not publicly available — verify at [BNSI Labour Force Statistics](https://bnsistats.gov.bs/statistics/labour-force-statistics)); the legal floor is the B$260/week minimum wage.
 
 ### Catchment heuristics
 
@@ -438,20 +438,20 @@ The Bahamas is **not a primary local-employment destination** for most foreign b
 ### Hurricane (Atlantic basin) — THE dominant risk
 
 - **Season**: **1 June – 30 November**, peak **15 August – 25 October**.
-- **Historical reference**: **Andrew (1992)** — Cat 5 traversed northern Bahamas (Eleuthera, Andros); **Floyd (1999)**; **Frances + Jeanne (2004)** — both struck in 6 weeks; **Wilma (2005)**; **Irene (2011)**; **Sandy (2012)**; **Joaquin (2015)** — devastated southern Bahamas (Crooked Island, Long Island); **Matthew (2016)** — Grand Bahama + Andros; **DORIAN (Sep 2019)** — **Cat 5 stalled over Abaco + Grand Bahama for ~48 hr**, sustained winds 185 mph + 23-foot storm surge, **estimated 75%+ residential damage** on parts of Abaco; reset insurance market and code conversation; **Isaias (2020)**; **Nicole (2022)**.
+- **Historical reference**: **Andrew (1992)** — Cat 5 at landfall on northern Eleuthera (140 kt in NHC's reanalysed best track; NHC's original report rated it Cat 4), then over the southern Berry Islands; **Floyd (1999)**; **Frances + Jeanne (2004)** — both in one September (Frances over San Salvador on 2 Sep, Jeanne over Abaco + Grand Bahama on 25 Sep); **Wilma (2005)**; **Irene (2011)**; **Sandy (2012)**; **Joaquin (2015)** — eyewall over Crooked Island, Long Cay and Long Island (southeastern + central Bahamas); **Matthew (2016)** — landfall near West End, Grand Bahama; surge destroyed many coastal structures on Andros' east coast; **DORIAN (Sep 2019)** — **Cat 5 landfall on Great Abaco with 160 kt winds (185 mph in NHC's public advisory)**, then crawled west over Grand Bahama — Abaco had at least tropical-storm-force winds for about 3 days; no tide gauge measured the hardest-hit areas, but eyewitness accounts put inundation at 20+ ft (NHC had forecast an 18–23 ft surge); **more than 75% of all homes on Abaco damaged**, total damage estimated at US$3.4 billion (source: NHC Tropical Cyclone Reports + HURDAT2 best track; 2026-12-01 verified); reset insurance market and code conversation; **Isaias (2020)**; **Nicole (2022)**.
 - **Implication**: post-2019 (Dorian) builds + insurance practice materially tighter. Pre-2002 builds + non-engineered Family-Island stock often non-compliant with current code wind ratings.
 - **Bahamas Building Code (BBC)**: wind-zone classification; high-wind zones require impact-rated glazing + reinforced roofing + uplift connectors. **Verify BBC compliance certificate** for any post-1992 build; for pre-1992, retrofit cost is meaningful.
 
 ### Insurance — thin and expensive
 
-- **Hurricane peril** bundled with all-risk fire; **CAT deductibles 2–5%** of sum insured + per-storm aggregate caps; **rates ~0.4–1.5% of insured value/yr** for ordinary residential (varies materially by island / wind zone / build year).
+- **Hurricane peril** bundled with all-risk fire; **hurricane deductibles often around 2–5%** of insured home value (insurer guidance, Indigo Insurance; 2026-12-01 verified) + per-storm aggregate caps; **rates est. ~0.4–1.5% of insured value/yr** for ordinary residential (varies materially by island / wind zone / build year) — no published premium-rate table was found (data not publicly available) — verify with 3+ quotes from insurers licensed by the Insurance Commission, `https://www.icb.gov.bs/`.
 - **Post-Dorian re-rating**: some carriers withdrew or tightened terms for Abaco / Grand Bahama; reinsurance capacity globally tightened 2020–2024; **Family Island remote properties may face declined coverage** or limited-line offers.
 - **Insurance market**: regulated by **[Insurance Commission of The Bahamas (ICB)](https://www.icb.gov.bs/)**; major carriers **Bahamas First**, **Insurance Company of The Bahamas (ICB)**, **NUA Insurance Brokers**, **Royal Star Assurance**, **Family Guardian Insurance**.
 - **Verification path**: get **3+ insurance quotes** for the specific parcel before contract; price the policy + deductible into the 5-year carrying-cost model.
 
 ### Flood / storm surge
 
-- **Coastal storm surge** is the catastrophic mechanism — Dorian's 23-ft surge devastated Marsh Harbour, Treasure Cay, Hope Town. Verify **elevation above mean sea level** + **distance from shoreline**.
+- **Coastal storm surge** is the catastrophic mechanism — Dorian's surge (eyewitness reports of 20+ ft; NHC had forecast 18–23 ft) devastated Marsh Harbour, Treasure Cay, Hope Town. Verify **elevation above mean sea level** + **distance from shoreline**.
 - **Flood maps**: **Disaster Risk Management (DRM) Authority (successor to NEMA) + Department of Lands and Surveys** maintain disaster-risk-management mapping; coverage uneven; **no FEMA-equivalent parcel-level flood-zone web viewer**. Verification path: request DLS / DRM Authority per-parcel review OR engage local engineering surveyor.
 - **Sea-level rise (SLR)**: IPCC AR6 + **Climate Central Coastal Risk Screening Tool** (`https://coastal.climatecentral.org/`) — Bahamas is among the world's most SLR-exposed nations; **average elevation ~10 m AMSL**; large land areas < 5 m. By 2100 SSP5-8.5 (~+0.85 m SLR), material portions of Andros, Grand Bahama, Abaco, Inagua become flood-vulnerable.
 
@@ -476,7 +476,7 @@ The Bahamas is **not a primary local-employment destination** for most foreign b
 - **Sea-level rise**: +0.20–0.50 m by 2100 SSP2-4.5; +0.45–1.10 m by 2100 SSP5-8.5; **acute exposure in low-lying Family Islands** (Andros, Inagua, parts of Abaco + Grand Bahama).
 - **Drought**: northern Bahamas slightly wetter projections; southern Bahamas (Inagua, Crooked, Acklins, Mayaguana) drier — coral / freshwater-lens stress.
 - **Coral bleaching + ocean acidification**: material to beach replenishment + diving-tourism revenue.
-- **Extreme rainfall hourly intensity**: +20–40% likely by mid-century — affects drainage capacity for Nassau urban + Marsh Harbour.
+- **Extreme rainfall**: extreme daily rainfall intensifies by about 7% per 1 °C of global warming (global scale); by 2041–2060 that is est. +12–17% over 1850–1900 (computed: 7% × 1.7 ≈ 11.9%, SSP1-2.6 best-estimate warming; 7% × 2.4 ≈ 16.8%, SSP5-8.5) (2021 data, source IPCC AR6 WGI SPM — rates/figures may have changed since); no Bahamas-specific hourly projection was found — affects drainage capacity for Nassau urban + Marsh Harbour.
 
 ### Build-era hazards
 
@@ -506,7 +506,7 @@ The Bahamas is **not a primary local-employment destination** for most foreign b
 
 | Class | Severity | Action priority |
 |---|---|---|
-| **Hurricane** | 🔴 | Confirm post-2002 build + impact glazing + insurance availability + reasonable premium; budget 0.5–1.5%/yr insurance |
+| **Hurricane** | 🔴 | Confirm post-2002 build + impact glazing + insurance availability + reasonable premium; budget est. 0.5–1.5%/yr insurance (no published rate table — price it from 3+ quotes, see Insurance above) |
 | **Storm surge / coastal flood** | 🟠–🔴 | Verify elevation > 5m AMSL + distance from shoreline + setback compliance |
 | **Sea-level rise (long-term)** | 🟠 | 2050+ exposure if oceanfront < 5m AMSL — model Climate Central scenarios |
 | **Insurance availability** | 🟠 | 3+ quotes essential; declined coverage = walk-away signal on remote Family Island |
@@ -549,17 +549,17 @@ URLs: `https://www.wsc.com.bs/`, `https://www.bplco.com/`, `https://www.gbpa.com
 
 | Scenario | Cost (USD est.) |
 |---|---:|
-| WSC water connection (urban Nassau, where line exists) | $300–$1,000 |
-| Septic tank install (3–4 bedroom, code-compliant) | $5,000–$15,000 |
-| Cistern install (1,500–4,000 gal, concrete or HDPE) | $4,000–$15,000 |
-| RO desalination unit (residential 200–500 GPD) | $5,000–$20,000 |
-| Pump + pressurisation | $1,000–$3,000 |
-| Standby diesel generator 10–25 kW | $8,000–$25,000 |
-| Inverter + battery bank (5–15 kWh lithium) | $7,000–$25,000 |
-| Solar PV 5–10 kW + inverter (off-grid-ready) | $15,000–$40,000 |
-| Hurricane shutters / impact glazing retrofit (medium home) | $15,000–$50,000+ |
+| WSC water connection (urban Nassau, where line exists) | $674–$1,015 (computed: $288.75 distribution + $275 or $550 installation for a ½–¾″ or 1″ pipe + $49.50 meter box + $60.50 or $126.50 deposit: $288.75 + $275 + $49.50 + $60.50 = $673.75; $288.75 + $550 + $49.50 + $126.50 = $1,014.75; WSC New Providence fees, 2022 data, source WSC Customer Service Guide — rates/figures may have changed since; verify at `https://wsc.com.bs/`) |
+| Septic tank install (3–4 bedroom, code-compliant) | est. $5,000–$15,000 |
+| Cistern install (1,500–4,000 gal, concrete or HDPE) | est. $4,000–$15,000 |
+| RO desalination unit (residential 200–500 GPD) | est. $5,000–$20,000 |
+| Pump + pressurisation | est. $1,000–$3,000 |
+| Standby diesel generator 10–25 kW | est. $8,000–$25,000 |
+| Inverter + battery bank (5–15 kWh lithium) | est. $7,000–$25,000 |
+| Solar PV 5–10 kW + inverter (off-grid-ready) | est. $15,000–$40,000 |
+| Hurricane shutters / impact glazing retrofit (medium home) | est. $15,000–$50,000+ |
 
-(Source: Bahamas Contractors Association indicative + listing platform builder pricing 2024–2025 — *figures indicative; vary by island freight + scope*)
+(Est. rows: indicative 2024–2025 ranges attributed to Bahamas Contractors Association pricing + listing-platform builder pricing, not re-confirmed since — no official price statistic was found (data not publicly available); get 3+ local contractor quotes and verify water connections at `https://wsc.com.bs/` and grid or solar interconnection at `https://www.bplco.com/renewableenergy/` — *figures indicative; vary by island freight + scope* — rates/figures may have changed since. The WSC row is computed from WSC's fee schedule.)
 
 ---
 
@@ -634,7 +634,7 @@ Universal logic per `shared/climate-projections.md`. Bahamas-specific overrides:
   - Hot days (Tmax ≥ 32°C): increasing materially; tropical nights (Tmin ≥ 24°C) becoming year-round in summer months.
   - **Sea-level rise**: +0.30 → +0.85 m by 2100 SSP5-8.5 — **acute exposure** for low-lying parcels (Inagua, parts of Andros + Grand Bahama + Abaco + Bimini).
   - **Hurricane intensity**: trending toward higher Cat 4–5 share (Dorian 2019 calibration event).
-  - **Extreme rainfall hourly intensity**: +20–40% by mid-century — affects drainage + cistern overflow.
+  - **Extreme rainfall**: est. +12–17% for extreme daily rainfall by 2041–2060 vs 1850–1900 (computed in `--risks` from IPCC AR6 WGI SPM, 2021: about 7% per 1 °C of global warming × 1.7–2.4 °C mid-term best-estimate warming — rates/figures may have changed since) — affects drainage + cistern overflow.
   - **Coral bleaching**: increasing frequency + severity — affects beach replenishment + reef-tourism economics.
   - **Drought**: southern islands drier projections; northern islands neutral-to-wetter.
 - **Acute-event flags**:
@@ -732,18 +732,18 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 
 | Item | Cost |
 |---|---:|
-| Buyer attorney's fees | **2.5% of price** (sliding scale; min B$3,000–B$5,000) |
-| Seller attorney's fees | 2.5% of price |
-| Stamp Duty + VAT-on-Conveyance (combined, > B$100k) | **~10% of price** (split 50/50 by convention) |
+| Buyer attorney's fees | **~2.5% of price** plus VAT (2026 data, secondary: Rio Times; minimum fee data not publicly available) |
+| Seller attorney's fees | ~2.5% of price plus VAT (est. — same basis as the buyer side; data not publicly available) |
+| VAT-on-Conveyance (foreign buyer; replaced stamp duty on land transfers) | **10% of full value** (VAT Act Third Schedule item (3A); split 50/50 in a BREA "Gross Sale") |
 | Real estate agent commission | 6% (developed) / 10% (vacant land) — paid by seller |
-| BIA permit fee (foreign, > 5 acres or undeveloped) | B$500–B$1,000 |
-| BIA registration fee (foreign, < 5 acres developed) | B$250 + recording |
-| DLS survey | B$1,500–B$5,000+ |
-| Title insurance (optional, recommended) | ~0.5% of value |
-| **Total transaction cost (foreign buyer, non-BDR)** | **~7.5–8.5%** of price |
+| BIA permit fee (foreign, > 5 acres or undeveloped) | B$500 (IPLA Ch. 140 Schedule, 2017 consolidation — rates/figures may have changed since) |
+| BIA registration fee (foreign, < 5 acres developed) | B$250 + recording (IPLA Ch. 140 Schedule, 2017 consolidation — rates/figures may have changed since) |
+| DLS survey | B$1,500–B$5,000+ (est. — not a quoted or published figure; scales with parcel size and access; get a surveyor's quote) |
+| Title insurance (optional, recommended) | ~0.5% of value (est. — not a quoted or published figure; get an insurer's quote) |
+| **Total transaction cost (foreign buyer, buyer's share)** | **~7.75%** of price before survey and title insurance (est.: 5% buyer half of the conveyance VAT + 2.5% attorney fee + 0.25% VAT on that fee = 7.75%; the attorney fee is the uncertain input, see `--tax`) |
 | **Annual RPT (owner-occupied)** | Bahamian / PR-with-work-right: 0% first $300k, 0.625% next $200k, 1.0% above, cap B$150,000 — foreign permit-holder (foreign owner-occupied, from 1 Jul 2026): 0.625% up to B$1M, 1.0% above, cap B$200,000 (Act No. 21 of 2026) |
-| **HOA fees (Lyford Cay / Albany / Baker's Bay etc.)** | USD **B$5,000–25,000+/yr** |
-| Hurricane + all-risk insurance | **0.4–1.5% of insured value/yr** (varies by island + wind zone + build year) |
+| **HOA fees (Lyford Cay / Albany / Baker's Bay etc.)** | **B$5,000–25,000+/yr** (est. — not a quoted or published figure; fees vary by estate, unit size and services; ask for the estate's current HOA budget) |
+| Hurricane + all-risk insurance | **0.4–1.5% of insured value/yr** (est. — not a quoted or published figure; varies by island + wind zone + build year; get 3+ quotes from carriers registered with the [Insurance Commission](https://www.icb.gov.bs/)) |
 | Generator + inverter + battery package | USD **8,000–40,000** |
 | Hurricane window/shutter retrofit | USD **15,000–50,000+** |
 | RO desalination + cistern (Family Island) | USD **10,000–35,000** |
@@ -791,7 +791,7 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 - **Hurricane Dorian (Sep 2019)** is the calibration event for any Abaco / Grand Bahama purchase. **Pre-2002 unrenovated builds in Dorian-affected areas should be priced + insured as high-risk**. Verify post-Dorian engineering certificate where applicable.
 - **Insurance market is thin and expensive**: get **3+ quotes** for the parcel before contract; declined coverage on remote Family Islands is a meaningful walk-away signal.
 - **HOA / Owners Association rules in branded gated estates** materially constrain short-term-rental income models — read Declaration / By-Laws before pricing yield.
-- **VAT-on-conveyance + Stamp Duty stack**: ~10% combined above B$100k; split 50/50 by convention but negotiable; BDR reduces for Bahamian-domicile buyers.
+- **VAT-on-conveyance**: 10% of the full value for foreign buyers (stamp duty no longer applies to land transfers); split 50/50 by convention but negotiable; Bahamian buyers pay a graduated 2.5–10% scale.
 - **No Torrens title on most parcels**: title insurance + thorough abstract is the buyer's protection.
 - **IPLA permit (>5 acres or undeveloped)**: 60–120 day processing; plan timeline.
 - **Wire fraud against international buyers** is rising — verify wire instructions verbally with attorney via known phone before sending purchase funds.
@@ -818,7 +818,7 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 | Authority | When to call |
 |---|---|
 | **Bahamas Investment Authority (BIA)** | IPLA registration / permit category + EPR investment route |
-| **Department of Inland Revenue (DIR)** | RPT bands + Stamp Duty + VAT-on-conveyance + BDR |
+| **Department of Inland Revenue (DIR)** | RPT bands + VAT-on-conveyance + first-home relief |
 | **Registrar General's Department (RGD)** | Title deeds + abstract + Land Registration Act + Beneficial Ownership Register |
 | **Department of Lands and Surveys (DLS)** | Survey plans + Crown Land + boundary verification + commonage |
 | **Department of Immigration** | EPR + work permits + residency documentation |
@@ -867,10 +867,10 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 **Status**: ✅ fully populated as of 2026-05-07
 **Confidence**: MEDIUM-HIGH —
 - **HIGH** for legal/structural framework: International Persons Landholding Act 1993, Real Property Tax Act, Stamp Act, VAT Act, Exchange Control Regulations 1956, Beneficial Ownership Register Act 2018, Quieting of Titles Act 1959, Bahamas Building Code post-Dorian — all primary statutes cited and verifiable at `http://laws.bahamas.gov.bs/`.
-- **HIGH** for the no-tax regime structure: zero PIT / CGT / inheritance / gift / wealth / dividend WHT confirmed across multiple primary sources (DIR + Ministry of Finance Budget Communications); the only direct property taxes are RPT + Stamp Duty + VAT-on-conveyance + VAT (general).
+- **HIGH** for the no-tax regime structure: zero PIT / CGT / inheritance / gift / wealth / dividend WHT confirmed across multiple primary sources (DIR + Ministry of Finance Budget Communications); the only direct property taxes are RPT + VAT-on-conveyance (which replaced stamp duty on land transfers) + VAT (general).
 - **HIGH** for hurricane risk framing: Dorian 2019 calibration event well documented (NHC + NEMA + insurance market commentary).
 - **HIGH** for currency peg (BSD 1:1 USD since 1973, CBOB).
-- **MEDIUM** for current 2025–2026 RPT band rates + Stamp Duty/VAT-on-conveyance split — these have been adjusted multiple times since 2018 by annual budget; **buyer must verify exact current bands at DIR before contract**. Bands cited reflect framework commonly published 2024–2025; figures may have shifted.
+- **MEDIUM** for current 2025–2026 RPT band rates + VAT-on-conveyance bands — these have been adjusted multiple times since 2018 by annual budget; **buyer must verify exact current bands at DIR before contract**. RPT bands are sourced to the DIR RPT FAQ and the Real Property Tax (Amendment) Act 2026, and conveyance-VAT bands to the VAT Act Third Schedule (2022 and 2023 amendments).
 - **HIGH** for current EPR investment threshold post-2025 (B$1,000,000 standard eff. 1 Jan 2025 + 10-yr clawback; B$1,500,000+ accelerated cited 2024–2025; verify at BIA) (2026-05-27 verified).
 - **MEDIUM** for 2025–2026 USD/m² benchmarks — secondary aggregator data; cross-check live MLS Bahamas + 3+ comparables before relying.
 - **MEDIUM** for insurance pricing 0.4–1.5% — varies materially by island + wind zone + build year + carrier post-Dorian re-rating.
@@ -878,10 +878,19 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 - **LOW** for traffic AADT — no public AADT portal; OSM + on-site observation is the practical method.
 **Last verified**: 2026-08-07 (--tax VAT sub-section only — 10% standard rate re-verified against DIR VAT Guidance on 2021 Amendments: a cut from 12% eff. 1 Jan 2022, still in force at the FY2026/27 Budget Communication of 27 May 2026, and applying to commercial rent + HOA/management fees per the DIR VAT FAQ) · 2026-05-27 (validation sweep — EPR B$1M eff. 1 Jan 2025 + 10-yr clawback; VAT-on-Conveyance flat 10% foreign / graduated BDR; 2025 VAT procedural reforms eff. 1 Jul 2025; IPLA B$250 registration / B$500 permit; RPT commercial 3-tier 0.75/1.0/1.5%; VAT history sequence corrected; disaster-management authority (DRM Authority) corrected 2026-09-18 per drm.gov.bs). Tax tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Tax tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). Tax-residency row corrected (no certificate in force; Sep 2026 announcement) and trust-transfer VAT announcement logged 2026-10-23 (news only; see shared/regulatory-watch.md).
 
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--price` | 2026-12-01 | 2026-12-01 maintenance run | Price ranges are listing-platform estimates, now calibrated by island on Graham Real Estate's Q3 2026 closed-sale averages (broker data); the conveyance-tax term follows the VAT Act's Third Schedule (10% of the full value for a foreign buyer), and Dorian damage figures follow the IDB/ECLAC assessment. |
+| `--rental` | 2026-12-01 | 2026-12-01 maintenance run | Yield ranges are labelled estimates, calibrated on a 2026 market guide's 5–7% gross for Nassau; under the DIR VAT FAQ and the VAT Act, short-let VAT is 10% and a foreign homeowner letting a vacation home must register whatever the turnover. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Hurricane history checked against NHC Tropical Cyclone Reports, the HURDAT2 best track and NHC's Dorian advisory: Andrew crossed northern Eleuthera and the Berry Islands, and Dorian's 20+ ft surge rests on eyewitness accounts (NHC forecast 18–23 ft). Hurricane deductibles of 2–5% match a Bahamian insurer's guidance, premium rates remain an estimate with no published table, and the rainfall projection is computed from IPCC AR6. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | The New Providence water connection cost is computed from the Water and Sewerage Corporation's published fee schedule (2022). The other installation costs are labelled estimates because no official price statistic exists, so get local contractor quotes. |
+
 ## Extension TODOs
 
 - [ ] DIR current-year RPT band schedule — track annual budget amendments
-- [ ] Stamp Duty + VAT-on-conveyance split — track recent budget revisions; current 50/50 buyer/seller convention
+- [ ] VAT-on-conveyance bands (VAT Act Third Schedule) — track budget amendments; current 50/50 buyer/seller convention
 - [ ] BIA current EPR investment-threshold scale — verify accelerated-route SLA
 - [ ] Hurricane Dorian (2019) building-code revisions — Bahamas Building Code wind-zone amendments
 - [ ] Insurance Commission of The Bahamas market-data update — post-2024 hurricane season carrier appetite
@@ -890,6 +899,10 @@ See **Foreign buyer eligibility** above for the EPR detail. Summary:
 - [ ] Family Island commonage resolution case-law — Eleuthera / Cat Island / Exuma specialist attorneys
 - [ ] Land Registration Act 2002 adoption rate — share of parcels migrated to Torrens-style registry
 - [ ] Free Trade Zone Grand Bahama (Hawksbill Creek Agreement to 2054) — extension status + property-tax dynamic
-- [ ] BDR (Bahamian Domicile Resolution) reduced-rate eligibility — track DIR practice notes
-- [ ] OECD Pillar Two CIT 15% (effective 1 Jan 2025) — MNE-scope clarifications
+- [ ] First-home VAT relief (Third Schedule item (3)) — track threshold and criteria changes at DIR
+- [ ] OECD Pillar Two DMTT 15% (Domestic Minimum Top-Up Tax Act 2024, deemed in force 1 Jan 2024) — MNE-scope clarifications
 - [ ] Climate Central + IPCC AR7 Caribbean SIDS update for SLR + hurricane trajectory
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--price`, `--rental`, `--risks`, `--mains`; still open `--tax`, `--work=<profession>`, Cost benchmarks (BS 2026).

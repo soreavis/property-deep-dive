@@ -11,7 +11,7 @@ ISO2: `sg`. Status: ✅ Fully populated (researched 2026-05).
 - **Postcode**: 6 digits (e.g., Marina Bay Sands `018956`, Orchard Road `238801`); first 2 digits identify the **postal sector**, building-level unique
 - **Admin levels**: city-state — no provinces; **5 Community Development Council (CDC) regions** (Central, North, North East, South East, South West) → **planning subzones** (URA Master Plan: 55 planning areas → 332 subzones) → strata lots / land parcels
 - **Cadastre**: **Singapore Land Authority (SLA)** — Land Titles Register under the Land Titles Act 1993. Public access via:
-  - **INLIS (Integrated Land Information Service)** — `https://app.sla.gov.sg/inlis/` — title searches, survey plans (per-document fee, typically S$5.25 for ownership, S$25.65+ for full title certificate)
+  - **INLIS (Integrated Land Information Service)** — `https://app.sla.gov.sg/inlis/` — title searches, survey plans (per-document fee, S$5.25 for ownership, S$16.00 for the title, S$27.55 for the title with cadastral map or certified plan)
   - **OneMap LandQuery** — `https://www.onemap.gov.sg/land` — free indication of State / Statutory Board / Private land
 - **Identifier**: parcel = **Lot Number + Mukim/Town Subdivision** (e.g., `Lot 1234A MK01` for Mukim 1 = Bukit Timah area, or `TS21` for Town Subdivision 21 = Tanglin); strata units carry a **Strata Lot Number** under the Land Titles (Strata) Act
 - **Foreign-buyer rule**: governed by the **Residential Property Act 1976** (RPA), administered by the **Land Dealings Approval Unit (LDAU)** at SLA:
@@ -20,7 +20,7 @@ ISO2: `sg`. Status: ✅ Fully populated (researched 2026-05).
   - **Sentosa Cove**: foreigners (incl. non-PR) can apply for LDAU consent to buy ONE landed unit ≤ 1,800 m² land area for owner-occupation only (no rental; a second restricted property only if the first is disposed of on or before completion of the new purchase) — the FAQ's Sentosa Cove section lists no PR-duration test, unlike the mainland criteria (PR ≥ 5 years + exceptional economic contribution) ([SLA LDAU FAQ](https://app.sla.gov.sg/ldau/faq), read 2026-10-23)
   - **HDB flats**: foreigners CANNOT buy. PRs may buy **resale HDB only** (no BTO / SBF) after holding PR ≥ 3 years AND forming a family nucleus with another SC/PR spouse or with parents (HDB eligibility rules)
     - **Private-property owners (SC / PR households)**: since 28 Jul 2026, private residential property owners and ex-owners buying a **non-subsidised resale** flat without an HDB housing loan no longer serve the 15-month wait-out introduced on 30 Sep 2022; they need an HDB Flat Eligibility (HFE) letter and must dispose of all private residential property, in Singapore or overseas, within six months of completing the purchase. The 30-month wait-out after disposal still applies to subsidised flats, Executive Condominiums bought from a developer and any purchase with an HDB housing loan (2026 data, 2026-10-23 verified; source [HDB release, 28 Jul 2026](https://www.mnd.gov.sg/newsroom/press-releases/view/removal-of-the-15-month-wait-out-period-for-private-residential-property-owners-purchasing-non-subsidised-hdb-resale-flats))
-  - **Application fee**: LDAU in-principle / formal approval = **S$1,220 per property** (SLA fee schedule)
+  - **Application fee**: LDAU in-principle / formal approval = **S$1,220 per property** (secondary: SingaporeLegalAdvice.com guide; SLA's LDAU FAQ only says a non-refundable fee is payable — verify at https://app.sla.gov.sg/ldau1/Application/FAQs.aspx)
 - **Visa**: NO citizenship-by-investment. Pathways for property-linked / HNW migration:
   - **Global Investor Programme (GIP)** — direct PR; thresholds (effective 2023; GIP Factsheet updated 2025-05): S$10M new business + ≥30 hires (≥50 % SC, ≥10 new); **S$25M into a GIP-selected fund**; or single family office S$200M AUM with ≥S$50M into EDB-approved funds
   - **ONE Pass** (Overseas Networks & Expertise Pass) — 5-year work pass; **S$30,000 fixed monthly salary** floor (or "outstanding achievement" track); no employer tie; from Jan 2027 a **ONE Pass (AI & Tech) track** replaces Tech.Pass
@@ -41,20 +41,20 @@ ISO2: `sg`. Status: ✅ Fully populated (researched 2026-05).
 - **SingStat real estate** — `https://www.singstat.gov.sg/find-data`
 - **MAS Financial Stability Review** — `https://www.mas.gov.sg/publications/financial-stability-review` — house-price-to-income, household debt, mortgage stress indicators
 
-### Price benchmarks (Q4 2025 / Q1 2026 reference, URA PPI + ERA / Knight Frank / EdgeProp)
+### Price benchmarks (2026 reference — URA data, caveat analyses and labelled estimates)
 
 | Segment | Median S$ PSF (per square foot) | Source / quarter |
 |---|---:|---|
-| **CCR (Core Central Region)** new launch (Districts 9, 10, 11, Marina, Sentosa) | ~S$2,800–3,500 PSF (luxury launch tier) | URA caveats Q4 2025 |
-| **CCR resale non-landed** | ~S$2,000–2,800 PSF | URA REALIS Q4 2025 |
-| **RCR (Rest of Central Region)** new launch (e.g., Toa Payoh, Queenstown, Pasir Panjang) | ~S$2,400–3,000 PSF | URA Q4 2025 (e.g., Skye at Holland sold at median ~S$2,948 PSF Q4 2025 — URA PMI) |
-| **OCR (Outside Central Region)** new launch (Tampines, Punggol, Jurong, Sengkang, Woodlands) | ~S$2,000–2,400 PSF | URA Q4 2025 |
-| **OCR resale non-landed (all islands)** | ~S$1,763 PSF Q4 2025 (URA median, –0.1 % q/q) | URA PMI Q4 2025 |
-| **Landed (GCB — Good Class Bungalow zone)** | ~S$30M–S$70M+ per unit (LDAU consent required for non-citizens; very rare) | URA caveats / Knight Frank Wealth Report |
-| **Sentosa Cove landed** | ~S$2,000–3,500 PSF land area; total tickets ~S$8M–S$25M | URA caveats 2024–2025 |
-| **HDB resale 4-room (avg, all towns)** | ~S$650K total (median), ~S$650 PSF *(PR-eligible only — verify)* | HDB Resale Price Index Q4 2025 |
+| **CCR (Core Central Region)** new launch (Districts 9, 10, 11, Marina, Sentosa) | ~S$2,800–3,500 PSF (est.; luxury launch tier) | calibration: CCR launches selling in Oct 2026 had medians of S$3,108 PSF (Dunearn House, 27 units) and S$3,311 PSF (The Serra Residences, 25 units) — URA developer sales as compiled by kopiandhouse.com (lower tier) |
+| **CCR resale non-landed** | ~S$2,000–2,800 PSF (est.) — calibration: the islandwide private resale median was ~S$1,772 PSF in 3Q 2026 and CCR sits above it | caveat-based median, 3Q 2026 — 99.co flash report (lower tier); verify per project on URA caveats |
+| **RCR (Rest of Central Region)** new launch (e.g., Toa Payoh, Queenstown, Pasir Panjang) | ~S$2,400–3,000 PSF (est.) | calibration: RCR launches selling in Oct 2026 had medians of S$2,869 PSF (Union Square Residences, 41 units) and S$2,865 PSF (Thomson Reserve, 1,029 units in its launch month) — URA developer sales as compiled by kopiandhouse.com (lower tier) |
+| **OCR (Outside Central Region)** new launch (Tampines, Punggol, Jurong, Sengkang, Woodlands) | ~S$2,300–2,600 PSF (est.) | calibration: OCR launches selling in Oct 2026 had medians of S$2,414 PSF (Lentor Gardens Residences, 21 units) and S$2,496 PSF (Lucerne Grand, 393 units in its launch month), with units ranging from S$2,252 to S$2,632 PSF — URA developer sales as compiled by kopiandhouse.com (lower tier) |
+| **OCR resale non-landed** | ~S$1,564 PSF median in 3Q 2026 (from S$1,591 in 2Q 2026); islandwide private resale median ~S$1,772 PSF (–1 % q/q) | caveat-based medians, 3Q 2026 — Stacked Homes, 99.co flash report (lower tier) |
+| **Landed (GCB — Good Class Bungalow zone)** | ~S$30M–S$70M+ per unit (est.; LDAU consent required for non-citizens; very rare) — calibration: 8 GCBs sold for S$474.6M in 1H 2026, avg ≈ S$59.3M (computed: S$474.6M ÷ 8 ≈ S$59.3M) | Knight Frank via EdgeProp, 1H 2026 (lower tier) |
+| **Sentosa Cove landed** | total tickets ~S$8M–S$25M; PSF on land varies widely — a 2026 asking price of S$9.38M worked out to about S$1,268 PSF on land (est.; one listing, not a transaction — check URA caveats for the street) | URA caveats 2024–2025 — figures may have changed since; asking-price example from an agent's LinkedIn listing post, Nov 2026 (lower tier) |
+| **HDB resale 4-room (all towns)** | ~S$628K total (median), ~S$609 PSF (est. — median of the 3,265 4-room resale registrations in Jul–Sep 2026) *(PR-eligible only — verify)* | HDB resale-flat dataset on data.gov.sg, 3Q 2026; HDB Resale Price Index 202.5 in 3Q 2026 (–0.1 % q/q) |
 
-> All PSF values are **URA-caveat-derived medians or mid-range estimates**; widely accepted as authoritative because every Singapore residential transaction must lodge a caveat at SLA within 14 days. Listing portals (PropertyGuru, 99.co, EdgeProp) typically publish ~5–15 % above last caveat median because asking ≠ done.
+> All PSF values are **transaction-based medians (caveats, developer sales, HDB resale registrations) or mid-range estimates**; URA's flash price estimates are compiled from transaction prices submitted for stamp duty payment and data on units sold by developers, so they track price changes rather than project-level PSF — check a project's PSF against its recent caveats. Listing portals (PropertyGuru, 99.co, EdgeProp) typically publish ~5–15 % above last caveat median because asking ≠ done (est. — compare a listing's asking PSF with the latest caveats for the same project before offering).
 
 ### Listing platforms
 
@@ -68,18 +68,18 @@ ISO2: `sg`. Status: ✅ Fully populated (researched 2026-05).
 
 1. PSF = transaction price ÷ **strata area** (Singapore convention; includes balconies, planter boxes, AC ledges in older units, but URA reformed away enclosed planters from 2009-09 onwards — check year of completion)
 2. Cross-check: pull the last 5 caveats for the project from URA PMI (free) → median PSF gives instant fairness band
-3. **Trap**: "land area" vs "strata area" for strata landed (cluster bungalows / town houses) — strata area can be 60–80 % of land area; PSF on land area looks artificially low
-4. **Trap**: 99-year leasehold vs freehold vs 999-year leasehold — leasehold remaining < 60 yrs sees Bala Curve discount + CPF-usage caps + bank LTV caps tighten; freehold and 999-year sit at meaningful (5–15 %) premium
-5. **Trap**: **en bloc redevelopment premium** for older condos (>30 yrs) priced 20–29 % above comparable non-en-bloc-track stock — but only ~2 residential en blocs succeeded in all of 2025 (Stacked Homes / EdgeProp 2025 review); many "en bloc potential" buys realise no premium for a decade or never
+3. **Trap**: "land area" vs "strata area" for strata landed (cluster bungalows / town houses) — strata area can be 60–80 % of land area (est.; varies by project — read both areas off the title documents); PSF on land area looks artificially low
+4. **Trap**: 99-year leasehold vs freehold vs 999-year leasehold — leasehold remaining < 60 yrs sees Bala Curve discount + CPF-usage caps + bank LTV caps tighten; freehold and 999-year sit at meaningful (5–15 %) premium (est. — thresholds and premiums vary by location and lease left; check CPF usage limits with CPF Board and the bank's remaining-lease policy before pricing)
+5. **Trap**: **en bloc redevelopment premium** for older condos (>30 yrs) can be priced well above comparable non-en-bloc-track stock (est. — no public index measures the premium; compare URA caveats for similar-age projects nearby) — but only 5 collective sales succeeded in 2025, 2 of them industrial, out of at least 16 attempts (Knight Frank data compiled for The Business Times); many "en bloc potential" buys realise no premium for a decade or never
 6. **Trap**: balcony-only / strata-void inflating advertised area — request the **strata title plan (STP)** and **floor plan** showing PES (private enclosed space), AC ledge, void
 7. **Trap**: "GFA" (Gross Floor Area) on developer brochures vs "strata area" on caveat — they differ; URA caveat figure is the legal record
 
-### Trend Q4 2024 → Q1 2026
+### Trend 2024 → 3Q 2026
 
-- URA PPI **all private residential**: +3.4 % full-year 2025 (URA flash + final), slowing from +6.8 % in 2024; +0.3 % q/q in 1Q 2026 flash (URA pr26-01)
-- 60 % ABSD (Apr 2023) re-priced foreign-buyer demand to a residual cohort of FTA-eligible (US/CH/IS/LI/NO) and ultra-HNW; foreign share of caveats fell to ~3–4 % (from ~7 % pre-Apr-2023)
+- URA PPI **all private residential**: +3.3 % full-year 2025, moderating from +3.9 % in 2024 (2025 data, source URA pr26-05)
+- 60 % ABSD (Apr 2023) re-priced foreign-buyer demand to a residual cohort of FTA-eligible (US/CH/IS/LI/NO) and ultra-HNW; foreigners' share of residential purchases fell to 1.2 % (297 deals) in 2025, from 6.4 % in 1Q 2023 before the hike (Savills data as reported by invest-singapore.com — lower tier)
 - 2025–2026 cooling skew: government adding supply (URA GLS 2024–2026 H1 ~16,000 private units), MAS-tightened LTV/MSR; en bloc remains anaemic
-- 2026 broker forecasts: CBRE +2–4 %, C&W +2–4 %, Knight Frank +3–5 % (each cited in their respective 2026 outlook reports)
+- 2026 so far: URA PPI +1.4 % q/q in 3Q 2026 and an average +0.9 % per quarter over 1Q–3Q 2026; private rents +1.3 % q/q in 3Q 2026 (2026 data, source URA pr26-73, 23 Oct 2026); the full-year 2026 figure comes with URA's 4Q 2026 release
 
 ---
 
@@ -128,9 +128,9 @@ OSM `highway` class on Singapore mapping:
 
 Tax base = **Annual Value (AV)** — IRAS's estimate of gross annual rent if let unfurnished, excluding furniture/maintenance/services. Reviewed annually; revaluations issued in November–December for next year.
 
-**Owner-occupied residential** — progressive 0–32 % from 1 Jan 2024 (per Property Tax Act § 6, rates set by Order):
+**Owner-occupied residential** — progressive 0–32 % since 1 Jan 2024 (IRAS owner-occupier tax rates):
 
-From **1 Jan 2025** (Budget 2024 widened bands; IRAS 2025 schedule):
+From **1 Jan 2025** (owner-occupier AV bands widened; still the current IRAS schedule on 1 Dec 2026, and MOF's 23 Nov 2026 release on the 2027 bills refers to the current rates):
 
 | AV band (S$) | Rate |
 |---|---:|
@@ -154,9 +154,9 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 | Next 15,000 (45,001 – 60,000) | 28 % |
 | Above 60,000 | **36 %** |
 
-(Both schedules: IRAS Property Tax Rates page; verified 2026-05 against `iras.gov.sg/quick-links/tax-rates/property-tax-rates`.)
+(Both schedules: IRAS Property Tax Rates page; verified 2026-12-01 against `iras.gov.sg/quick-links/tax-rates/property-tax-rates`.)
 
-**2026 rebate** (Budget 2025 announcement): 15 % rebate for owner-occupied HDB, 10 % capped at S$500 for owner-occupied private — applied automatically. (2025 rebate was 20 % HDB / 15 % capped S$1,000 private.)
+**2027 rebate** (MOF, 23 Nov 2026): 15 % for owner-occupied HDB, 10 % capped at **S$100** for owner-occupied private — offset automatically in the 2027 bills (issued by December 2026, due 31 Jan 2027). (2026 rebate, announced 28 Nov 2025: 15 % HDB / 10 % capped S$500 private; 2025: 20 % HDB / 15 % capped S$1,000 private.)
 
 **Owner-occupier rate is granted on ONE property only**; subsequent properties default to non-owner-occupier rates even if you live in them as a 2nd home.
 
@@ -175,8 +175,8 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 - **Annual tax ≈ S$7,440 / yr** — **~4.6× the owner-occupier figure**
 
 **Example C: GCB Good Class Bungalow, AV S$240,000, owner-occupied**:
-- progressive bands sum + top tier 32 % × 100,000 = ~S$56,500–60,000/yr
-- Same property non-owner-occupied: top tier 36 % bites at S$60K AV → ~S$84,000/yr
+- S$19,020 on the first 140,000 (IRAS cumulative figure) + 32 % on the remaining 100,000 → **≈ S$51,020/yr** (computed: 19,020 + 32 % × 100,000 = 51,020)
+- Same property non-owner-occupied: top tier 36 % bites above S$60K AV → **≈ S$75,600/yr** (computed: 10,800 + 36 % × 180,000 = 75,600; S$10,800 is IRAS's cumulative tax on the first 60,000)
 
 > AV is published per-property in your IRAS myTax portal; for any listed unit, request the seller's last property-tax bill — the IRAS notice shows the AV explicitly.
 
@@ -195,7 +195,7 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 
 (IRAS BSD schedule; non-residential top rate is 5 %.)
 
-**Additional Buyer's Stamp Duty (ABSD)** — IRAS, on top of BSD; rates **effective 27 Apr 2023** (cooling measures statement; verified IRAS as of 2026-05):
+**Additional Buyer's Stamp Duty (ABSD)** — IRAS, on top of BSD; rates **effective 27 Apr 2023** (cooling measures statement; verified IRAS as of 2026-12-01):
 
 | Buyer profile | 1st residential | 2nd residential | 3rd+ residential |
 |---|---:|---:|---:|
@@ -206,11 +206,11 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 | Trustee (residential trust, no identifiable beneficial owner) | 65 % | 65 % | 65 % |
 | Housing developer (purchaser entity) | 35 % + 5 % non-remittable | — | — |
 
-**FTA remission** (Free Trade Agreement): nationals + PRs of **United States**, **Iceland**, **Liechtenstein**, **Norway**, **Switzerland** are treated as Singapore Citizens for ABSD purposes — i.e., **0 % on first residential, 20 % on second, 30 % on third**. Remission is application-based at IRAS; verify FTA-coverage at `iras.gov.sg` ABSD remission page.
+**FTA remission** (Free Trade Agreement): nationals and PRs of **Iceland**, **Liechtenstein**, **Norway** and **Switzerland**, and nationals (not PRs) of the **United States**, are treated as Singapore Citizens for ABSD purposes — i.e., **0 % on first residential, 20 % on second, 30 % on third**. Remission is application-based at IRAS; verify FTA-coverage at `iras.gov.sg` ABSD remission page.
 
-> **The 60 % ABSD on foreigners' 1st purchase is the single most material number** in any non-FTA foreign-buyer scenario. A S$2M condo costs a foreign individual S$1.2M ABSD + ~S$64K BSD = **~S$1.26M one-time tax** on top of price — i.e., effective acquisition cost ~S$3.26M for a S$2M asset.
+> **The 60 % ABSD on foreigners' 1st purchase is the single most material number** in any non-FTA foreign-buyer scenario. A S$2M condo costs a foreign individual S$1.2M ABSD + S$69,600 BSD = **~S$1.27M one-time tax** on top of price — i.e., effective acquisition cost ~S$3.27M for a S$2M asset (computed: 1,200,000 + 69,600 = 1,269,600).
 
-**Seller's Stamp Duty (SSD)** — IRAS, residential, payable by seller; **effective 4 Jul 2025** (MAS / IRAS announcement, restoring pre-2017 holding period):
+**Seller's Stamp Duty (SSD)** — IRAS, residential, payable by seller; **effective 4 Jul 2025** (MOF: rates last revised 4 Jul 2025, restoring the 4-year holding period that applied from 14 Jan 2011 to 10 Mar 2017):
 
 | Holding period | SSD rate |
 |---|---:|
@@ -226,37 +226,37 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 
 | Item | Cost |
 |---|---|
-| **GST** (Goods & Services Tax) | **9 %** (since 1 Jan 2024); **NOT applicable** to residential property sale (exempt supply); applies to legal/agent fees, mortgage broker fees |
-| **Legal fees (conveyancing)** | typically S$2,500–S$5,000 + GST (private residential resale); higher for complex / new launch with developer's solicitor |
-| **Agent commission** | seller-side typically 1–2 % + GST; buyer-side commonly 1 % from foreign buyers (negotiable; not statutorily capped — CEA disciplines disclosure not amount) |
+| **GST** (Goods & Services Tax) | **9 %** (since 1 Jan 2024; 8 % in 2023); **NOT applicable** to the sale or lease of residential property (exempt supply); broking and advisory fees on the deal (agent, legal) are not exempt — GST applies where the provider is GST-registered |
+| **Legal fees (conveyancing)** | ~S$1,500–S$4,000 incl. ordinary disbursements for a straightforward residential deal (secondary: law-firm guides by Yuen Law and IRB Law, read 2026-12-01 — get two or three quotes); higher for complex / new launch with developer's solicitor |
+| **Agent commission** | seller-side 1–2 % (HDB) and 1–3 % (private) + GST (secondary: prop.sg seller's guide, 2025 edition); est. buyer-side ~1 % (market practice, not a published rate); CEA does not regulate commission rates — they are negotiable, should be documented in a CEA prescribed estate agency agreement, and carry GST only if the agency is GST-registered |
 | **CEA-licensed agent** | mandatory for representation per Estate Agents Act 2010; verify licence at `https://www.cea.gov.sg/` |
-| **SLA registration / caveat lodgement** | ~S$60–S$100 typical |
-| **Mortgage processing / valuation** | bank-dependent, S$300–S$1,500 |
+| **SLA registration / caveat lodgement** | S$64.45 per caveat lodgment; S$68.30 per registered instrument (transfer, mortgage) — SLA fee schedule |
+| **Mortgage processing / valuation** | est. S$300–S$1,500, bank-dependent (rule of thumb, no primary source; the bank's letter of offer states the actual fees) |
 
-**Total acquisition cost** (buyer side, foreign individual, **non-FTA**, 1st residential, S$2M condo): ~63 % of price (60 % ABSD + ~3 % BSD + ~0.3 % legal/agent buyer-side).
+**Total acquisition cost** (buyer side, foreign individual, **non-FTA**, 1st residential, S$2M condo): ~64 % of price (computed: 60 % + 3.48 % + 0.2 % = 63.68 % for ABSD, BSD and legal; BSD 69,600 ÷ 2,000,000 = 3.48 %; legal at the top of the ~S$4,000 range, 4,000 ÷ 2,000,000 = 0.2 %); a buyer-side agent at an est. ~1 % adds about a point.
 
-**Total acquisition cost** (citizen, 1st residential, S$2M condo): ~3.3 % of price (BSD only + legal).
+**Total acquisition cost** (citizen, 1st residential, S$2M condo): ~3.7 % of price (computed: 3.48 % + 0.2 % = 3.68 % for BSD and legal).
 
 ### Capital gains / income tax on sale
 
 - **No capital gains tax** in Singapore (long-standing policy). Personal sale of residential immovable: **0 %** CGT regardless of holding period
 - Exception: if IRAS classifies the activity as **trade/business** (multiple frequent flips, demonstrably for-profit pattern) — gains are then **income tax** (progressive 0–24 % residents 2024+; 24 % flat for non-residents) per the badges-of-trade test
-- Sale by company: profits taxed under **17 % corporate income tax**; partial exemptions for SMEs
+- Sale by company: trading gains taxed at **17 % corporate income tax** (capital gains are not taxable); partial tax exemption on the first S$200,000 of chargeable income is open to all companies (75 % of the first S$10,000, 50 % of the next S$190,000) unless the company claims the start-up exemption for its first 3 YAs
 
 ### Rental income tax
 
 - Resident individual: **net rental** added to global income, taxed at progressive resident rates **0–24 %** (top rate 24 % from YA2024, was 22 % before)
-- **Non-resident individual landlord**: flat **24 %** on net rental (Income Tax Act § 13(1)(f) + § 43 — verify against IRAS Non-Resident Tax Rates page)
+- **Non-resident individual landlord**: flat **24 %** on net rental from YA2024 (22 % before; IRAS Individual Income Tax rates page, checked 2026-12-01)
 - Allowable deductions: mortgage interest, property tax, repairs, MCST fees, agent commission, fire insurance, depreciation N/A
-- **15 % deemed-expense option** for individuals (resident) since YA2016: claim 15 % of gross rent + mortgage interest in lieu of itemised expenses
+- **15 % deemed-expense option** for individuals letting residential property since YA2016 (IRAS e-Tax guide): claim 15 % of gross rent + mortgage interest in lieu of itemised expenses
 - **Withholding tax** by tenant of non-resident landlord: tenant must withhold and remit if landlord is non-resident; rules per IRAS Withholding Tax (verify, complex)
 
 ### Future risk
 
 - **ABSD framework** has been raised 4 times (Dec 2011 introduction, Jan 2013, Jul 2018, Dec 2021, Apr 2023) — every ~2–3 years a new round is plausible; foreign rate has only ratcheted up
 - **Property tax non-owner-occupier 36 % top tier** is among the steepest non-owner-occupier property-tax top tiers in major APAC jurisdictions (est. — no single comparative source cited); further widening of bands likely as wealth-transfer policy
-- **GST** rose 7 → 8 % (2023) → 9 % (2024); residential sale stays exempt, but renovation/legal/management fees track the headline rate
-- **2024 SSD restoration** (4-yr / +4 ppts) signalled continuing speculation-cooling stance
+- **GST** rose 7 → 8 % (2023) → 9 % (2024); residential sale stays exempt, but renovation, legal and agent fees from GST-registered providers carry the headline rate
+- **2025 SSD restoration** (4-yr / +4 ppts, from 4 Jul 2025) signalled continuing speculation-cooling stance
 
 ---
 
@@ -264,26 +264,26 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 
 ### Long-term residential
 
-**Minimum stay 3 months** for private residential property — **Planning Act § 12(4)** as enforced by URA. Letting an entire private unit for **less than 3 consecutive months to the same tenant is illegal** for both landlord and platform; URA pursues offenders with S$5K–S$200K fines.
+**Minimum stay 3 months** for private residential property — **Planning Act § 12(4)** as enforced by URA. Letting an entire private unit for **less than 3 consecutive months to the same tenant is illegal**; URA fines offenders up to S$5K and takes recalcitrant offenders to court, where the Planning Act allows fines of up to S$200K.
 
 - **HDB rental**: **6-month minimum** for whole-flat lease per HDB rules; **owner must be SC/PR** (foreigners cannot own → cannot lease out HDB)
-- **Lease structure**: standard 12 / 24-month tenancy agreement; **2-month deposit** customary on 24-month lease; **stamp duty on lease** = 0.4 % × annual rent × lease years (capped formulae per IRAS Stamp Duty for Lease)
+- **Lease structure**: standard 12 / 24-month tenancy agreement; **2-month deposit** customary on 24-month lease (est. — market convention, not a statutory rule; confirm in the tenancy agreement); **stamp duty on lease** = 0.4 % of total rent for leases of 4 years or less (0.4 % of 4 × average annual rent for longer leases; exempt when average annual rent ≤ S$1,000) per IRAS Stamp Duty for Lease
 - **Tenancy Agreement** stamping: tenant typically pays the lease stamp duty within 14 days of signing
 - **Income tax on rental**: see § `--tax` above. Non-resident foreign landlord faces flat 24 %; resident progressive 0–24 %; 15 % deemed-expense option
-- **Yields (Q1 2026, gross, all-private)**:
-  - **CCR new launch**: **2.5–3.0 %** (URA caveat / rental data overlay)
-  - **CCR resale**: 3.0–3.5 %
-  - **RCR**: 3.0–3.8 %
-  - **OCR**: 3.5–4.5 % (yield-best segment for Singapore standards)
-  - **Sentosa Cove leasehold**: 2.0–3.0 % (resort liquidity premium dilutes net)
-  - These are gross; subtract MCST (Management Corporation Strata Title) fees, property tax (non-owner-occupier rates → 12–36 %), repairs, agent commission, vacancy → **net cash yield typically 1.0–2.5 % below gross**
+- **Yields (2026, gross, all-private — est.)**:
+  - **CCR new launch**: **2.5–3.0 %** (est. — URA caveat prices set against URA median rents)
+  - **CCR resale**: 3.0–3.5 % (est.)
+  - **RCR**: 3.0–3.8 % (est.)
+  - **OCR**: 3.5–4.5 % (est.; yield-best segment for Singapore standards)
+  - **Sentosa Cove leasehold**: 2.0–3.0 % (est.; resort liquidity premium dilutes net)
+  - These are gross; subtract MCST (Management Corporation Strata Title) fees, property tax (non-owner-occupier rates → 12–36 % of annual value, IRAS), repairs, agent commission, vacancy → **net cash yield typically 1.0–2.5 % below gross** (est. — calibrate per unit: gross yield = 12 × monthly rent ÷ price, using URA median rents by street and recent caveats for the same project, then deduct the actual MCST fee and property tax)
 
 ### Short-term rentals (Airbnb / Booking)
 
 **Status (2026)**: **Effectively banned** for private residential.
 
-- **Planning Act + URA enforcement**: any letting of an entire private residential unit for < 3 consecutive months is unauthorized change of use → **S$5,000–S$200,000 fines + injunctions**
-- URA published in 2017 a proposal to allow STR with a 90-night cap + 80 % MCST consent; **withdrew the proposal in May 2019** (URA pr19-21) — minimum-stay rule unchanged since
+- **Planning Act + URA enforcement**: any letting of an entire private residential unit for < 3 consecutive months is unauthorized change of use → fines of up to **S$5,000** for an individual, with recalcitrant or multi-property offenders taken to court, where Planning Act § 12(4) allows fines of up to **S$200,000** (2026 data, source URA, Planning Act 1998)
+- URA consulted on a framework that would have allowed STR with a 90-day annual cap + 80 % owner consent, then said on 8 May 2019 it would not proceed (CNA, May 2019 — lower tier) — the three-month minimum stay still applies (URA short-term accommodation page, 2026)
 - **HDB**: minimum stay **6 months** + foreign-tourist letting prohibited; sub-letting bedrooms allowed only with HDB approval, foreign tenants subject to non-Malaysian quota
 - **Sentosa Cove restricted residential**: foreigner-bought landed must be **owner-occupied; rental prohibited** (LDAU consent condition)
 - **Serviced apartments** (e.g., Ascott, Frasers, Pan Pacific Serviced Suites): operate under **MOH/URA hotel-class licensing** with 7-day-minimum exemption — distinct asset class; not the same as private residential
@@ -322,21 +322,21 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 
 ### Self-employment regimes
 
-- **Sole Proprietorship** — register at **ACRA BizFile+** (`https://www.bizfile.gov.sg/`) for ~S$115; must have a SC/PR/EP/ONE-Pass-holder as sole proprietor; **personal income tax on profits** (no separate corporate entity)
-- **Private Limited Company (Pte Ltd)** — most common; ACRA registration ~S$315; **corporate income tax 17 %** (with partial exemption for first S$200K chargeable income); separate from owner; foreigners can incorporate but must appoint at least 1 SC/PR/EP director
+- **Sole Proprietorship** — register at **ACRA BizFile+** (`https://www.bizfile.gov.sg/`) for ~S$115 (one-year registration: S$15 name application + S$100 registration fee); a foreign owner living abroad must register through a corporate service provider and appoint an authorised representative who meets the local residency requirements, and needs MOM approval to move to Singapore to run it; **personal income tax on profits** (no separate corporate entity)
+- **Private Limited Company (Pte Ltd)** — most common; ACRA set-up fee S$315 (S$15 name application + S$300 incorporation); **corporate income tax 17 %** (partial exemption: 75 % of the first S$10,000 and 50 % of the next S$190,000 of chargeable income); separate from owner; foreigners can incorporate but must appoint at least 1 director ordinarily resident in Singapore
 - **Limited Liability Partnership (LLP)** — hybrid; partner-level income tax
 - **Foreign individual freelance**: cannot legally freelance on a Dependant's Pass (DP) without LOC; EP holders cannot freelance outside their employer; ONE Pass holders **can hold multiple jobs** within scope
-- **CPF (Central Provident Fund)** — mandatory for SC/PR employed; contribution rates: ~37 % combined (employer 17 % + employee 20 %) for under-55s; **NOT applicable to foreigners on EP/SP/ONE-Pass** (employer pays SDL ~0.25 % only)
+- **CPF (Central Provident Fund)** — mandatory for SC/PR employees; contribution rates: 37 % combined (employer 17 % + employee 20 %) for employees aged 55 and below (rates from 1 Jan 2026); **NOT applicable to foreigners on EP/SP/ONE-Pass** — employers pay the Skills Development Levy for all employees, foreigners included, at 0.25 % of monthly wages (max S$11.25 per employee), plus the S Pass / Work Permit levy where one applies
 
-### Salaried benchmarks (2024 MOM Comprehensive Labour Force Survey, real-time updated 2025 estimates)
+### Salaried benchmarks (MOM Comprehensive Labour Force Survey, June 2026; other bands labelled est.)
 
-- **Median monthly gross income from work** (FT residents, June 2024 release): **S$5,500** (incl. employer CPF) per MOM (2024)
-- **Median MOM-published 2025**: ~S$5,700 (advance estimate)
-- **Top quartile resident**: ~S$10,500+/mo
-- **Financial services Singapore median**: ~S$8,500–14,000/mo (mid-career)
-- **Tech sector mid-career**: ~S$8,000–15,000/mo
-- **Foreign worker minimum (S Pass)**: S$3,150/mo qualifying salary (sectoral floors apply); **NO statutory minimum wage for SC/PR** (Singapore opposes general minimum wage policy; uses Progressive Wage Model in cleaning, security, landscaping, F&B, retail)
-- **Local Qualifying Salary (LQS)** (for foreign worker quota counting): S$1,600/mo (MOM 2024)
+- **Median gross monthly income from employment** (full-time employed residents, June 2026): **S$6,021** (incl. employer CPF), up from S$5,500 in June 2024 (2026 data, source MOM)
+- **Median, June 2025**: S$5,775 (incl. employer CPF; MOM)
+- **Top quartile resident**: ~S$10,500+/mo (est. — about 1.7 × the June 2026 median (computed: S$10,500 ÷ S$6,021 ≈ 1.74); MOM's income page publishes medians and means, not quartiles — verify in MOM's Labour Force in Singapore report)
+- **Financial services Singapore median**: ~S$8,500–14,000/mo (mid-career; est. — check MOM's Occupational Wages tables at `https://stats.mom.gov.sg/` for the exact occupation)
+- **Tech sector mid-career**: ~S$8,000–15,000/mo (est. — check MOM's Occupational Wages tables at `https://stats.mom.gov.sg/` for the exact occupation)
+- **Foreign worker minimum (S Pass)**: S$3,300/mo qualifying salary (S$3,800 in financial services; rising with age; S$3,600 / S$4,000 for new applications from 1 Jan 2027 and renewals of passes expiring from 1 Jan 2028); **NO statutory minimum wage for SC/PR** (MOM: Singapore has no minimum wage; the Progressive Wage Model sets wage floors in sectors including cleaning, security, landscape, lift and escalator, retail and food services)
+- **Local Qualifying Salary (LQS)** (for foreign worker quota counting): S$1,800/mo (2026 data, source MOM)
 
 ### Catchment heuristics
 
@@ -347,9 +347,9 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 ### Visa / residence pathway for working foreigners
 
 - **Employment Pass (EP)**: S$5,600/mo (S$6,200 financial services) qualifying salary 2026; **rises to S$6,000 / S$6,600 from 1 Jan 2027**; **COMPASS framework** scoring (since Sep 2023) on salary / qualifications / diversity / Singaporean hires
-- **S Pass**: mid-skill; S$3,150/mo qualifying; sectoral quotas + S Pass levy (S$330–S$650/mo per worker)
+- **S Pass**: mid-skill; S$3,300/mo qualifying (S$3,800 financial services), rising to S$3,600 / S$4,000 for new applications from 1 Jan 2027 and renewals of passes expiring from 1 Jan 2028; sectoral quotas + S Pass levy S$650/mo per worker (harmonised across sectors and levy tiers since 1 Sep 2025)
 - **ONE Pass**: S$30K/mo or "outstanding achievement"; 5-year; multi-employer; from Jan 2027 the "AI & Tech" track replaces Tech.Pass
-- **Tech.Pass**: closed to new applications from Jan 2027 (folded into ONE Pass AI & Tech)
+- **Tech.Pass**: no new or renewal applications accepted from 28 Jan 2027; replaced by the ONE Pass (AI and Tech) track, and existing holders keep their pass until it expires
 - **Personalised Employment Pass (PEP)** — for high-earning foreign professionals; 3-year non-renewable; S$22,500/mo
 - **EntrePass** — for foreign entrepreneurs starting innovative businesses; conditions on funded / IP / accelerator / accreditation
 - **PR (Permanent Residence)** — selective; case-by-case via ICA `e-PR` portal; typical EP→PR window 2–4 years
@@ -375,7 +375,7 @@ From **1 Jan 2024** (final tier of the 2022 Budget restructure):
 
 Singapore is among the **lowest natural-hazard exposure** of any major city globally:
 
-- **Earthquakes**: NOT on a tectonic plate boundary; closest active zones are Sumatra subduction zone (~600 km W) + Java (~1,100 km S). Felt tremors from M7+ Sumatra events occur but with no recorded structural damage. Building code conservative seismic provisions per **BCA SS EN 1998 Eurocode 8 NA 2013** (low-seismicity treatment)
+- **Earthquakes**: NOT on a tectonic plate boundary: Singapore "lies outside earthquake zones" (BCA). The nearest earthquake zone is in Sumatra, **about 400 km** away; Sumatran quakes cause felt tremors **once or twice a year** on average, which can make buildings sway but are not serious enough to affect their structural integrity (NLB Infopedia). BCA adopted the Eurocodes in 2013; seismic design follows **SS EN 1998-1 (Eurocode 8)**, current edition SS EN 1998-1:2013(2021)+A1:2021, read with its Singapore National Annex (Enterprise Singapore)
 - **Tsunamis**: tsunami risk negligible — sheltered by Sumatra and the Indonesian archipelago; no tsunami impact history
 - **Tropical cyclones**: Singapore lies ~1°N — typhoons curve well north (Philippines / Vietnam / China). Direct cyclone strike has never occurred in recorded history
 - **Volcanism**: no domestic volcanoes; ash from Indonesian eruptions occasionally affects air quality
@@ -399,9 +399,9 @@ Singapore is among the **lowest natural-hazard exposure** of any major city glob
 
 ### En bloc / SERS / lease-decay risk
 
-- **Private condos**: collective sale ("en bloc") possible if **80 % consent by share value AND 80 % by strata area** for buildings ≥ 10 yrs (Land Titles (Strata) Act). 2025 saw only ~2 successful residential en blocs (EdgeProp / Stacked Homes 2025 review). Verdict: en bloc is upside option, not core thesis
+- **Private condos**: collective sale ("en bloc") possible if **80 % consent by share value AND 80 % by strata area** for buildings ≥ 10 yrs (90 % if < 10 yrs; Land Titles (Strata) Act s 84A). The **Land Titles (Strata) (Amendment) Bill 2026** adds lower tiers: **70 %** for developments aged 40–59 yrs and **65 %** for 60 yrs and older, with 90 % / 80 % unchanged below 40 yrs (MinLaw Second Reading speech, 2026); check its commencement date before relying on it. 2025 saw only 5 successful collective sales, 2 of them industrial, out of at least 16 attempts (Knight Frank data compiled for The Business Times). Verdict: en bloc is upside option, not core thesis
 - **HDB**: SERS (gov't-led redevelopment) very rare since 2018; older HDB face **lease decay** (99-yr lease tail < 50 yrs starts to bite on bank LTV + CPF usage caps)
-- **999-year and freehold** stock: ~30 % of private residential islandwide; concentrated in District 9–10–11 (CCR) — premium of 5–15 % vs equivalent 99-yr leasehold
+- **999-year and freehold** stock: est. ~1/3 of private condo units: one analysis counts freehold / 999-yr at 74 % of condo projects but only 34 % of units, as most are boutique projects (2026 analysis, livefree.sg, tier 3; landed homes not included). Premium vs equivalent 99-yr leasehold: the same analysis puts it at 21 % for large condos, S$1,410 vs S$1,164 psf (2016 data, livefree.sg, tier 3 — rates/figures may have changed since); no official series publishes it, so check it by comparing URA caveat prices for a freehold and a 99-yr project of similar age and size in the same district
 
 ### Mandatory documents at sale
 
@@ -422,9 +422,9 @@ Singapore is among the **lowest natural-hazard exposure** of any major city glob
 
 - **Annual mean temperature**: +1.4 °C to +4.6 °C by 2081–2100 (V3 ranges across SSP1-2.6 to SSP5-8.5)
 - **Hot nights** (TN ≥ 25 °C): from ~205/yr baseline to ~280–365/yr by 2100 (i.e., near-continuous tropical-night by century end under high emissions)
-- **Extreme rainfall** (1-day max): +20–40 % intensity by 2100
+- **Extreme rainfall**: intensifies in all seasons and scenarios, with extreme daily rainfall potentially up **+6–92 %** in April–May by end-century; under high emissions the largest rises in maximum daily rainfall come in the inter-monsoon periods, potentially > 40 % over western and central Singapore in April–May (2024 data, source CCRS / NEA V3 Stakeholder Report — rates/figures may have changed since)
 - **Mean sea-level rise (Singapore coast)**: up to **1.15 m by 2100** (V3, RCP8.5/SSP5-8.5 high-end); + king tide + storm surge → up to **~5 m** instantaneous
-- **Coastal exposure**: ~30 % of Singapore land area is < 5 m above MSL; Long Island reclamation programme (PUB-led, announced 2023) to add ~800 ha + protective walls along East Coast
+- **Coastal exposure**: around **30 %** of Singapore's land is less than 5 m above mean sea level (2025 data, source PUB). **'Long Island'**, floated at the 2019 National Day Rally with public engagement and technical studies announced in Nov 2023, would reclaim about **800 ha** off the East Coast to protect the low-lying area from sea-level rise and add a new reservoir (URA)
 - **Health**: heat stress, dengue (NEA monitors), respiratory (transboundary haze)
 - **Sources**: CCRS V3 study `https://www.weather.gov.sg/v3-third-national-climate-change-study/`, NCCS Adaptation Strategy `https://www.nccs.gov.sg/`, PUB Coastal Protection `https://www.pub.gov.sg/Public/KeyInitiatives/Flood-Resilience/Coastal-Protection`
 
@@ -463,13 +463,13 @@ Universal coverage in Singapore — **mains water + sewerage + electricity + gas
 
 | Scenario | Cost (S$) |
 |---|---:|
-| New residential connection (utilities deposit, SP) | ~S$50–S$200 deposit (refunded on closure) |
-| Open Electricity Market plan, peak season SGD/kWh | ~S$0.27–0.32/kWh (Q1 2026 indicative) |
-| PUB water tariff (residential, < 40 m³/mo) | ~S$1.21/m³ + 19 % water-conservation tax + 1.05 % waterborne fee (effective 1 Apr 2025; PUB tariff schedule) |
-| PUB water (> 40 m³/mo) | ~S$2.74/m³ + higher water-conservation tax (50 %) |
-| City Energy town gas (residential) | ~S$0.24–0.27/kWh equivalent (varies with FOB; quarterly review) |
-| **Average household monthly utility bill (private condo, 2 occupants)** | ~S$200–350 |
-| **HDB 4-room average household utility** | ~S$150–250 |
+| New residential utilities account (SP security deposit) | S$40–S$800 by premises type, GIRO and residency; condo / private apartment S$100 GIRO or S$150 non-GIRO for citizens and PRs, S$200 or S$300 for foreigners; charged to the first bill, balance refunded on closure after final charges (Nov 2026 data, source SP Group) |
+| Electricity, SP Group regulated tariff (Open Electricity Market retailers price against it with fixed-price or discount-off-tariff plans) | 28.59 ¢/kWh before GST, 31.16 ¢/kWh with GST (1 Oct–31 Dec 2026, source SP Group; revised quarterly) |
+| PUB water tariff (residential, < 40 m³/mo) | S$1.43/m³ tariff + S$0.72 water conservation tax (50 % of tariff) + S$1.09 waterborne tax = **S$3.24/m³** before GST (effective 1 Apr 2025, source PUB) |
+| PUB water (> 40 m³/mo) | S$1.81/m³ tariff + S$1.18 water conservation tax (65 % of tariff) + S$1.40 waterborne tax = **S$4.39/m³** before GST on the volume above 40 m³ (effective 1 Apr 2025, source PUB) |
+| City Energy town gas (residential, General Tariff) | 21.45 ¢/kWh before GST, 23.38 ¢/kWh with GST (1 Oct–31 Dec 2026, source City Energy; revised quarterly) |
+| **Average household monthly utility bill (private apartment / condo)** | ≈ S$210 computed: 522.0 kWh × S$0.3116 = S$162.66 electricity + 13.4 m³ × S$3.24 × 1.09 GST = S$47.32 water (2024 average use, source MSE; Q4 2026 SP tariff; PUB price from 1 Apr 2025); excludes town gas and refuse fees, before U-Save rebates — rates/figures may have changed since |
+| **HDB 4-room average household utility** | ≈ S$173 computed: 380.7 kWh × S$0.3116 = S$118.63 electricity + 15.4 m³ × S$3.24 × 1.09 GST = S$54.39 water (2024 average use, source MSE; Q4 2026 SP tariff; PUB price from 1 Apr 2025); excludes town gas and refuse fees, before U-Save rebates — rates/figures may have changed since |
 
 (Verify all current rates at PUB / SP Group / City Energy as of bill date.)
 
@@ -480,27 +480,27 @@ Universal coverage in Singapore — **mains water + sewerage + electricity + gas
 | Item | Cost (S$) |
 |---|---:|
 | INLIS title search (basic ownership) | ~S$5.25 |
-| INLIS full title certificate | ~S$25.65 |
-| LDAU approval (restricted residential) | S$1,220 per property |
-| Conveyancing solicitor fee (resale, S$2M condo) | S$2,500–S$5,000 + GST |
-| CEA-licensed agent commission (buyer-side) | typically 1 % + GST (negotiable) |
-| Mortgage processing + valuation | S$300–S$1,500 |
-| Property valuation by licensed valuer | S$500–S$2,000 |
-| Renovation (mid-spec, 100 m² condo) | S$80,000–S$200,000 |
-| Renovation (luxury / GCB / heritage) | S$1M+ |
-| MCST monthly fee (private condo, mid-tier) | S$300–S$600/mo (varies by share value) |
-| MCST monthly fee (luxury w/ extensive facilities) | S$700–S$1,500/mo |
-| Sinking-fund top-up (one-time, ageing condo) | S$2,000–S$15,000 (assessment-based) |
-| Annual property tax (S$2M owner-occupied condo, AV ~S$48K) | ~S$1,600/yr |
-| Annual property tax (same condo non-owner-occupied) | ~S$7,400/yr |
-| **BSD on S$2M residential** | ~S$64,600 |
+| INLIS Property Title Information (title incl. encumbrances) | S$16.00 (S$27.55 with cadastral map or certified plan) |
+| LDAU approval (restricted residential) | S$1,220 per property (secondary: SingaporeLegalAdvice.com guide; SLA's LDAU FAQ only says a non-refundable fee is payable — verify at https://app.sla.gov.sg/ldau1/Application/FAQs.aspx) |
+| Conveyancing solicitor fee (resale, S$2M condo) | ~S$1,500–S$4,000 incl. disbursements (secondary: law-firm guides, 2026) |
+| CEA-licensed agent commission (buyer-side) | est. ~1 % + GST if the agency is GST-registered (market practice; CEA does not regulate rates) |
+| Mortgage processing + valuation | est. S$300–S$1,500 (rule of thumb; the bank's letter of offer states actual fees) |
+| Property valuation by licensed valuer | est. S$500–S$2,000 (rule of thumb, no primary source; get the valuer's quote) |
+| Renovation (mid-spec, 100 m² condo) | est. S$80,000–S$200,000 (rule of thumb, no primary source; calibrate with two or three contractor quotes) |
+| Renovation (luxury / GCB / heritage) | est. S$1M+ (rule of thumb, scope-driven; calibrate with a quantity surveyor's estimate) |
+| MCST monthly fee (private condo, mid-tier) | S$300–S$700/mo (varies by share value; secondary: livefree.sg 2026 guide) |
+| MCST monthly fee (luxury w/ extensive facilities) | S$700–S$1,500/mo (secondary: livefree.sg 2026 guide — full-facility and luxury units often above S$1,000, penthouses ~S$900–S$1,500+) |
+| Sinking-fund top-up / special levy (one-time, ageing condo) | S$500–S$15,000 per unit (secondary: shioknest.com guide — S$500–S$1,500 for a minor facade repair, S$5,000–S$15,000 for a lift replacement or roof overhaul) |
+| Annual property tax (S$2M owner-occupied condo, AV assumed ~S$48K) | ~S$1,600/yr (computed: 4 % × 28,000 + 6 % × 8,000 = 1,600) |
+| Annual property tax (same condo non-owner-occupied) | ~S$7,440/yr (computed: 12 % × 30,000 + 20 % × 15,000 + 28 % × 3,000 = 7,440) |
+| **BSD on S$2M residential** | S$69,600 (computed: 1 % × 180,000 + 2 % × 180,000 + 3 % × 640,000 + 4 % × 500,000 + 5 % × 500,000 = 69,600) |
 | **ABSD foreign individual on S$2M residential (1st prop)** | **S$1,200,000** (60 %) |
-| **Total transaction cost (foreign buyer, non-FTA, 1st residential)** | **~63 % of price** |
-| **Total transaction cost (citizen, 1st residential)** | **~3.3 % of price** |
+| **Total transaction cost (foreign buyer, non-FTA, 1st residential)** | **~64 % of price** (computed: 60 % + 3.48 % + 0.2 % = 63.68 %) |
+| **Total transaction cost (citizen, 1st residential)** | **~3.7 % of price** (computed: 3.48 % + 0.2 % = 3.68 %) |
 
 ## Active fiscal incentives (2025–26)
 
-- **2026 property tax rebate**: 15 % HDB owner-occupier / 10 % capped S$500 private owner-occupier (Budget 2025)
+- **Property tax rebate**: 2027 — 15 % HDB owner-occupier / 10 % capped S$100 private owner-occupier (MOF, 23 Nov 2026); 2026 — 15 % / 10 % capped S$500 (MOF/IRAS, 28 Nov 2025)
 - **First-Timer SC HDB grants (CPF Housing Grants)**: up to S$80,000 enhanced grant + family grant (HDB; not foreigner-applicable)
 - **ABSD remission for SC/PR couples**: refund of ABSD paid on 2nd property if 1st sold within 6 months (married SC/PR couples; per IRAS ABSD remission)
 - **No CGT** on individual property sale (long-standing)
@@ -530,7 +530,7 @@ Universal coverage in Singapore — **mains water + sewerage + electricity + gas
 - **SSD restored to 4-year holding / 16 % top tier** (eff. 4 Jul 2025) for residential — disincentivises < 4 year flips
 - **MAS macro-prudential**: TDSR 55 %, MSR 30 % (HDB / EC only), LTV 75 % first / 45 % second / 35 % third; HDB LTV cap 75 % since Aug 2024
 - **SORA** is the SGD interest-rate benchmark (SIBOR / SOR fully retired by 31 Dec 2024; SORA the sole SGD benchmark from 1 Jan 2025); mortgage products typically priced **3M-Compounded SORA + spread**
-- **En bloc upside is dilute**: only ~2 successful residential en blocs in 2025; > 80 % consent threshold rarely met
+- **En bloc upside is dilute**: only 5 successful collective sales in 2025 (2 of them industrial) out of at least 16 attempts; > 80 % consent threshold rarely met
 - **Lease-decay**: 99-year leasehold remaining < 60 yrs hits CPF + bank LTV; remaining < 30 yrs essentially unmortgageable
 - **999-year + freehold premium**: 5–15 % over equivalent 99-yr leasehold
 - **Sea-level rise**: 1.15 m by 2100 high-end — Long Island reclamation + East Coast walls underway; low-elevation parcels (< 5 m MSL) face long-horizon adaptation cost
@@ -630,4 +630,18 @@ Universal coverage in Singapore — **mains water + sewerage + electricity + gas
 
 **Researched by**: Sonnet 4.6 + Opus 4.7 (parallel-subagent batch, 2026-05)
 
-**Notes**: ABSD (60 % foreigner / 65 % entity, eff. 27 Apr 2023), BSD (1–6 % progressive, eff. 15 Feb 2023), SSD (4-yr / 16 % top, eff. 4 Jul 2025), property-tax bands (1 Jan 2025 OO restructure + 1 Jan 2024 NOO 36 % top), TDSR 55 % / LTV 75-45-35, SORA-only benchmark since 1 Jan 2025, GIP S$10M/S$25M/S$200M-SFO thresholds (eff. 2023; GIP Factsheet updated May 2025), URA 3-month minimum stay rule, Sentosa Cove LDAU owner-occupation condition — all verified against IRAS / MAS / SLA / URA / EDB / MOM primary sources as of 2026-05. **Re-verify before any live decision**: 2026 property-tax rebate details (Budget 2025 announcement; final rebate amount IRAS letter), exact ABSD remission FTA list (verify the buyer's specific nationality against IRAS FTA-remission page), latest URA PPI (Q1 2026 flash already +0.3 % q/q; final + Q2 2026 may move), and any post-2026-05 MAS cooling-measure announcements (the regime has been adjusted ~every 2 years on average since 2009). For en-bloc / lease-decay / MCST sinking-fund — these are per-project and require pulling the specific MCST AGM minutes + 10-year maintenance plan; this playbook gives the framework, not parcel-level data.
+**Notes**: ABSD (60 % foreigner / 65 % entity, eff. 27 Apr 2023), BSD (1–6 % progressive, eff. 15 Feb 2023), SSD (4-yr / 16 % top, eff. 4 Jul 2025), property-tax bands (1 Jan 2025 OO restructure + 1 Jan 2024 NOO 36 % top), TDSR 55 % / LTV 75-45-35, SORA-only benchmark since 1 Jan 2025, GIP S$10M/S$25M/S$200M-SFO thresholds (eff. 2023; GIP Factsheet updated May 2025), URA 3-month minimum stay rule, Sentosa Cove LDAU owner-occupation condition — all verified against IRAS / MAS / SLA / URA / EDB / MOM primary sources as of 2026-05. **Re-verify before any live decision**: property-tax rebate amounts (MOF/IRAS announced the 2026 rebate on 28 Nov 2025 and the 2027 rebate — 15 % HDB / 10 % capped S$100 private — on 23 Nov 2026), exact ABSD remission FTA list (verify the buyer's specific nationality against IRAS FTA-remission page), latest URA PPI (Q1 2026 flash already +0.3 % q/q; final + Q2 2026 may move), and any post-2026-05 MAS cooling-measure announcements (the regime has been adjusted ~every 2 years on average since 2009). For en-bloc / lease-decay / MCST sinking-fund — these are per-project and require pulling the specific MCST AGM minutes + 10-year maintenance plan; this playbook gives the framework, not parcel-level data.
+
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--rental` | 2026-12-01 | 2026-12-01 maintenance run | The three-month minimum stay and its penalties were checked against URA's short-term accommodation page and Planning Act s 12(4). Lease stamp duty, rental income tax and property tax rates were checked against IRAS. The gross yield bands are labelled estimates. |
+| `--work=<profession>` | 2026-12-01 | 2026-12-01 maintenance run | Work-pass thresholds were checked against MOM: S Pass S$3,300 with a S$650 levy, LQS S$1,800, plus EP, ONE Pass and PEP. EDB confirms Tech.Pass ends on 28 Jan 2027. The resident median is MOM's June 2026 figure of S$6,021. Company fees and tax were checked against ACRA, IRAS and CPF Board, and the sector salary bands are labelled estimates. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Rechecked against BCA, NLB Infopedia, the V3 Stakeholder Report (CCRS/NEA), PUB, URA and MinLaw. The nearest earthquake zone is about 400 km away in Sumatra, and V3 projects April–May daily rainfall up 6–92 %. Long Island is about 800 ha (URA), and the 2026 Land Titles (Strata) amendment bill adds 70 % and 65 % en-bloc tiers for developments aged 40 years and over. The freehold share and premium remain estimates. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | Costs now follow SP Group's Q4 2026 electricity tariff (28.59 ¢/kWh before GST), City Energy's Q4 2026 town gas tariff (21.45 ¢/kWh), PUB water prices in force since 1 Apr 2025 (S$3.24/m³ up to 40 m³) and SP Group's Nov 2026 deposit table. Household bills are computed from MSE's 2024 average consumption. |
+| Cost benchmarks (SG 2025–2026) | 2026-12-01 | 2026-12-01 maintenance run | Tax rows are recomputed from IRAS rates (BSD on S$2M is S$69,600), and SLA's INLIS prices now show the title at S$16.00. Conveyancing, MCST and special-levy ranges come from 2026 law-firm and property guides (secondary sources); renovation, valuation and mortgage fees are marked as estimates. |
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--rental`, `--work=<profession>`, `--risks`, `--mains`, Cost benchmarks (SG 2025–2026); still open `--price`, `--tax`.

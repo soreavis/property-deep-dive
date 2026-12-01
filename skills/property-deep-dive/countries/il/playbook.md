@@ -113,7 +113,7 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 
 ### War footing — current status (as of July 2026)
 
-- **Israel-Hamas (Gaza) war**: started 7 October 2023; a **fragile US-brokered ceasefire (the "Yellow Line")** has held since October 2025, though the IDF continued expanding control beyond the Yellow Line as of July 2026 (Democracy Now, 2026-07-01); Otef Aza (Gaza envelope, ~30 km radius) communities partially repopulated, partial reconstruction.
+- **Israel-Hamas (Gaza) war**: started 7 October 2023; a **fragile US-brokered ceasefire (the "Yellow Line")** has held since October 2025, though the IDF continued expanding control beyond the Yellow Line as of July 2026 (Democracy Now, 2026-07-01) and on 18 Nov 2026 launched a ground operation west of it in central Gaza (Times of Israel, 2026-11-18); Otef Aza (Gaza envelope: Sderot and 45 smaller communities within 7 km of the border fence) communities partially repopulated, partial reconstruction.
 - **Israel-Hezbollah (Lebanon)**: hostilities September–November 2024; ceasefire 27 November 2024 (verify currency at Israeli Ministry of Foreign Affairs `https://www.gov.il/he/departments/ministry_of_foreign_affairs`); the ceasefire held until Hezbollah joined the 2026 Iran war on 2 March 2026; a new ceasefire took effect 21 June 2026, but Israel occupies a swath of southern Lebanon and continues strikes and demolitions (ACLED 2026-09-30; AP 2026-10-14 — secondary); Northern border evacuees gradually returning.
 - **Israel-Iran wars**: two direct wars — the **June 2025 "12-Day War"** (Israel struck Iranian nuclear/military sites from 13 June 2025; Al Jazeera) and a **2026 Iran war** (Feb–Apr 2026 escalation; two-week ceasefire announced 7 April 2026; Wikipedia — the Israel-Iran ceasefire was still in place on 21 Oct 2026, with renewed US-Israeli strikes publicly threatened; JPost 2026-10-21, Iran International 2026-10-19, secondary). Iranian **ballistic-missile strikes caused heavy damage to Israeli residential property** (e.g. Kiryat Ata near Haifa; Bloomberg) and are the **dominant driver of war-damage claims** — nearly 10,000 property-damage claims by the second day of the June 2025 war, and 9,115 missile-damage claims after 11 days of the 2026 fighting (Globes, 2026-03-10).
 - **Houthi (Yemen) missile/UAV strikes**: intermittent strikes against central Israel through 2024–2026; air defense generally effective; occasional impacts.
@@ -197,8 +197,8 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 2. **Compare to Tax Authority transactions** for the same street + recent 12 months. This is the **realized-price benchmark**.
 3. **Compare to CBS index** for the macro trend in the city.
 4. **Pull Madlan neighborhood overlay** for transaction comps + price-per-sqm distribution.
-5. **Trap (lease vs freehold pricing)**: chofshi (freehold) parcels typically command a **5–15% premium** over equivalent state-leased (chachira) units. The premium reflects RMI consent risk + lease-renewal exposure.
-6. **Trap (parking + storage)**: in Tel Aviv, dedicated parking (חניה) adds ILS 250,000–500,000+ per spot; storage (מחסן) adds ILS 50,000–150,000. Verify whether the listing price includes them.
+5. **Trap (lease vs freehold pricing)**: chofshi (freehold) parcels may trade at a premium over equivalent state-leased (chachira) units, reflecting RMI consent risk + lease-renewal exposure; a **5–15% premium** is a rough est. — no authority publishes a freehold-vs-leasehold price series (data not publicly available — compare same-street transactions at `https://www.gov.il/he/departments/dynamiccollectors/realestate_purchase_data` and check the lease terms with the Israel Land Authority, `https://www.gov.il/he/departments/israel_land_authority`). Calibration: the gap depends on the remaining lease term and the consent fees due, so price each case from its own comparable sales.
+6. **Trap (parking + storage)**: in Tel Aviv, dedicated parking (חניה) adds est. ILS 250,000–700,000 per spot and storage (מחסן) est. ILS 50,000–300,000 — no official price series exists for either; a real-estate investment firm's blog puts a Tel Aviv surface spot at ILS 400,000–500,000, an underground spot at ILS 600,000–700,000 and a ~5 sqm storage room in a central building at about ILS 300,000 (Nadlan Spain, Sep 2024, secondary — figures may have changed since). Calibration: the upper ends come from that single secondary source and the lower ends are unsourced estimates, so price an attached spot or storage room from same-building comparable sales. Verify whether the listing price includes them.
 
 ### Confidence
 
@@ -251,19 +251,19 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 
 ### Annual property tax — Arnona (ארנונה)
 
-**Israel does NOT have a national annual property tax**. Each of the 257 local authorities levies a **municipal property tax called Arnona** (legal basis: Local Authorities (Property Taxes Exemption) Law 5727-1967, plus annual local budget orders).
+**Israel does NOT have a national annual property tax**. Each of the 257 local authorities (2020 data, CBS via the Knesset Research and Information Center — figures may have changed since) levies a **municipal property tax called Arnona** (legal basis: sections 8–9 of the State Economy Arrangements Law (Legislative Amendments to Achieve Budget Targets), 1992, under which each council adopts an annual Arnona order (`צו ארנונה`); source: Tel Aviv-Yafo Arnona order 2026, s.1.1).
 
 - **Computed**: by built area (`שטח בנוי` in m²) × per-m² rate set in the municipality's annual ordinance (`חוק עזר ארנונה`). Rates vary by:
 - Property classification (residential, commercial, industrial, vacant)
 - Neighborhood (`איזור ארנונה`) — most municipalities define 2–6 zones with different rates
 - Building age (some municipalities discount for older / preserved buildings)
 - **Annual indexation**: Ministry of Interior caps the year-on-year increase (typically published October/November for the coming calendar year). Source: `https://www.gov.il/he/departments/ministry_of_interior`.
-- **Discounts** (`הנחות ארנונה`): standard discounts for olim (up to 90% in first year), pensioners, single-parent, disabled, large families — typically the buyer cannot inherit the seller's discount.
+- **Discounts** (`הנחות ארנונה`): olim up to 90% on 100 m² of the flat for 12 of the 24 months after registering as olim; senior citizens on an old-age or survivors' pension up to 25% on 100 m²; other categories include single parents, disabled residents and large families — the council sets the rate within the regulations, and typically the buyer cannot inherit the seller's discount (2026 data, source: Kol Zchut).
 - **Range** (residential, 2026):
-- **Tel Aviv-Yafo** (Zone A): ~ILS 75–110/m²/year (verify current at `https://www.tel-aviv.gov.il/`)
+- **Tel Aviv-Yafo** (Zone 1, flats up to 140 m²): ILS 68.64–112.99/m²/year by building type; city-wide residential range ILS 46.64–139.60 (2026 data, source: Tel Aviv-Yafo Arnona order 2026, s.2.3; verify current at `https://www.tel-aviv.gov.il/`)
 - **Jerusalem**: ~ILS 60–90/m²/year (verify at `https://www.jerusalem.muni.il/`)
-- **Haifa**: ~ILS 50–75/m²/year
-- **Periphery / smaller towns**: ~ILS 30–60/m²/year
+- **Haifa**: ILS 43.12–119.57/m²/year for a regular flat by zone (A–D) and size band; zone B (older neighbourhoods) ILS 68.46–90.50 (2026 data, Haifa Arnona order 2026 as tabulated by kolhabait.com and calculatzia.com — verify on the municipality's own order)
+- **Periphery / smaller towns** (sample of 2026 orders): Kiryat Gat ILS 49.03 (older city) / 55.98 (new neighbourhoods), Akko ILS 50.33, Nahariya ILS 48.84–77.32/m²/year (2026 data, each town's 2026 Arnona order as tabulated by calculatzia.com; Kiryat Gat's order was still a draft — verify on the town's own order)
 - **Kibbutzim / regional councils**: variable, often lower (special arrangements)
 - **Example calculation**:
 - 90 m² apartment in central Tel Aviv at ~ILS 92/m²/year → ~ILS 8,280/year (~$2,240/year est. at 3.7 ILS/USD)
@@ -272,7 +272,7 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 
 ### Transaction tax — Mas Rechisha (מס רכישה)
 
-**Mas Rechisha is the buyer's purchase tax.** Brackets normally indexed annually on **16 January** to CBS housing index, but indexation is **FROZEN for tax years 2025-2027** under the Economic Efficiency Law / 2025 budget directives; January-2024 brackets remain fixed in nominal shekels through 15 January 2028 (2026-05-27 verified per late-2024 budget package). Verify current values at `https://www.gov.il/he/service/real_eatate_taxsimulator`.
+**Mas Rechisha is the buyer's purchase tax.** Brackets normally indexed annually on **16 January** to CBS housing index, but indexation is **FROZEN for tax years 2025-2027** under the Economic Efficiency Law / 2025 budget directives; January-2024 brackets remain fixed in nominal shekels through 15 January 2028 (2026 data, source: ITA Real Estate Taxation instruction 1/2026, `https://www.gov.il/he/pages/inst-01-2026`). Verify current values at `https://www.gov.il/he/service/real_eatate_taxsimulator`.
 
 #### 2026 reference brackets (verify before signing — indexation frozen through 15 January 2028; the 8% / 10% scale is a temporary provision for purchases up to and including 10 Feb 2027)
 
@@ -316,28 +316,28 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 
 ### Capital gains — Mas Shevach (מס שבח)
 
-- **Legal basis**: Land Taxation (Appreciation and Purchase) Law 5723-1963, Chapter Three.
-- **Standard rate**: 25% on the real (CPI-indexed) capital gain for individuals; 23% for corporations (matching corporate tax rate).
-- **Linear formula**: gain accrued before 7 November 2001 is taxed at the marginal income-tax rate of the seller (up to 50%); gain accrued from 7 November 2001 onward is taxed at the flat 25%. Sellers compute via the official Mas Shevach Linear Calculator at the Tax Authority site.
+- **Legal basis**: Land Taxation (Appreciation and Purchase) Law 5723-1963 — rates in s.48A; single-dwelling exemptions in Chapter Five 1 (s.49 onward).
+- **Standard rate**: up to 25% on the real (CPI-indexed) capital gain for individuals, and up to 30% for a material shareholder on an action in a real-estate association (s.48A(b); 2026 data, source: Land Taxation Law text); corporations pay the corporate tax rate under s.126(a) of the Income Tax Ordinance (s.48A(a)), usually 23% (source: Ministry of Finance retained-earnings review team report — rates may have changed since).
+- **Linear formula**: for an individual, the real gain is split pro rata by holding period — the part up to 7 November 2001 is taxed at the top income-tax rate of s.121 of the Income Tax Ordinance, the part from 7 November 2001 until 1 January 2012 at up to 20%, and the part from 1 January 2012 at up to 25% (s.48A(b1)). For a qualifying residential flat bought before 1 January 2014, the real gain up to that date is exempt and only the later part is taxed (s.48A(b2), with exceptions in s.48A(b3)–(b4)). Sellers compute via the official Mas Shevach Linear Calculator at the Tax Authority site (2026 data, sources: Land Taxation Law text; Kol Zchut).
 - **Primary residence exemption (פטור מדירה יחידה)**: Israeli-resident sellers who own a single residential dwelling and have held it ≥ 18 months may claim a full Mas Shevach exemption (subject to ownership-history conditions). Source: Tax Authority form 2988 (seller's declaration for the s.49B(2) single-dwelling exemption) `https://www.gov.il/BlobFolder/service/real-estate-tax-inst-2988/he/Service_Pages_Real_Estate_Taxation_misui2988.pdf`.
-- **Non-resident sellers**: typically pay 25% on the post-2001 gain; primary-residence exemption rarely applies (requires Israeli residency conditions).
+- **Non-resident sellers**: same rates as residents; the single-dwelling exemption is open to a non-resident only with a certificate from their home country's tax authority that they own no dwelling there (s.49A(a); source: Land Taxation Law text).
 - **Withholding at sale**: buyer's attorney withholds an interim Mas Shevach (`ניכוי במקור`) at closing and remits to Tax Authority; final assessment within 4 years.
 
 ### Other transaction-related taxes / fees
 
 - **VAT (מע"מ)**: 18% (effective 1 January 2025, raised from 17%; verify at `https://www.gov.il/he/departments/topics/vat_information`). Applies to **new-build sales by developers**, not to second-hand sales between individuals. New-build advertised prices may include or exclude VAT — clarify per listing.
 - **Heitel Hashbacha (היטל השבחה / betterment levy)**: 50% of the valuation uplift from a planning-permission upgrade (rezoning, density increase). **Seller pays** at sale. Verify with municipality whether any TBA (תב"ע) plan affects the parcel.
-- **Mas Mechira (מס מכירה)**: ABOLISHED 1 August 2007 for individuals (still applies in some corporate contexts; check with Tax Authority).
+- **Mas Mechira (מס מכירה)**: ABOLISHED for sales from 1 August 2007 by Amendment 61 to the Land Taxation Law (enacted 2008 with retroactive effect); the law's title dropped "sale" and now covers appreciation and purchase only (source: Supreme Court judgment CA 9559/11, as reproduced by toledano.co.il).
 - **Tabu registration fee**: modest, fixed per action under the gazetted 2026 schedule (in force 1 Jan 2026): sale/transfer registration **ILS 44** (item 1), he'arat azhara registration **ILS 188** and its deletion **ILS 127** (item 13), mortgage registration **ILS 188** (item 2(א)); redemption of a mortgage paid directly to the lender is fee-exempt (item 2(ג)(1)). Computed for one each of sale registration + caveat registration + caveat deletion + mortgage registration: 44 + 188 + 127 + 188 = **ILS 547** — the earlier `est.` ILS 1,500–3,000 is not supported by the schedule; attorney fees and Mas Rechisha are separate. Source: הודעת המקרקעין (אגרות), התשפ"ו-2026, Kovetz HaTakanot 12193, p. 732 ([gov.il notice](https://www.gov.il/he/pages/fees-2026); gazette text via [olaw.org.il](https://olaw.org.il/takanot/takanot-12193.pdf)); amounts re-index every 1 Jan by CPI (2026-10-21 verified).
 - **RMI consent / capitalization fee** (if state-leased): variable; ranges from negligible (pre-paid lease) to several percent of land value (Heskem Hadash conversion).
-- **Buyer attorney**: 0.5–2.0% + VAT (18%) typical; standardized minimum fees published by Israel Bar Association `https://www.israelbar.org.il/`.
-- **Real estate broker (תיווך)**: typical 2% + VAT each side (buyer + seller pay 2% each); regulated under the Real Estate Brokers Law 5756-1996 — broker must be licensed (`רישיון מתווך`).
+- **Buyer attorney**: 0.5–2.0% + VAT (18%) typical (2026 data, market practice per practitioner guides); the Israel Bar's recommended minimum tariff (Bar Rules (Recommended Minimum Tariff), 2000) is non-binding, so the fee is agreed with the attorney `https://www.israelbar.org.il/`.
+- **Real estate broker (תיווך)**: typically 1–2% + VAT from each side, 2% the common figure (2026 data, market practice per practitioner guides — the law sets no rate or cap; the fee is whatever the signed brokerage order states); regulated under the Real Estate Brokers Law 5756-1996 — broker must be licensed (`רישיון מתווך`) to claim a fee.
 
 ### Future risk
 
 - **End of the 8% / 10% temporary provision**: the s.9(c1f)(1) scale paid by non-residents and buyers of a non-single dwelling covers purchases up to and including 10 Feb 2027 (ITA notice 12 Oct 2026); unless the new Knesset extends it, purchases from 11 Feb 2027 fall back to the permanent non-single-dwelling scale (first bracket 5% — verify at the ITA). Bracket indexation stays frozen through 15 January 2028.
-- **Wartime emergency tax orders** since October 2023 have included temporary purchase-tax adjustments and Compensation Fund-funding surcharges; verify currency at signing.
-- **Periodic political proposals** to raise non-resident Mas Rechisha (most recently discussed 2024) — not enacted as of May 2026.
+- **Wartime emergency tax orders** since October 2023: no war-specific change to the Mas Rechisha scales could be confirmed — the ITA's 2026 amounts instruction (1/2026) and its 12 Oct 2026 notice list only the scales above; verify currency at signing.
+- **Periodic political proposals** to raise non-resident Mas Rechisha — none enacted: the ITA's 12 Oct 2026 notice still applies 8% / 10% to non-residents.
 - **Heitel Hashbacha enforcement** strengthening — many municipalities catching up on uncollected betterment levies.
 
 ---
@@ -346,26 +346,26 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 
 ### Long-term residential
 
-- **Tax regime — choice of three** (legal basis: Income Tax Ordinance §122 + 122A):
-- **Full exemption track** (קו פטור): if monthly rental income from all residential properties ≤ ILS 5,654 (2026 threshold; verify currency at Tax Authority) — fully exempt from income tax. Useful for small landlords.
-- **10% flat-rate track** (קו 10%): pay 10% flat tax on gross rental income; no expense deductions; no abatement; mandatory advance-payment by 30 January following tax year. Most common for small-to-mid landlords.
-- **Standard income tax track** (מסלול רגיל): rental income added to other income; taxed at marginal bracket (10–50% range); deduct actual expenses (depreciation, mortgage interest, repairs, agent fees). Best for high-cost / high-leverage scenarios.
-- **Non-residents**: typically 10% track or standard track; no exemption-track for non-Israeli-resident landlords (§122 limits exemption to Israeli residents).
-- **Tenant-protection law**: Tenancy Law 5731-1971 (חוק השכירות והשאילה); reformed substantially 2017 (Fair Rent Law / חוק שכירות הוגנת) — sets minimum standards (working appliances, safety, mold-free), restrictions on landlord termination during tenancy, deposit caps (max 3 months' rent or 1/3 of lease value).
+- **Tax regime — choice of three, per apartment** (legal basis: Income Tax (Exemption from Tax on Income from Renting a Residential Apartment) Law 5750-1990 for the exemption track; Income Tax Ordinance §122 for the 10% track; ordinary brackets otherwise — §122A is the separate 15% track for rent from property abroad; Israel Tax Authority rental-tracks guide `https://www.gov.il/he/pages/detail-tracks-payment-tax-relief-rental-apartments`, updated 1 Jun 2026; 2026-12-01 verified):
+- **Full exemption track** (קו פטור): if monthly rental income from all residential properties ≤ ILS 5,654 (2026 ceiling, unchanged from 2025; Israel Tax Authority 2026 deductions booklet; 2026-12-01 verified) — fully exempt from income tax; above it the exemption shrinks shekel for shekel and is gone at ILS 11,308 (twice the ceiling). Useful for small landlords. A Finance Ministry proposal to scrap the ceiling ahead of the next Arrangements Law was reported on 3 Nov 2026 (Globes, via Kobi Bell — secondary); when reported it had not been approved by the government or discussed by the Knesset.
+- **10% flat-rate track** (קו 10%, Income Tax Ordinance §122): pay 10% flat tax on gross rental income; no expense or depreciation deductions and no offset, credit or exemption; report and pay within 30 days of the end of the tax year, i.e. by 30 January (Israel Tax Authority rental-tracks guide; 2026-12-01 verified). Not available where the rent is business income. Most common for small-to-mid landlords.
+- **Standard income tax track** (מסלול רגיל): rental income added to other income; taxed at marginal rates whose first bracket is 31% (10% for a landlord who turns 60 in the tax year; Israel Tax Authority rental-tracks guide; 2026-12-01 verified); deduct actual expenses (depreciation, mortgage interest, repairs, agent fees). Best for high-cost / high-leverage scenarios.
+- **Non-residents**: typically 10% track or standard track. Whether a foreign-resident landlord may use the exemption track is unsettled: the 1990 exemption law speaks of an individual (יחיד) with no residency test, and advisers differ (Realty Now, 2026, secondary); a 2023 bill to deny the exemption to non-residents from 2024 was reported (BDI, secondary), but whether it was enacted could not be confirmed on 2026-12-01 — check it directly with an Israeli tax adviser before relying on the exemption.
+- **Tenant-protection law**: Tenancy and Loan Law 5731-1971 (חוק השכירות והשאילה), reformed in 2017 by the Fair Rent amendment (חוק שכירות הוגנת) — for residential leases of 3 months to 10 years with rent up to ILS 20,000/month (holiday lets excluded): a written, signed contract, landlord repairs (urgent defects within 3 days, others within 30 days of the tenant's request), and total deposits/guarantees capped at the lower of 3 months' rent or the rent for one-third of the lease term (Kol Zchut, 2026-12-01, secondary).
 - **Standard contract**: 12 months with renewal option; termination requires 60–90 days notice depending on lease term.
 
 ### Short-term rentals (Airbnb / Booking)
 
-- **Status**: legal but increasingly regulated. National framework still evolving (proposed STR registration law debated 2023–2025; as of May 2026 verify current status at Knesset).
+- **Status**: legal but increasingly regulated. Israel has no statute regulating short-term rentals and no national licence, registration or night cap (IsraelLaw.info, 2026-04-23; Realty Now, Nov 2026 — secondary); a government review began in February 2026, and a January 2026 economic-plan draft would make platforms report hosts with at least ten transactions and more than ILS 8,000 a year — check whether it has been enacted at the Knesset (`https://main.knesset.gov.il/Activity/Legislation/Pages/default.aspx`).
 - **Tel Aviv-Yafo**: most stringent — Tel Aviv has discussed mandating short-let registration, building-association consent, and per-unit caps. Verify at `https://www.tel-aviv.gov.il/`.
-- **Tax**: short-term rental income generally classified as **business income** (not §122 residential rental) when:
+- **Tax**: short-term rental income generally classified as **business income** (not §122 residential rental) — the Tax Authority's 10% track excludes business income under Ordinance §2(1) (rental-tracks guide; 2026-12-01 verified), and practitioners report that nightly tourist lets are usually taxed as business income (IsraelLaw.info, 2026-04-23, secondary) — when:
 - Property is offered for short-let (< 6 months at a time)
 - Active management / marketing (Airbnb / Booking listings)
 - Multiple turnovers per year
-- **VAT trigger**: if annual turnover, counted across all of the dealer's businesses, exceeds **ILS 122,833** (2026 osek patur ceiling, in force 1 Jan 2026 and re-indexed each January; Israel Tax Authority `https://www.gov.il/he/pages/vat-rate-amount-new`; 2026-10-21 verified), registration as osek murshe charging 18% VAT becomes mandatory.
-- **Building-association (Va'ad Bayit) consent**: under Land Law 5729-1969 §59A and amendments, condominium owners cannot run a "hotel-like" operation without by-law amendment from the building's general assembly (`אסיפה כללית`). Many Tel Aviv buildings have passed by-laws prohibiting Airbnb.
+- **VAT trigger**: if annual turnover, counted across all of the dealer's businesses, exceeds **ILS 122,833** (2026 osek patur ceiling, in force 1 Jan 2026 and re-indexed each January; Israel Tax Authority `https://www.gov.il/he/pages/vat-rate-amount-new`; 2026-12-01 verified), registration as osek murshe charging 18% VAT becomes mandatory.
+- **Building-association (Va'ad Bayit) consent**: apartment buildings are generally registered condominiums (bayit meshutaf) under the Land Law 5729-1969 with a registered by-law (takanon); where it limits units to residential use, or the owners amended it (general assembly, `אסיפה כללית`) to ban short lets, other owners or the va'ad bayit can go to the Superintendent of Condominiums or to court, and courts have enforced such by-laws against short lets, though rulings turn on the wording (IsraelLaw.info, 2026-04-23; Realty Now, Nov 2026 — secondary). Read the building's registered takanon before buying for Airbnb.
 - **Local accommodation tax**: some municipalities (Tel Aviv, Jerusalem, Eilat) collect a guest tax (`מס תיירים` / accommodation levy) on short-let stays — verify per municipality.
-- **Eilat special status**: VAT-exempt zone (Eilat Free Zone Law 5745-1985); short-let rates for Eilat differ from rest of Israel.
+- **Eilat special status**: VAT-exempt zone (Eilat Free Zone Law 5745-1985, with zero-rated VAT on listed services; Israel Tax Authority Eilat guide `https://www.gov.il/he/pages/free-trade-area-guide-in-eilat-tax-exemptions-and-discounts`, updated 1 Jan 2026; 2026-12-01 verified); short-let rates for Eilat differ from rest of Israel.
 
 ### Strategic notes
 
@@ -384,22 +384,22 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 - **Drushim (דרושים)**: `https://www.drushim.co.il/`
 - **JobMaster**: `https://www.jobmaster.co.il/`
 - **LinkedIn IL** — extremely active in tech, finance, Anglo-Olim networks
-- **Janglo Jobs** — `https://www.janglo.net/jobs` (English-language jobs board for the Anglo community; employer-posted listings, dated postings seen 2026-10-21). Replaces Israemploy (Anglo-Olim focused, English), which posted a closure notice by Dec 2021 after 18+ years; its domain no longer resolves (DNS 2026-10-21)
+- **Janglo Jobs** — `https://www.janglo.net/jobs` (English-language jobs board for the Anglo community; employer-posted listings, dated postings seen 2026-12-01). Replaces Israemploy (Anglo-Olim focused, English), which posted a closure notice by Dec 2021 after 18+ years; its domain no longer hosts the job board (checked 2026-12-01)
 - **Nefesh B'Nefesh** — `https://www.nbn.org.il/` (Aliyah + employment for Anglo Olim)
 - **Government job portal** — `https://www.gov.il/he/departments/dynamiccollectors/jobs_for_civil_service_employees` (state employment)
 
 ### Self-employment regimes
 
-- **Osek Patur (עוסק פטור)**: VAT-exempt micro-business; 2026 turnover ceiling **ILS 122,833/year** across all of the dealer's businesses, equipment sales excluded (VAT Law 5736-1975 s.1 as indexed, in force 1 Jan 2026, re-indexed each January; Israel Tax Authority `https://www.gov.il/he/pages/vat-rate-amount-new`; 2026-10-21 verified); occupations listed in VAT (Registration) Regulation 13 must register as osek murshe whatever their turnover. Files annual income tax; no VAT; bituach leumi (national insurance) + bituach bri'ut (health insurance) on net income.
-- **Osek Murshe (עוסק מורשה)**: standard VAT-registered self-employed; charges 18% VAT (effective Jan 2025); files VAT reports every two months if turnover is up to ILS 1,775,000 (VAT Law s.67(a2)) and monthly above that (Reg. 20(b)), both effective 1 Jan 2026 (same Tax Authority page); annual income tax; full bituach leumi.
-- **Hevra Ba'am (חברה בע"מ / Ltd company)**: corporate tax 23% (2026); useful above ~ILS 600k profit or for specific structures.
-- **Bituach Leumi (national insurance + health)**: combined ~12–17% on self-employed income up to a cap; pays for state pension, disability, healthcare.
+- **Osek Patur (עוסק פטור)**: VAT-exempt micro-business; 2026 turnover ceiling **ILS 122,833/year** across all of the dealer's businesses, equipment sales excluded (VAT Law 5736-1975 s.1 as indexed, in force 1 Jan 2026, re-indexed each January; Israel Tax Authority `https://www.gov.il/he/pages/vat-rate-amount-new`; 2026-12-01 verified); occupations listed in VAT (Registration) Regulation 13 must register as osek murshe whatever their turnover. Files annual income tax; no VAT; bituach leumi (national insurance) + bituach bri'ut (health insurance) on net income.
+- **Osek Murshe (עוסק מורשה)**: standard VAT-registered self-employed; charges 18% VAT (effective 1 Jan 2025; Government Decision 1270 of 14 Jan 2024, `https://www.gov.il/he/pages/dec1270-2024`); files VAT reports every two months if turnover is up to ILS 1,775,000 (VAT Law s.67(a2)) and monthly above that (Reg. 20(b)), both effective 1 Jan 2026 (Tax Authority `https://www.gov.il/he/pages/vat-rate-amount-new`; 2026-12-01 verified); annual income tax; full bituach leumi.
+- **Hevra Ba'am (חברה בע"מ / Ltd company)**: corporate tax 23% (the standard rate, CBS release of 11 Mar 2026); useful above ~ILS 600k profit (est. — no authority publishes a break-even; it depends on how much profit stays in the company, since dividends paid out are taxed again. Calibration: have an Israeli accountant model both routes on your own numbers) or for specific structures.
+- **Bituach Leumi (national insurance + health)**: self-employed pay a combined 7.7% on monthly income up to ILS 7,703 and 18% from there up to the ILS 51,910/month ceiling (rates from 1 Jan 2026, Bituach Leumi `https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/rates.aspx`; 2026-12-01 verified); pays for state pension, disability, healthcare.
 
 ### Salaried benchmarks (CBS data, 2025; verify at `https://www.cbs.gov.il/he/subjects/Pages/שכר-ותעסוקה.aspx`)
 
-- **Average monthly gross 2025**: ~ILS 13,500 (verify CBS current; pre-tax)
-- **Tel Aviv tech sector**: ~ILS 25,000–50,000/month (senior engineer / mid-level PM)
-- **Periphery / non-tech**: ~ILS 8,000–15,000/month
+- **Average monthly gross 2025**: ILS 13,919 per employee job (CBS annual figure for 2025, released 5 Mar 2026; pre-tax)
+- **Tel Aviv tech sector**: ~ILS 25,000–50,000/month (senior engineer / mid-level PM; est. — the CBS 2025 wage release cited here gives no Tel Aviv or seniority split. Calibration: the CBS 2025 average across all Israeli high-tech employee jobs was ILS 33,010/month (CBS, 5 Mar 2026), inside this range)
+- **Periphery / non-tech**: ~ILS 8,000–15,000/month (est. — no regional CBS wage figure is cited here. Calibration: the CBS 2025 national average across all sectors, ILS 13,919, sits near the top of this range)
 - **Minimum wage 2026**: ILS 6,443.85/month from 1 April 2026 (ILS 6,247.67 from 1 April 2025; verify; updated periodically; current at Bituach Leumi `https://www.btl.gov.il/Mediniyut/GeneralData/Pages/%D7%A9%D7%9B%D7%A8%20%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D.aspx`)
 
 ### Anglo-Olim profession quirks
@@ -407,14 +407,14 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 - **Licensed professions** (medicine, law, accounting, psychology, dentistry, pharmacy, engineering, teaching): require Israeli license — many Anglo Olim require local exams + Hebrew proficiency; **Misrad HaBriut** (Health Ministry), **Lishkat HaDin** (Bar Association), **Lishkat HaRoeh Heshbon** (Accountants).
 - **Tech (high-tech / hi-tech / היי-טק)**: English-language work environment dominant in Tel Aviv; Anglo Olim hire easily without Hebrew; competitive global salaries.
 - **Remote / international work** (consulting, content, online teaching, etc.): widely viable; tax-residency complexity (likely Israeli tax resident if >183 days; foreign tax credit per treaty).
-- **Real-estate brokerage**: requires Israeli license (`רישיון מתווך`) under Real Estate Brokers Law 5756-1996; Hebrew proficiency typically expected.
+- **Real-estate brokerage**: requires Israeli license (`רישיון מתווך`) under Real Estate Brokers Law 5756-1996 — s.5(a) requires an Israeli citizen or resident, or a foreign resident lawfully permitted to work in Israel, aged 18+, who has passed the licensing exam run by the Ministry of Justice (Ministry of Justice report filed with the Knesset); Hebrew proficiency typically expected.
 
 ### Catchment heuristics
 
 - Within Tel Aviv metro / Gush Dan: full salaried + freelance opportunity
 - Within Jerusalem corridor (Modi'in, Beit Shemesh): commutable to Tel Aviv (60–90 min) + Jerusalem (30–45 min)
 - Periphery (Galilee, Negev, Eilat): thinner labor markets; remote / tourism / agriculture / specific industries (chemicals in Mitzpe Ramon; tech in Yokne'am, Caesarea)
-- Border / evacuee zones (Otef Aza, Northern border post-Oct 2023): labor markets disrupted; verify current employment status before relocating
+- Border / evacuee zones (Otef Aza, Northern border post-Oct 2023): labor markets disrupted (qualitative — no official labour-market series for these zones is cited here); verify current employment status before relocating
 
 ---
 
@@ -431,24 +431,24 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 | **Ministry of Environmental Protection (המשרד להגנת הסביבה)** | `https://www.gov.il/he/departments/ministry_of_environmental_protection` | Air quality, contamination, environmental hazards |
 | **Israel Water Authority (רשות המים)** — hydrological observations + GIS | obs/forecast: `https://hydro.water.gov.il/` · national water GIS: `https://govextra.gov.il/water-authority/water-authority/home/` · authority: `https://www.gov.il/he/departments/water_authority` | Flood / wadi flood hazard data; arid-region flash-flood risk (2026 data, source gov.il Water Authority; 2026-09-18 verified) |
 | **Israel Meteorological Service (השירות המטאורולוגי)** | `https://ims.gov.il/` | Climate baseline + extreme weather |
-| **TAMA 38 (תמ"א 38) expiry decisions** | `https://www.gov.il/he/pages/decisions-tama38` | Earthquake-retrofit national outline plan — EXPIRED: lapsed 1 Oct 2023 in most planning areas and finally 18 May 2026 everywhere (Planning Administration, 2026-10-21 verified). TAMA 70 (`https://www.gov.il/he/pages/tama70`) is the Tel Aviv metro-station outline plan, not a TAMA 38 successor |
+| **TAMA 38 (תמ"א 38) expiry decisions** | `https://www.gov.il/he/pages/decisions-tama38` | Earthquake-retrofit national outline plan — EXPIRED: lapsed 1 Oct 2023 in most planning areas and finally 18 May 2026 everywhere (Planning Administration, 2026-12-01 verified). TAMA 70 (`https://www.gov.il/he/pages/tama70`) is the Tel Aviv metro-station outline plan, not a TAMA 38 successor |
 
 ### Earthquake risk
 
 - **Israel sits on the Dead Sea Transform fault** — left-lateral fault running Aqaba → Dead Sea → Jordan Valley → Hula Valley → Lebanon. Historical major events: 1927 Jericho M 6.2; 1837 Galilee M 6.5–7.0; 1759 Galilee–Lebanon M 7.4.
 - **Standard SI 413** mandates earthquake-resistant design for new buildings since 1975 (revised 1995, 2004, 2013, 2020). Pre-1980 buildings frequently NOT compliant.
-- **TAMA 38** (National Outline Plan 38, approved 2005): incentivized seismic-retrofit of older buildings via added building rights. **EXPIRED** — the National Planning Council's 5 Nov 2019 decision set 1 Oct 2022, extended on 5 Apr 2022 to 1 Oct 2023, when it lapsed except in planning areas that met the Council's conditions; there it applied until 18 May 2026 or approval of a replacement plan (whichever came first), and the Planning Administration records final expiry on 18 May 2026 (`https://www.gov.il/he/pages/decisions-tama38`; 2026-10-21 verified). Plans approved under TAMA 38 section 23 do not lapse automatically unless the plan says so; approved section-23 plot plans in force Sept 2026 cover Hadera, Ramla, Yavne, Ra'anana, Kfar Saba, Petah Tikva, Lod (specific plots), Givatayim, Holon, Be'er Sheva and Ashdod (`https://www.gov.il/he/pages/tama38-changes-steps`). Successor route: local urban-renewal / section-23 plans and Planning and Building Law Amendment 139 ("Shaked alternative", 2022 — up to 400% of existing floor area for demolish-and-rebuild, up to 200% for strengthening; secondary sources). TAMA 70 is the national outline plan for Tel Aviv metro-station areas, not a TAMA 38 successor. Many Tel Aviv buildings underwent TAMA 38 retrofit.
+- **TAMA 38** (National Outline Plan 38, approved 2005): incentivized seismic-retrofit of older buildings via added building rights. **EXPIRED** — the National Planning Council's 5 Nov 2019 decision set 1 Oct 2022, extended on 5 Apr 2022 to 1 Oct 2023, when it lapsed except in planning areas that met the Council's conditions; there it applied until 18 May 2026 or approval of a replacement plan (whichever came first), and the Planning Administration records final expiry on 18 May 2026 (`https://www.gov.il/he/pages/decisions-tama38`; 2026-12-01 verified). Plans approved under TAMA 38 section 23 do not lapse automatically unless the plan says so; approved section-23 plot plans in force Sept 2026 cover Hadera, Ramla, Yavne, Ra'anana, Kfar Saba, Petah Tikva, Lod (specific plots), Givatayim, Holon, Be'er Sheva and Ashdod (`https://www.gov.il/he/pages/tama38-changes-steps`; that list could not be read for verification on 2026-12-01 — check it directly). Successor route: local urban-renewal / section-23 plans and Planning and Building Law Amendment 139 ("Shaked alternative", 2022 — up to 400% of existing floor area for demolish-and-rebuild, up to 200% for strengthening; secondary sources). TAMA 70 is the national outline plan for Tel Aviv metro-station areas, not a TAMA 38 successor. Many Tel Aviv buildings underwent TAMA 38 retrofit.
 - **Risk ranking**: 🟠–🔴 in Jordan Valley / Beit She'an Valley / Galilee fault belt; 🟡 along central coast and Tel Aviv; 🟢 most Negev (lower fault density).
 - **Insurance**: standard homeowner policies (`ביטוח דירה`) typically include earthquake cover but verify per policy.
 
 ### Missile / rocket / war-damage risk
 
 - **Compensation Fund-covered** (state-funded compensation for direct property damage) — see Foreign-buyer section above.
-- **Mamad (מ.מ.ד / shelter room)**: mandatory in all new residential construction since 1992 (Civil Defense Law 5711-1951 amendment). Pre-1992 buildings have public shelters (`מקלט ציבורי`) within 90 seconds run.
-- **Otef Aza (Gaza envelope)**: ~30 km radius around Gaza Strip; active rocket/missile/UAV threat from October 2023 until the fragile US-brokered October 2025 Gaza ceasefire (the "Yellow Line"); IDF operations continued past the Yellow Line as of July 2026 (Democracy Now, 2026-07-01). Compensation Fund claim volumes have run into tens of billions ILS since Oct 2023.
-- **Northern border (Galilee + Golan)**: Hezbollah hostilities Sep–Nov 2024; ceasefire Nov 2024 (held until Hezbollah joined the 2026 Iran war on 2 Mar 2026; new ceasefire 21 Jun 2026, with Israel occupying part of southern Lebanon — ACLED 2026-09-30, AP 2026-10-14, secondary); partial repopulation as of July 2026.
+- **Mamad (מ.מ.ד / shelter room)**: mandatory in all new residential construction since 1992 (amended shelter-construction regulations under the Civil Defense Law 5711-1951, adopted after the first Gulf War; Globes; Knesset Research and Information Center). Pre-1992 buildings rely on a building shelter (`מקלט פרטי`), a floor protected space or a municipal public shelter (`מקלט ציבורי`), and none is guaranteed to be close: time the walk against the Home Front Command warning time for the area (`https://www.oref.org.il/`).
+- **Otef Aza (Gaza envelope)**: Sderot and 45 smaller communities within 7 km of the Gaza border fence (Knesset Research and Information Center); active rocket/missile/UAV threat from October 2023 until the fragile US-brokered ceasefire of 10 October 2025 (the "Yellow Line"); the ceasefire still halted major fighting in November 2026, but on 18 Nov 2026 the IDF launched a ground operation west of the Yellow Line in central Gaza (Times of Israel, 2026-11-18; Al Jazeera, 2026-11-18). The Compensation Fund has paid about ILS 38 billion for war damage on all fronts since 7 Oct 2023 — about ILS 8.3 billion direct and ILS 30 billion indirect (Israel Tax Authority data of 6 Oct 2026, reported by Bizportal — secondary).
+- **Northern border (Galilee + Golan)**: Hezbollah hostilities Sep–Nov 2024; ceasefire Nov 2024 (held until Hezbollah joined the 2026 Iran war on 2 Mar 2026; new ceasefire 21 Jun 2026, with Israel occupying part of southern Lebanon — ACLED 2026-09-30, AP 2026-10-14, secondary); the 26 June 2026 US–Israel–Lebanon Trilateral Framework has stalled and Israeli forces still operate in southern Lebanon as of November 2026 (Security Council Report, Nov 2026; Congressional Research Service, Nov 2026 — secondary); partial repopulation as of July 2026.
 - **Iranian ballistic-missile strikes**: two Israel-Iran wars — the June 2025 "12-Day War" and a 2026 Iran war (ceasefire 7 April 2026) — hit Israeli residential property directly and are the dominant driver of war-damage claims (nearly 10,000 claims by day two of the June 2025 war; 9,115 after 11 days of the 2026 fighting — Globes, 2026-03-10; since 7 Oct 2023 ~168,000 direct-damage and ~1 million indirect-damage claims across all operations — Israel Tax Authority, 6 Oct 2026). Heavy damage documented at Kiryat Ata near Haifa (Bloomberg).
-- **Central Israel** (Tel Aviv–Gush Dan, Jerusalem corridor): Houthi (Yemen) UAV/missile strikes intermittent through 2024–2026; Iron Dome / Arrow / David's Sling intercept rates high but not 100%.
+- **Central Israel** (Tel Aviv–Gush Dan, Jerusalem corridor): Houthi (Yemen) UAV/missile strikes intermittent through 2024–2026 — stopped after the October 2025 Gaza ceasefire, resumed with a ballistic-missile barrage on 28 Mar 2026 during the Iran war (Al Jazeera, 2026-03-28) and again from 8 Jun 2026 (Security Council Report, 2026-06-15, secondary); check current alerts at the Home Front Command (`https://www.oref.org.il/`); Iron Dome / Arrow / David's Sling intercept rates high but not 100%.
 
 ### Flood / wadi / flash-flood risk
 
@@ -467,13 +467,13 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 | **Post-2005 TAMA 38 era** | Many pre-1980 buildings retrofitted seismically |
 | **Post-2020 SI 413 revision** | Strongest earthquake standards |
 
-- **Asbestos**: pre-1990 buildings frequently contain asbestos (roofs, pipe insulation, wall panels). Removal regulated by Asbestos Hazards Prevention Law 5771-2011; mandatory licensed contractor for friable asbestos. Source: `https://www.gov.il/he/pages/prevention_of_hazards_from_asbestos_and_harmful_dust_law`.
+- **Asbestos**: pre-1990 buildings frequently contain asbestos (roofs, pipe insulation, wall panels; est. — the ministry page cited here gives no count of affected buildings. Calibration: the law bans only new use, so asbestos installed earlier can still be in place). Removal regulated by the Asbestos Hazards and Harmful Dust Prevention Law 5771-2011 (in force August 2011; any new use of asbestos banned); asbestos work needs a licensed asbestos contractor and a permit, with narrow exemptions such as small-scale removal of asbestos-cement sheets or pipes. Source: `https://www.gov.il/he/pages/prevention_of_hazards_from_asbestos_and_harmful_dust_law` (Ministry of Environmental Protection; 2026-12-01 verified).
 
 ### Mandatory diagnostics at sale
 
 | Document | Required because | Notes |
 |---|---|---|
-| **Nesach Tabu (טאבו abstract)** | All sales | Ordered online via `https://www.gov.il/he/service/land_registration_extract` → `https://mekarkein-online.justice.gov.il/voucher/main`; **ILS 18 for the online e-signed nesach** (item 7(א2) of the 2026 schedule, הודעת המקרקעין (אגרות), התשפ"ו-2026, Kovetz HaTakanot 12193, p. 732, in force 1 Jan 2026; re-indexed every 1 Jan; the authority's page itself states no amount; 2026-10-21 verified) |
+| **Nesach Tabu (טאבו abstract)** | All sales | Ordered online via `https://www.gov.il/he/service/land_registration_extract` → `https://mekarkein-online.justice.gov.il/voucher/main`; **ILS 18 for the online e-signed nesach** (item 7(א2) of the 2026 schedule, הודעת המקרקעין (אגרות), התשפ"ו-2026, Kovetz HaTakanot 12193, p. 732, in force 1 Jan 2026; re-indexed every 1 Jan; the authority's page itself states no amount; 2026-12-01 verified against the gazette text) |
 | **RMI lease extract (פלט חכירה)** | If state-leased | At RMI office or via attorney |
 | **Building permit + Form 4 (היתר בנייה + טופס 4)** | All sales | From local municipality |
 | **Architectural drawings (תוכנית אדריכלית)** | Recommended | Verify built area matches permit |
@@ -506,7 +506,7 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 - **Mei Carmel (מי כרמל)** — Haifa region
 - **Mei Sharon (מי השרון)** — Sharon coastal corridor
 - **Mei Avot (מי אבות)** — Petah Tikva, Rishon LeZion area
-- **Many regional/municipal water corporations** — each major city has its own corporate utility under the Water Companies Law 5701-2001
+- **Many regional/municipal water corporations** — under the Water and Sewage Corporations Law 5761-2001 (חוק תאגידי מים וביוב, התשס"א-2001) local authorities have been barred from running water and sewage services themselves since 31 July 2007, though the law does not apply in Judea and Samaria, to regional-council communities or to water associations; in 2022 there were 56 corporations (34 serving one or two local authorities, 22 serving three or more), 45 local authorities still supplied water themselves, 23 authorities obliged to incorporate had not yet done so, and the 2013 amendment ordering consolidation into regional corporations had been postponed repeatedly (Knesset Research and Information Center, 24 Mar 2022 — figures may have changed since)
 - **Mekorot (מקורות)** — national water carrier (wholesale; not consumer-facing usually)
 - **Water Authority (רשות המים)** — regulator; `https://www.gov.il/he/departments/water_authority`
 
@@ -537,8 +537,8 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 
 | Work | Cost (ILS) |
 |---|---:|
-| Buyer attorney (סדר רכישה) | 0.5–2.0% of price + VAT (18%) |
-| Real-estate broker (תיווך) | 2% + VAT (each side) |
+| Buyer attorney (סדר רכישה) | 0.5–2.0% of price + VAT (18%) (2026 data, market practice per practitioner guides; fee negotiated) |
+| Real-estate broker (תיווך) | ~1–2% + VAT (each side; 2% common — 2026 data, market practice per practitioner guides; no legal rate) |
 | Licensed appraiser (שמאי מקרקעין) | 3,000–8,000 |
 | Tabu registration fee | 44 sale registration + 188 he'arat azhara + 188 mortgage registration (2026 gazetted schedule, in force 1 Jan 2026; re-indexed every 1 Jan) |
 | Nesach Tabu (online abstract) | 18 (2026 gazetted schedule, item 7(א2); re-indexed every 1 Jan) |
@@ -547,12 +547,12 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 | **Mas Rechisha (foreign buyer)** | 8–10% of purchase price (temporary provision, purchases up to 10 Feb 2027) |
 | **Annual Arnona (90 m² Tel Aviv)** | ~6,500–10,000 |
 | Asbestos removal (200 m² roof) | 30,000–80,000 |
-| Legacy TAMA 38 (expired 18 May 2026) / successor urban-renewal retrofit cost (per unit, paid by developer in exchange for added building rights) | typically nil to owner; structured as construction-financed deal |
+| Legacy TAMA 38 (lapsed 1 Oct 2023; last extensions ended 18 May 2026) / successor urban-renewal retrofit cost (per unit, paid by developer in exchange for added building rights) | typically nil to owner (est.: the developer funds the works against added building rights; no official cost figure could be found — check the specific deal) |
 | Mamad retrofit (adding shelter to existing apt) | 60,000–200,000 (often impractical) |
 | Earthquake retrofit (general structural strengthening) | 100,000–500,000+ |
 | Energy retrofit | 50,000–250,000 |
 | Building inspection (independent בדיקה) | 1,500–4,000 |
-| **Total transaction cost (foreign buyer side)** | ~10–13% of price (driven by Mas Rechisha + attorney + broker + VAT on services) |
+| **Total transaction cost (foreign buyer side)** | ~11–12.7% of price (est., computed for a price up to ILS 6,055,070: 8 + 0.5 × 1.18 + 2 × 1.18 = 10.95% to 8 + 2.0 × 1.18 + 2 × 1.18 = 12.72%, i.e. 8% Mas Rechisha + attorney 0.5–2.0% + broker 2%, each fee plus 18% VAT; above that price the 10% bracket adds more; attorney and broker rates are market practice) |
 
 ## Active fiscal incentives (2026)
 
@@ -590,7 +590,7 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 - **TAMA 38 expired** (lapsed 1 Oct 2023 in most planning areas, finally 18 May 2026 everywhere — Planning Administration): approved section-23 plans continue unless the plan provides otherwise; new earthquake retrofit runs through local urban-renewal / section-23 plans and Planning and Building Law Amendment 139. TAMA 70 is the Tel Aviv metro-station plan, not a TAMA 38 successor.
 - **Bituach Leumi (national insurance)**: foreign property owners renting out to Israeli tenants may incur bituach leumi exposure if classified as business activity — verify with Israeli accountant.
 - **AML / source-of-funds**: Anti-Money Laundering Order 5761-2000 mandates KYC by attorneys + banks; non-resident buyers should expect comprehensive source-of-funds documentation requests.
-- **Wartime emergency tax orders**: temporary purchase-tax + Compensation Fund-funding adjustments since October 2023; verify at signing.
+- **Wartime emergency tax orders**: no war-specific change to the Mas Rechisha scales since October 2023 could be confirmed in the ITA's 2026 publications (instruction 1/2026, notice of 12 Oct 2026); verify at signing.
 
 ## Reddit / forum sources
 
@@ -675,6 +675,17 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 
 **Last verified**: 2026-07-02 (insurance regulator, ILA decisions database and hydrological-source attribution corrected 2026-09-18 per gov.il Capital Market Authority + apps.land.gov.il + Water Authority). Foreign-buyer / registry-fee / risks / tax tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). Mas Rechisha temporary-provision end date and osek patur ceiling verified 2026-10-21 per Israel Tax Authority; 2027-2028 budget watchlist added (see shared/regulatory-watch.md).
 
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--price` | 2026-12-01 | 2026-12-01 maintenance run | No authority publishes a freehold premium or separate parking and storage prices, so those figures are now labelled estimates; the Tel Aviv parking and storage ranges were widened to match a broker source. |
+| `--tax` | 2026-12-01 | 2026-12-01 maintenance run | The Mas Rechisha scales match the Israel Tax Authority's instruction 1/2026 and its 12 Oct 2026 notice. Arnona rates come from the 2026 orders of Tel Aviv-Yafo, Haifa and sample peripheral towns. The Mas Shevach linear split now follows the law's three periods, the Mas Mechira abolition is restated, and attorney and broker fees are labelled as market practice. |
+| `--rental` | 2026-12-01 | 2026-12-01 maintenance run | The three rental-tax tracks match the Israel Tax Authority's guide and its 2026 booklet (ILS 5,654 ceiling; the standard track's first bracket is 31%). Tenancy-law limits come from Kol Zchut. Practitioner guides confirm Israel still has no national short-let law, and the right of non-residents to the exemption is unsettled. |
+| `--work=<profession>` | 2026-12-01 | 2026-12-01 maintenance run | The Tax Authority confirms the VAT thresholds and the 18% rate. Bituach Leumi's 2026 self-employed rates (7.7% / 18%) and CBS's 2025 average wage (ILS 13,919) replace older figures, and the salary ranges are labelled estimates. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | Knesset research confirms that water and sewage utilities are corporations under the Water and Sewage Corporations Law 5761-2001, often serving several municipalities. |
+| Cost benchmarks (IL 2026) | 2026-12-01 | 2026-12-01 maintenance run | Tabu fees match the 2026 fee schedule (Kovetz HaTakanot 12193). The foreign-buyer purchase tax matches the ITA's 12 Oct 2026 notice. Attorney and broker fees are market practice, and the total foreign-buyer cost is computed from these inputs. |
+
 ## Extension TODOs (deepen on first real run)
 
 - [ ] Per-municipality Arnona rate scrape (top 50 cities — each publishes annual `חוק עזר ארנונה`)
@@ -687,3 +698,7 @@ Israel has **near-universal mains water + sewer in urban areas** but verificatio
 - [ ] Va'ad Bayit by-law screening tool for STR-restricted buildings
 - [ ] Asbestos detection workflow for pre-1990 shikun buildings
 - [ ] Mamad / shelter-room compliance check (pre-1992 buildings)
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--price`, `--tax`, `--rental`, `--work=<profession>`, `--mains`, Cost benchmarks (IL 2026); still open `--risks`.

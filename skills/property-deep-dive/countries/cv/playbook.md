@@ -77,12 +77,12 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 - **INE (Instituto Nacional de Estatística)** — `https://ine.cv/` — Estatísticas da Construção, Habitação e Turismo. Publishes hotel-bed inventory, construction-permit volumes, and demographic data. **Does not publish a residential price index** comparable to PT Confidencial Imobiliário or FR Notaires.
 - **Banco de Cabo Verde — Statistics & Financial Stability Reports** — `https://www.bcv.cv/` — credit-to-real-estate aggregates, mortgage volumes (limited granularity).
-- **DNRE / DGCI matriz predial** — fiscal-base values per parcel (used as IPI base; typically 30–60 % below market — useful as floor only).
+- **DNRE / DGCI matriz predial** — fiscal-base values per parcel (used as IPI base; est. 30–60 % below market — no authority publishes the matriz-to-market gap, which depends on when the parcel was last assessed; values reassessed under the 2026 IPI code's objective criteria may sit closer to market — useful as floor only).
 - **Cabo Verde TradeInvest** — `https://cvtradeinvest.com/` — investment-promotion agency under the Ministry of Finance; publishes ZDTI catalogues and project pipeline.
 
 ### Listing platforms
 
-- **CVX Cabo Verde — Casas e Terrenos** — `https://cvx.cv/ad_category/casas-e-terrenos/` — domestic general classifieds (seller-controlled); small real-estate section, 16 ads on 2026-10-21 (Santiago 11, São Vicente 5). Replaces the former Bons Negócios entry, whose domain no longer resolves. (2026-10-21 verified)
+- **CVX Cabo Verde — Casas e Terrenos** — `https://cvx.cv/ad_category/casas-e-terrenos/` — domestic general classifieds (seller-controlled); small real-estate section, 21 ads for sale or rent on 2026-12-01 (island filter: Santiago 9, São Vicente 9, Sal 1, Santo Antão 1). Replaces the former Bons Negócios entry, whose domain no longer resolves. (2026-12-01 verified)
 - **Imovirtual / Imobiliário Cabo Verde** — Portuguese-portal regional listings
 - **Properstar Cape Verde** — `https://www.properstar.com/cape-verde/buy` — international-buyer-oriented aggregator
 - **A Place in the Sun (UK)** — `https://www.aplaceinthesun.com/cape-verde` — UK-buyer-targeted, dominant for Sal/Boa Vista holiday property
@@ -97,26 +97,26 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 | Locality | Property type | Listing €/m² (est., 2024–2025) | Notes |
 |---|---|---:|---|
-| **Sal — Santa Maria, Murdeira, Algodoeiro** | Tourist-zone apartment | ~€1,500–€3,000 | Dominant foreign-buyer market. UK + Italian buyers >70 % historically. |
-| **Sal — Espargos** (residential, near airport) | Local apartment | ~€800–€1,400 | Local-buyer market; less amenity-rich than Santa Maria |
-| **Boa Vista — Sal Rei, Praia de Chaves, Estoril** | Tourist apartment | ~€1,400–€2,800 | Lower volume than Sal, more development pipeline |
-| **Boa Vista — interior villages** | Cottage / villa | ~€600–€1,200 | Limited liquidity; mostly local |
-| **Santiago — Praia (Achada Santo António, Plateau, Palmarejo)** | Apartment | ~€1,200–€2,200 | Capital — strongest residential market for non-tourism |
+| **Sal — Santa Maria, Murdeira, Algodoeiro** | Tourist-zone apartment | ~€1,500–€3,000 | Dominant foreign-buyer market; UK + Italian buyers historically the largest groups (no official buyer-nationality data gives their share). Calibration 2026-12-01: the 5 Santa Maria apartment asks with a stated area on Properstar's first Sal results page ran ≈€1,734–€2,537/m² (€215,000 ÷ 124 m²; €170,000 ÷ 67 m²); one seafront T0 on CVX asked 17,091,075 CVE ÷ 32 m² ÷ 110.265 ≈ €4,844/m² |
+| **Sal — Espargos** (residential, near airport) | Local apartment | ~€800–€1,400 | Local-buyer market; less amenity-rich than Santa Maria. est. — not recalibrated: CVX held a single Sal ad on 2026-12-01 (in Santa Maria) |
+| **Boa Vista — Sal Rei, Praia de Chaves, Estoril** | Tourist apartment | ~€1,400–€2,800 | Lower volume than Sal, more development pipeline. Calibration 2026-12-01: Properstar listed 16 Boa Vista properties; the one apartment with a stated area asked €130,000 ÷ 105 m² ≈ €1,238/m², below this band |
+| **Boa Vista — interior villages** | Cottage / villa | ~€600–€1,200 | Limited liquidity; mostly local. est. — CVX's island filter showed no Boa Vista ad on 2026-12-01 to calibrate |
+| **Santiago — Praia (Achada Santo António, Plateau, Palmarejo)** | Apartment | ~€1,200–€2,200 | Capital — strongest residential market for non-tourism. Calibration 2026-12-01: 4 Praia apartment asks on CVX (local classifieds) ran ≈€739–€1,451/m² (11,000,000 CVE ÷ 135 m² ÷ 110.265; 24,000,000 CVE ÷ 150 m² ÷ 110.265) — local asks sit at or below this band, which leans on international portals |
 | **Santiago — Cidade Velha** | Restored historic | varies widely | UNESCO heritage; restoration permits required |
-| **São Vicente — Mindelo (Centro, Monte Sossego)** | Apartment | ~€900–€1,800 | Cultural capital; smaller market, very limited foreign-buyer pipeline |
-| **Fogo — São Filipe, Chã das Caldeiras** | Cottage / restored | ~€500–€1,000 | Volcanic risk zone; tourism niche |
-| **Santo Antão — Ribeira Grande, Paúl, Porto Novo** | Rural / village | ~€400–€900 | Hiking-tourism niche; thin liquidity |
-| **Maio, Brava, São Nicolau** | Rural / coastal | ~€400–€900 | Very thin markets; cadastre weakness pronounced |
+| **São Vicente — Mindelo (Centro, Monte Sossego)** | Apartment | ~€900–€1,800 | Cultural capital; smaller market, very limited foreign-buyer pipeline. Calibration 2026-12-01: one furnished T2 in Laginha on CVX asked 30,000,000 CVE ÷ 150 m² ÷ 110.265 ≈ €1,814/m², just above this band's top |
+| **Fogo — São Filipe, Chã das Caldeiras** | Cottage / restored | ~€500–€1,000 | Volcanic risk zone; tourism niche. est. — CVX's island filter showed no Fogo ad on 2026-12-01 to calibrate |
+| **Santo Antão — Ribeira Grande, Paúl, Porto Novo** | Rural / village | ~€400–€900 | Hiking-tourism niche; thin liquidity. est. — CVX held 1 Santo Antão ad on 2026-12-01, too few to calibrate |
+| **Maio, Brava, São Nicolau** | Rural / coastal | ~€400–€900 | Very thin markets; cadastre weakness pronounced. est. — CVX's island filter showed no Maio, Brava or São Nicolau ad on 2026-12-01 to calibrate |
 
 **Numbeo Sal city report** (May 2025): average ~115,433 CVE/m² (≈ €1,047/m²) — ⚠️ Numbeo is **secondary aggregator** based on user submissions, treat as triangulation only. (`https://www.numbeo.com/cost-of-living/in/Sal-Cape-Verde`)
 
 ### Compute steps
 
 1. Listing €/m² = listing € ÷ surface m². **Clarify which surface measure** — Cape Verde notarial deeds typically reference **área coberta** (built / covered) and **área de implantação** (footprint); listings often advertise **área útil** or **área bruta**.
-2. Cross-check against the **matriz predial** value (DNRE record) — typically 30–60 % below market; use as a sanity floor.
+2. Cross-check against the **matriz predial** value (DNRE record) — est. 30–60 % below market (practitioner range; the gap is not published and may narrow where a parcel was reassessed under the 2026 IPI code); use as a sanity floor.
 3. **Trap — off-plan VEFA in ZDTI**: many tourist developments are sold "fully furnished" with management contracts. Confirm what's included (parking, beach-club access, rental-pool participation, deeds vs leasehold of common areas).
-4. **Trap — rental-pool / managed-rental schemes**: check whether the unit is sold *with* a mandatory rental-pool contract (often 50/50 or 60/40 owner-operator split with limited owner-use weeks). The owner's share net of operator fees is often 30–50 % of gross.
-5. **Trap — dual pricing**: foreign-buyer listings on UK portals can sit 15–30 % above local-market levels for the same unit type. Check **Bons Negócios** for the local benchmark.
+4. **Trap — rental-pool / managed-rental schemes**: check whether the unit is sold *with* a mandatory rental-pool contract (often 50/50 or 60/40 owner-operator split with limited owner-use weeks — est.; splits are contract-specific and no survey publishes them). The owner's share net of operator fees is often 30–50 % of gross (est.; check the operator's actual distribution statements).
+5. **Trap — dual pricing**: foreign-buyer listings on UK portals can sit 15–30 % above local-market levels for the same unit type (est.; no matched-unit study is published). Check **CVX** (local classifieds, see Listing platforms) for the local benchmark — on 2026-12-01 its Praia apartment asks ran ≈€739–€1,451/m², at or below the Praia band above.
 
 ### Confidence
 
@@ -164,35 +164,35 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 ## Section: `--tax`
 
-> ⚠️ **Major reform — 2026-01-01**: the 25-year-old **IUP (Imposto Único sobre o Património)** was repealed and replaced by **IPI** (annual ownership) + **ITI** (one-time transfer). The figures below reflect the new regime. Verify the latest at DNRE / DGCI: `https://www.mf.gov.cv/web/dnre/direção-geral-das-contribuições-e-impostos`. (2025-2026 reform package; revisit cadence semi-annual.)
+> ⚠️ **Major reform — 2026-01-01**: the **IUP (Imposto Único sobre o Património)**, in force since 1 January 1999 (27 years, computed: 2026 − 1999), was repealed and replaced by **IPI** (annual ownership) + **ITI** (one-time transfer), under Leis n.º 55/X/2025 and 54/X/2025, both in force from 1 January 2026. The figures below reflect the new regime. Verify the latest at DNRE / DGCI: `https://www.mf.gov.cv/web/dnre/direção-geral-das-contribuições-e-impostos`. (2025-2026 reform package; revisit cadence semi-annual.)
 
 ### One-time at purchase
 
 | Item | Rate / amount | Source / notes |
 |---|---|---|
 | **ITI (Imposto sobre a Transmissão de Imóveis)** | **1 %** of transaction value (post-2026 reform) | Código do ITI, Lei n.º 54/X/2025 (Art. 11.º; 3 % where a party benefits from a privileged tax regime); payable to the Câmara Municipal *before* registration of the deed. (`https://boe.incv.cv/Bulletins/View?id=85812` for ITI Code; IPI Code is Lei n.º 55/X/2025, `https://boe.incv.cv/Bulletins/View?id=85811`) |
-| **Imposto do Selo (stamp duty)** | **0.5 %** of transaction value (verify current) | Cabo Verde Stamp Duty Code — applies to the deed |
-| **Notary fees** | ~**0.5–1.5 %** of transaction value (verify per notary; tariffs published by Conselho dos Notários) | Cartório Notarial; fees scale with deed value |
-| **Registo Predial (land-registry inscription)** | ~**0.3–0.6 %** + fixed fees | Conservatória dos Registos |
-| **Estate-agent fee** | typically **3–5 %** + **15 % IVA** (negotiable; sometimes split, sometimes seller-paid) | Market practice |
-| **Total transaction cost (buyer side)** | **~3.5–6 %** of price (excl. agent commission) | Sum of above |
+| **Imposto do Selo (stamp duty)** | No duty on the price itself: **15 %** of the notary and registry fees (computed: 15 % × (15,200 + 21,000) = CVE 5,430 ≈ €49); **0.5 %** on a mortgage loan if the purchase is financed | Código do Imposto do Selo (Lei n.º 33/VII/2008, republished B.O. I Série n.º 3 of 8 January 2015), Art. 18.º; rates per PwC Worldwide Tax Summaries (reviewed 29 May 2026) |
+| **Notary fees** | **CVE 15,200** flat per sale deed (≈ €138), not a share of the price (2009 tariff — rates/figures may have changed since) | Cartório Notarial; Decreto-Lei n.º 70/2009 of 30 December, Art. 20.º, which replaced value-based fees with flat fees (`https://caboverde.eregulations.org/media/dl_70.2009.pdf`) |
+| **Registo Predial (land-registry inscription)** | **CVE 21,000** flat per acquisition registration (≈ €190; 2009 tariff — rates/figures may have changed since) | Conservatória dos Registos; Decreto-Lei n.º 70/2009, Art. 21.º |
+| **Estate-agent fee** | typically **3–5 %** (est.) + **15 % IVA** (negotiable; sometimes split, sometimes seller-paid) | Market practice. est.: a planning range from market practice, not a figure from a published tariff or survey, so get the mandate terms in writing. IVA 15 % is the standard rate (PwC, reviewed 29 May 2026) |
+| **Total transaction cost (buyer side)** | **1 % ITI + ~CVE 41,630 (≈ €378) in fixed fees**, about **1.2 %** on a €200k purchase (excl. agent commission and lawyer) | Computed: 15,200 + 21,000 + 5,430 = CVE 41,630; 41,630 ÷ 110.265 = €378; ITI 1 % × €200,000 = €2,000; (€2,000 + €378) ÷ €200,000 = 1.19 % |
 
-> 📊 Compared to PT (IMT 2–8 % + IS 0.8 %) and ES (ITP 6–11 %), CV transaction taxes are **markedly lower** — a deliberate signal of the tourism-investment strategy.
+> 📊 Cabo Verde's buyer-side transfer costs (1 % ITI plus flat fees) are generally lower than the percentage-based transfer taxes Portugal and Spain charge on most purchases — see those playbooks' `--tax` sections for current rates and exemptions.
 
 ### Annual taxes
 
 | Tax | Base | Rate | Notes |
 |---|---|---|---|
-| **IPI (Imposto sobre a Propriedade de Imóveis)** | Assessed value (objective criteria: construction cost, location, area, quality, age, zoning) | **0.1 %** standard | Lei n.º 55/X/2025. Replaces the IUP residential rate (which had been 1.5 % of "valor patrimonial" since 1999, although effective collection on under-assessed values was much lower in practice). Revenue accrues 100 % to the Câmara Municipal. |
-| **IPI agravamentos (penalty rates)** | Same base | **25 %** for *prédios devolutos / em ruínas* (vacant/derelict); **10 %** for incomplete façades; +**20 % per year** stacking for chronic dereliction | Anti-speculation / anti-blight provisions |
+| **IPI (Imposto sobre a Propriedade de Imóveis)** | Taxable value from a formula on objective criteria (construction cost per m², area, location coefficient, age, construction quality, comfort indexes) | **0.1 %** standard; **0.15 %** on land for construction (levied on 10 % of the value of the planned buildings) | Lei n.º 55/X/2025 (Código do IPI, Arts. 23.º and 28.º). Replaces the IUP, levied at 1.5 % until 31 December 2025 on a taxable basis of 25 % of the value set by the Evaluation Commission (PwC, reviewed 29 May 2026); the law's preamble cites badly out-of-date property matrices under the old regime. Revenue goes to the municipality where the property sits. |
+| **IPI agravamentos (surcharges)** | IPI payable | **+25 %** on the tax for *prédios devolutos / em ruínas / degradados* (unoccupied 2+ years, derelict or degraded); **+10 %** for an unfinished main façade; both rise a further **20 %** a year, cumulatively, for up to **5 years** while the condition persists | Código do IPI Art. 24.º — anti-speculation / anti-blight provisions |
 | **IPI exemption** | — | Rural buildings used exclusively for agriculture/forestry/livestock are exempt | |
 | **Tourism-property IPI waiver** (legacy, verify continues post-2026 reform) | — | Properties used for tourism rental can qualify for **5-year IPI waiver** under tourism-investment incentive regimes | Verify at Cabo Verde TradeInvest + DNRE |
 
-> 🔎 The IPI rate is **dramatically lower** than the prior IUP nominal 1.5 %, but the new code uses **objective valuation criteria** that may *raise* assessed values — the net cash impact varies. For a foreign owner of a Sal apartment with €200k market value and historic IUP base ~€80k → IUP at 1.5 % = ~€1,200/yr; new IPI at 0.1 % on a more accurate ~€180k base = ~€180/yr. Most residential foreign owners will see a **decrease**.
+> 🔎 The IPI rate (0.1 %) is far below the old IUP rate (1.5 %), but the new code values property on **objective criteria**, and until the municipality runs a general revaluation a property is revalued under it at its first transfer (sale, gift or inheritance) after 1 January 2026, so a buyer's base can sit well above the seller's old matrix value. Break-even (computed: 1.5 % ÷ 0.1 % = 15): IPI is lower than the old IUP whenever the new value is below 15× the old IUP base. Illustration (est.: the €80k old base and €180k new base for a €200k Sal apartment are assumptions, not published figures): IUP 1.5 % × €80,000 = €1,200/yr; IPI 0.1 % × €180,000 = €180/yr. For five years (2026–2030) any yearly rise above 10 % over the previous year's bill is cut back to 10 %.
 
 ### Rental income — IRPS Categoria F-equivalent
 
-- **IRPS rates 2025** (Lei do IRPS, declarative method) — *verify at DGCI*:
+- **IRPS rates 2026** (Lei do IRPS, declarative method) — *verify at DGCI*:
 
 | Taxable income (CVE) | Rate |
 |---|---:|
@@ -201,16 +201,16 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 | 960,001 – 1,800,000 | **23.1 %** |
 | > 1,800,000 | **27.5 %** |
 
-(Source: PwC Worldwide Tax Summaries, Cabo Verde individual taxes, last reviewed 19 January 2026 — `https://taxsummaries.pwc.com/cabo-verde/individual/taxes-on-personal-income`. Cross-check with DGCI for current LdF.)
+(Source: PwC Worldwide Tax Summaries, Cabo Verde individual taxes, last reviewed 29 May 2026 — `https://taxsummaries.pwc.com/cabo-verde/individual/taxes-on-personal-income`. Cross-check with DGCI for current LdF.)
 
-- **Flat rental option**: rental income may be taxed at a **10 % flat rate** under specific regimes (verify current eligibility at DGCI).
-- **Withholding** when paying companies: **10 %** WHT on rental payments by companies to landlords.
-- **Non-residents**: subject to PIT only on Cabo-Verdean-source income at flat rates equivalent to the resident rates (with a 10 % flat option commonly applied to services).
+- **Flat rental option**: PwC (reviewed 29 May 2026) says rental income (Category C) must be declared in the annual return and is taxed at the progressive rates above, with maintenance and repair costs of up to 30 % of gross rent deductible. Cabo Verde TradeInvest's investor guides, written before the 2026 reform, instead describe a final 10 % withholding on rent paid by businesses (annual declaration compulsory when the tenant is a private individual). Confirm at DGCI which regime applies before relying on either.
+- **Withholding**: PwC's individual summary gives **20 %** WHT on rent as an advance payment on the final PIT; its corporate summary gives **10 %** on rent paid by companies. Confirm which applies to your lease at DGCI (both pages reviewed 29 May 2026).
+- **Non-residents**: subject to PIT only on Cabo-Verdean-source income, at flat rates that are the same as those applicable to residents (PwC, reviewed 29 May 2026).
 
 ### Capital gains on property
 
-- **Resident individuals**: capital gain on property sale included in IRPS (Cat. G-equivalent — *mais-valias*); inflation indexation typically applies. Holding-period exemptions exist for primary residence reinvestment under conditions. **Verify at DGCI.**
-- **Non-residents**: typically **flat rate** on net gain (10–20 % range depending on regime — confirm current at DGCI before relying).
+- **Individuals**: gains on the sale of immovable property (Category E, *mais-valias*) are taxed at a flat **1 %** (PwC, reviewed 29 May 2026; Cabo Verde TradeInvest's tax-system guide lists the same 1 % withholding). **Verify the base and any relief at DGCI.**
+- **Non-residents**: the same **1 %** flat rate — PwC states that non-residents are taxed at the same flat rates as residents.
 - **No general wealth tax** in Cape Verde.
 
 ### IVA (VAT)
@@ -220,8 +220,8 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 ### Future risk
 
-- IPI is **brand-new** (effective 2026-01-01). Implementation friction (assessment software, municipal capacity, foreign-owner portals) is expected through the first 18 months. Expect adjustments in 2027 LdF (Lei do Orçamento de Estado).
-- Tourism-zone 5-year IPI waiver: confirm whether it survived intact through the IUP→IPI transition. (Status: pending DNRE clarification as of 2025–2026.)
+- IPI took effect 2026-01-01. Until a municipality completes a general revaluation, each property is revalued under the new code at its first transfer after that date (sale, gift or inheritance), and for five years (2026–2030) any yearly IPI rise above 10 % over the previous year's bill is cut back to 10 % (Lei n.º 55/X/2025, Arts. 3.º–4.º). Check the 2027 State Budget (Orçamento do Estado) for changes.
+- Tourism-zone 5-year IPI waiver: the IPI law keeps tax benefits granted under special statutes and State agreements in force (Lei n.º 55/X/2025), so check the specific benefit's own statute with DNRE / Cabo Verde TradeInvest.
 - Non-resident rental flat rates and CGT rates revisit periodically through the LdF.
 - Verify all rates at `https://www.mf.gov.cv/` and the current **Lei do Orçamento de Estado (LOE)** before relying.
 
@@ -248,17 +248,17 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 #### Track 1 — ZDTI rental-pool / managed-rental
 
 - Most off-plan tourism developments (Sal, Boa Vista) sell with a **rental-pool contract** assigning the unit to a managing operator (e.g., Tortuga Beach Resort, Llana Beach, The Resort Group properties).
-- **Owner share**: typically **40–60 % of net rental revenue** after operator fees + maintenance reserve.
+- **Owner share**: typically **40–60 % of net rental revenue** after operator fees + maintenance reserve (est.; contract-specific and not published — ask existing owners for actual distribution statements).
 - **Owner-occupancy weeks**: limited (often 2–6 weeks/year, peak/off-peak split).
 - **Tax**: managing operator usually withholds + remits IRPC and IVA; owner declares net distribution as income (Cat. F or B).
-- **Trap — over-promised yields**: developer brochures advertising "8–10 % guaranteed" are marketing. Verify by demanding *actual historical* operator distribution statements from existing owners (3+ years if available). Many "guaranteed" yield periods expire after 3–5 years and revert to actual occupancy share.
+- **Trap — over-promised yields**: developer brochures advertising "8–10 % guaranteed" are marketing (est. range; no regulator publishes guaranteed-yield terms). Verify by demanding *actual historical* operator distribution statements from existing owners (3+ years if available). Many "guaranteed" yield periods expire after 3–5 years (est.; read the contract's term) and revert to actual occupancy share.
 
 #### Track 2 — Independent short-let (Airbnb, Booking, Vrbo)
 
 - Owner manages directly or via local manager.
 - **Registration**: tourism authority (Direção Geral do Turismo, DGT-CV) operates a **Cadastro Turístico** for accommodation establishments. Booking platforms increasingly require evidence of registration. **Verify before listing.**
-- **Tax**: rental income subject to IRPS (declarative) or 10 % flat option; IVA implications above thresholds.
-- **Tourism tax (Taxa Turística)**: **TUR (Taxa de Turismo)** charged per overnight stay — historically ~€2/night/person (verify current; rates set by LOE annually). Operator collects and remits.
+- **Tax**: rental income is IRPS Category C — subject to 20 % withholding as an advance on the annual liability, with up to 30 % of gross rent deductible for maintenance and repairs (PwC Worldwide Tax Summaries, last reviewed 29 May 2026; it lists no flat 10 % rental option — verify at DNRE); IVA implications above thresholds.
+- **Tourism tax (Contribuição Turística)**: charged on each guest over 16 per night in hotels and other tourist accommodation, up to 10 nights — **220 CVE/night** under Decreto-Lei n.º 61/2016 (Art. 21.º), raised to **276 CVE (≈ €2.50)/night** from January 2023 by the 2023 State Budget (2023 data, Lusa via RTP — rates/figures may have changed since; check the current Lei do Orçamento do Estado). Operator collects and remits.
 
 ### Realistic gross yields (est., 2025)
 
@@ -266,14 +266,14 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 | Configuration | Gross yield (est.) |
 |---|---|
-| Sal — Santa Maria 1-bed apartment, managed rental-pool | ~4–7 % gross |
-| Sal — Santa Maria villa, owner-managed Airbnb | ~5–9 % gross (high vacancy summer) |
-| Boa Vista — Sal Rei tourist apartment | ~4–7 % gross |
-| Praia — long-let to local professional / civil servant | ~5–7 % gross |
-| Mindelo — long-let | ~4–6 % gross |
-| Fogo / Santo Antão hiking-tourism cottage | ~3–6 % gross |
+| Sal — Santa Maria 1-bed apartment, managed rental-pool | ~4–7 % gross (est.; no published yield data — INE put Sal's hotel bed occupancy at 67 % in Q3 2026) |
+| Sal — Santa Maria villa, owner-managed Airbnb | ~5–9 % gross (est.; high vacancy summer; no published short-let data) |
+| Boa Vista — Sal Rei tourist apartment | ~4–7 % gross (est.; no published yield data — INE put Boa Vista's hotel bed occupancy at 78 % in Q3 2026) |
+| Praia — long-let to local professional / civil servant | ~5–7 % gross (est.; a current CVX ask implies more: a T3 in Achada Santo António at 170,000 CVE × 12 ÷ 178 m² ≈ 11,461 CVE/m²/yr, ÷ 160,000 CVE/m² (the dearest Praia apartment ask, 24,000,000 CVE ÷ 150 m²) ≈ 7.2 %) |
+| Mindelo — long-let | ~4–6 % gross (est.; no published long-let data) |
+| Fogo / Santo Antão hiking-tourism cottage | ~3–6 % gross (est.; thin demand — INE counted 3.2 % of Q3 2026 hotel guests on Santo Antão) |
 
-Net yields after IPI + IRPS + management + maintenance + condomínio fees + utilities typically **45–65 % of gross** for managed rentals; 60–75 % for owner-managed long-lets.
+Net yields after IPI + IRPS + management + maintenance + condomínio fees + utilities typically **45–65 % of gross** for managed rentals; 60–75 % for owner-managed long-lets (est.; no published data — for scale, IRPS lets landlords deduct up to 30 % of gross rent for maintenance and repairs, per PwC).
 
 ### Strategic notes
 
@@ -291,7 +291,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 - **Direção Geral do Trabalho** under Ministério da Família, Inclusão e Desenvolvimento Social — `https://www.governo.cv/`
 - **IEFP (Instituto do Emprego e Formação Profissional) Cabo Verde** — `https://www.iefp.cv/`
-- **Empregos.cv** — `https://www.empregos.cv/` — domestic job board, private-sector vacancies (homepage showed 7 open offers, newest dated 13 Oct 2026, on 2026-10-21). Replaces the former Bons Negócios — Empregos entry, whose domain no longer resolves. (2026-10-21 verified)
+- **Empregos.cv** — `https://www.empregos.cv/` — domestic job board, private-sector vacancies (homepage showed 7 open offers, newest dated 17 Nov 2026, on 2026-12-01). Replaces the former Bons Negócios — Empregos entry, whose domain no longer resolves. (2026-12-01 verified)
 - **JobToday Cabo Verde**, **LinkedIn**, **Indeed.com (regional)**
 - **Tourism / hospitality**: direct applications to ZDTI resort operators (Meliá, Riu, Iberostar, RIU Palace, Hilton Cabo Verde, TUI, Robinson, Murdeira Resort, Hotel Morabeza). EU work permits for certain skilled tourism roles processed via Cabo Verde TradeInvest.
 - **Education**: Universidade de Cabo Verde (UniCV), Universidade Jean Piaget de Cabo Verde, Universidade Lusófona — Mindelo / Praia campuses.
@@ -302,7 +302,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 - **ENI (Empresário em Nome Individual)**: sole-trader regime for individual professionals; registered at Casa do Cidadão / DGCI.
 - **Sociedade Unipessoal por Quotas (Lda. Unipessoal)**: single-shareholder LLC, mirror of PT structure; minimum capital nominal (1 CVE) since reforms.
 - **Sociedade por Quotas (Lda.)**: standard LLC, 2+ shareholders.
-- **Sociedade Anónima (S.A.)**: capital 5,000,000 CVE (~€45k) minimum (verify current at Casa do Cidadão / Código das Sociedades Comerciais).
+- **Sociedade Anónima (S.A.)**: no statutory minimum share capital — the Código das Sociedades Comerciais (Decreto-Legislativo n.º 2/2019, de 23 de julho, Boletim Oficial text) requires none for any company type and revoked Portaria n.º 17/2013, which had fixed 1 CVE; verify later amendments at Casa do Cidadão. In practice the founders and their bank set the working level (caboverdeexpert.com, secondary).
 - **Foreigners as managers/shareholders**: allowed; long-stay residence permit (Autorização de Residência) required for active management presence > 90 days. The **Investidor** subcategory of residency permit caters specifically to investor-managers.
 - **Casa do Cidadão one-stop shop**: business registration in days (not weeks) for standard structures.
 - **Cabo Verde TradeInvest** — `https://cvtradeinvest.com/` — investment-promotion agency, contact for **Estatuto de Investidor Externo (External Investor Status)** which unlocks tax + customs incentives in priority sectors (tourism, ICT, light industry, ocean economy, renewables).
@@ -310,16 +310,16 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 ### Salary benchmarks (est., 2025)
 
-> ⚠️ Cape Verde public-wage data is irregularly published. Estimates aggregated from job-portal listings + ILOSTAT; verify current at IEFP / INE.
+> ⚠️ Cape Verde public-wage data is irregularly published. Estimates aggregated from job-portal listings + ILOSTAT; verify current at IEFP / INE. Calibration: INPS general-regime employees (excluding civil servants, REMPE and domestic workers) averaged 50,763 CVE/month in 2023 (≈ €460) and civil servants 64,151–65,876 CVE depending on regime (ILO / INPS social-protection bulletin 2021–2023 — rates/figures may have changed since). EUR at the fixed peg of 110.265 CVE/€ (Banco de Cabo Verde).
 
 | Role | Gross CVE/month (est.) | EUR equivalent |
 |---|---:|---:|
-| Junior tourism / hospitality (Sal, Santa Maria) | ~30,000–60,000 | ~€275–€545 |
-| Mid-level tourism / hotel mgmt | ~80,000–180,000 | ~€725–€1,635 |
-| Senior expat hotel-resort director | ~300,000–800,000 | ~€2,720–€7,255 |
-| IT / developer (Praia tech corridor) | ~80,000–250,000 | ~€725–€2,265 |
-| Bilingual (PT/EN) admin | ~40,000–80,000 | ~€365–€725 |
-| Construction / trades skilled | ~40,000–90,000 | ~€365–€815 |
+| Junior tourism / hospitality (Sal, Santa Maria) | ~30,000–60,000 (est.) | ~€272–€544 |
+| Mid-level tourism / hotel mgmt | ~80,000–180,000 (est.) | ~€726–€1,632 |
+| Senior expat hotel-resort director | ~300,000–800,000 (est.) | ~€2,721–€7,255 |
+| IT / developer (Praia tech corridor) | ~80,000–250,000 (est.) | ~€726–€2,267 |
+| Bilingual (PT/EN) admin | ~40,000–80,000 (est.) | ~€363–€726 |
+| Construction / trades skilled | ~40,000–90,000 (est.) | ~€363–€816 |
 | **Salário mínimo nacional 2025 (national minimum wage)** | ~**14,000 CVE/month** (≈ €127, est.) | verify current at Direção Geral do Trabalho |
 
 ### Catchment heuristics
@@ -358,7 +358,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 - The **Atlantic hurricane season** (Jun–Nov) **forms tropical waves at low latitude near Cape Verde** ("Cape Verde-type hurricanes"); these typically intensify *as they leave* Cape Verde westward. **Direct hurricane landfall on Cape Verde is historically rare** but happens.
 - **Hurricane Fred 2015 (Cat 1)**: rare direct hit; significant rain damage on São Vicente, São Nicolau.
-- **Hurricane Erin 2025-08-10/11 (Cat 5 at peak elsewhere; tropical storm conditions affecting CV)**: torrential rains, flash flooding, landslides; **9 deaths, ~27,500 affected** per WHO PHSA report. Affected primarily São Vicente, São Nicolau, Santiago, Fogo.
+- **Hurricane Erin 2025-08-10/11 (a tropical storm over CV; it became a hurricane further west about a week after forming on 9 Aug, then Cat 5)**: torrential rains, flash flooding, landslides; **9 deaths, 2 missing, >27,500 directly affected, 1,500 displaced on São Vicente**, and >119,000 affected across São Vicente, Santo Antão and São Nicolau, mainly through damage to water systems. Worst hit: São Vicente and Santo Antão, with partial impacts on São Nicolau (2025 data, source WHO PHSA, 26 Sep 2025).
 - **Expected risk profile**: historically low landfall probability; **rainfall-flood + flash-flood + landslide** are the dominant cyclone-season hazards (vs. wind direct).
 
 ### Flood + flash-flood risk
@@ -423,21 +423,21 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 ### Water + sewer + electricity operators
 
-- **ELECTRA** — `https://www.electra.cv/` — national integrated utility for **electricity + water (potable, including desalination) + wastewater** across most islands. State-owned (under restructuring).
+- **ELECTRA** — `https://www.electra.cv/` — state-owned water utility (potable, including desalination). Since the July 2024 restructuring it bills only water (end customers on São Vicente and Sal, bulk water for Praia); **electricity is billed by EDEC** (Empresa de Distribuição de Eletricidade de Cabo Verde, S.A.) (2024 data, source ELECTRA Relatório e Contas 2024 — rates/figures may have changed since).
 - **Águas e Energia da Boa Vista (AEB)** — Boa Vista-specific operator (concession arrangement)
 - **Águas de Ponta Preta (APP)** — Sal-specific desalination + supply operator (concession)
 - **Câmara Municipal sanitation departments** — operate local sewer + storm-water in many concelhos; coordinate with ELECTRA
 
 ### Verification path
 
-1. Identify the operator from the island/concelho — ELECTRA is the default; AEB Boa Vista and APP Sal for those islands.
+1. Identify the operator from the island/concelho — ELECTRA for water on São Vicente and Sal, EDEC for electricity; AEB on Boa Vista; on Sal APP also supplies water, so check whether ELECTRA or APP serves the address; elsewhere confirm the water operator with the Câmara Municipal.
 2. Listing language to check (in Portuguese):
    - **"ligado à rede pública / com canalização da rede"** = mains water + mains sewer ✅
    - **"furo / poço próprio"** = well / borehole — verify potability + concessão (water-extraction permit)
    - **"cisterna / depósito"** = cistern (water delivered by tanker truck — common on islands without desalination plant)
    - **"fossa séptica / fossa estanque"** = septic tank
    - **"saneamento autónomo"** = autonomous sewage system
-3. Demand the latest **factura ELECTRA (water + electricity bill)** from seller — confirms connection and arrears status.
+3. Demand the latest **water and electricity bills** (since July 2024 billed separately: ELECTRA or the local water operator for water, EDEC or the local operator for electricity) from seller — confirms connection and arrears status.
 4. For new construction in peri-urban: check **certificado de ligação** (connection certificate).
 5. Sal/Boa Vista tourist developments: most ZDTI projects have **on-site desalination + wastewater treatment** as part of the master plan — verify the developer's agreement with concessionaire.
 
@@ -445,18 +445,20 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 | Scenario | Cost (CVE, est.) | EUR (≈) |
 |---|---:|---:|
-| New connection (urban, mains available, < 30 m to main) | ~50,000–200,000 | ~€450–€1,815 |
-| Connection where mains exist but distance > 50 m | ~200,000–800,000 | ~€1,815–€7,255 |
-| Septic tank installation (small residential) | ~300,000–800,000 | ~€2,720–€7,255 |
-| Modern compliant biological treatment plant (villa) | ~800,000–2,500,000 | ~€7,255–€22,675 |
-| Cistern + tanker-delivery setup (rural Sal/Boa Vista) | ~150,000–500,000 + ongoing tanker costs | ~€1,360–€4,535 |
-| Borehole + pump (where geology permits — rare on Sal/Boa Vista) | ~500,000–2,500,000 + concession permit | ~€4,535–€22,675 |
+| New connection (urban, mains available, < 30 m to main) | ~50,000–200,000 (est.) | ~€450–€1,815 |
+| Connection where mains exist but distance > 50 m | ~200,000–800,000 (est.) | ~€1,815–€7,255 |
+| Septic tank installation (small residential) | ~300,000–800,000 (est.) | ~€2,720–€7,255 |
+| Modern compliant biological treatment plant (villa) | ~800,000–2,500,000 (est.) | ~€7,255–€22,675 |
+| Cistern + tanker-delivery setup (rural Sal/Boa Vista) | ~150,000–500,000 (est.) + ongoing tanker costs | ~€1,360–€4,535 |
+| Borehole + pump (where geology permits — rare on Sal/Boa Vista) | ~500,000–2,500,000 (est.) + concession permit | ~€4,535–€22,675 |
+
+*Calibration: these CVE ranges do not come from a published tariff or cost index. They are est. (2026) and unverified, with EUR computed at the fixed escudo–euro peg (see Country profile). Data not publicly available: get a written quote (orçamento) from the operator that serves the address (ELECTRA or EDEC, AEB, APP) and from a licensed local contractor. Consumer water tariffs are set by the regulator ARME — verify at `https://www.arme.cv/`.*
 
 ### Power — reliability + generators
 
 - **Grid reliability** is a known weakness in CV infrastructure. Sal + Praia have improved markedly (post-2015 generation upgrades + diesel-to-renewable transition). Outer islands and peri-urban zones still see scheduled + unscheduled outages.
 - **Many tourism developments + business properties have on-site diesel/dual-fuel generators** with automatic transfer switches. Check whether your property has a generator and its maintenance contract.
-- **Solar PV** rapidly expanding (Cape Verde has world-class solar resource); residential rooftop solar increasingly common. ELECTRA net-metering policy improving but variable.
+- **Solar PV** rapidly expanding (Cape Verde has world-class solar resource); residential rooftop solar increasingly common. Net-metering policy improving but variable.
 - **Standard electrical**: 230 V / 50 Hz, **EU-style plug** (Type C / F).
 
 ### Gas
@@ -469,20 +471,22 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 | Work | Cost (CVE, est.) | EUR (≈) |
 |---|---:|---:|
-| Notary fees | 0.5–1.5 % of price | (rate) |
-| Registo Predial inscription | 0.3–0.6 % + fixed fees | (rate) |
+| Notary fees (sale deed) | 15,200 flat (2009 tariff — rates/figures may have changed since) | ~€138 |
+| Registo Predial inscription (acquisition) | 21,000 flat (2009 tariff — rates/figures may have changed since) | ~€190 |
 | ITI (transfer tax) | 1 % of price | (rate) |
-| Imposto do Selo (stamp duty) | ~0.5 % of price | (rate, verify) |
-| Estate-agent fee | 3–5 % + 15 % IVA | (rate) |
-| **Total transaction cost (buyer side)** | **~3.5–6 %** excl. agent | (rate) |
+| Imposto do Selo (stamp duty) | 15 % × (15,200 + 21,000) = 5,430 | ~€49 |
+| Estate-agent fee | 3–5 % (est., market practice) + 15 % IVA | (rate) |
+| **Total transaction cost (buyer side)** | **1 % ITI + ~41,630 fixed** excl. agent | **~€2,378 on €200k (1 % × €200,000 + €378; ≈1.2 %)** |
 | Annual IPI (mid-range Sal apartment €200k) | ~20,000 (post-reform est.) | ~€180 |
-| Modern apartment renovation per m² | ~80,000–200,000/m² | ~€725–€1,815/m² |
-| Beachfront villa restoration per m² | ~150,000–400,000/m² | ~€1,360–€3,625/m² |
-| Roof tile / membrane (200 m²) | ~1,500,000–4,000,000 | ~€13,600–€36,275 |
-| Asbestos removal (200 m²) | ~600,000–2,500,000 | ~€5,440–€22,675 |
-| Anti-seismic / volcanic-zone retrofit (Fogo + Brava older masonry) | ~2,000,000–8,000,000+ | ~€18,140–€72,545+ |
-| Independent building inspection | ~50,000–250,000 | ~€450–€2,265 |
-| Solar PV 5 kW residential install | ~700,000–1,500,000 | ~€6,350–€13,600 |
+| Modern apartment renovation per m² | ~80,000–200,000/m² (est.) | ~€725–€1,815/m² |
+| Beachfront villa restoration per m² | ~150,000–400,000/m² (est.) | ~€1,360–€3,630/m² |
+| Roof tile / membrane (200 m²) | ~1,500,000–4,000,000 (est.) | ~€13,600–€36,275 |
+| Asbestos removal (200 m²) | ~600,000–2,500,000 (est.) | ~€5,440–€22,675 |
+| Anti-seismic / volcanic-zone retrofit (Fogo + Brava older masonry) | ~2,000,000–8,000,000+ (est.) | ~€18,140–€72,550+ |
+| Independent building inspection | ~50,000–250,000 (est.) | ~€450–€2,265 |
+| Solar PV 5 kW residential install | ~700,000–1,500,000 (est.) | ~€6,350–€13,600 |
+
+> Calibration (est.): the work rows are planning ranges, not figures from a published Cabo Verde cost survey, converted at the fixed peg (1 EUR = 110.265 CVE). Replace them with two or three written local contractor quotes before relying on them.
 
 ---
 
@@ -499,7 +503,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 
 ## Common listing platforms
 
-- **CVX Cabo Verde — Casas e Terrenos** — `https://cvx.cv/ad_category/casas-e-terrenos/` — domestic general classifieds (seller-controlled); small real-estate section (16 ads on 2026-10-21, Santiago and São Vicente only)
+- **CVX Cabo Verde — Casas e Terrenos** — `https://cvx.cv/ad_category/casas-e-terrenos/` — domestic general classifieds (seller-controlled); small real-estate section (21 ads on 2026-12-01; island filter: Santiago 9, São Vicente 9, Sal 1, Santo Antão 1)
 - **Properstar Cape Verde** — `https://www.properstar.com/cape-verde/buy`
 - **A Place in the Sun (UK) — Cape Verde** — `https://www.aplaceinthesun.com/cape-verde`
 - **Rightmove Overseas — Cape Verde** — `https://www.rightmove.co.uk/overseas-property-for-sale/Cape-Verde.html`
@@ -524,7 +528,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 - **Grid reliability variable** — generator + solar PV common; check on-site backup before assuming EU-style 24/7 power.
 - **Lusophone civil-law process is similar to PT** — promessa de compra e venda (with sinal/deposit, typically 10–30 %) → escritura pública at the cartório notarial → registo predial. Total timeline 2–4 months typical.
 - **Promessa de compra e venda is binding under specific clauses** — negotiate explicit **cláusula penal** (penalty for breach) and **sinal + princípio de pagamento** with notary séquestre to align incentives.
-- **Estate-agent regulation is light** — verify agency registration with the relevant municipal authority + ask for prior sales references. UK-targeting agencies operate dual price lists; cross-check on Bons Negócios.
+- **Estate-agent regulation is light** — verify agency registration with the relevant municipal authority + ask for prior sales references. UK-targeting agencies operate dual price lists; cross-check on CVX (local classifieds — Bons Negócios no longer resolves).
 - **Restored historic property in Cidade Velha (Santiago, UNESCO World Heritage)** — restoration permits via IPC (Instituto do Património Cultural) + Câmara; façade + structural rules strict. Plan 12–24 months for restoration permits.
 - **Mindelo cultural-heritage regulation** — colonial-era core has heritage protection; restoration permits required for Plateau and historic centre.
 - **Time zone**: GMT-1 year-round (no DST) — convenient for EU-time-zone remote work; ~1 hour offset from Lisbon.
@@ -559,7 +563,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 | **Direção Geral do Turismo (DGT-CV)** | Cadastro Turístico, tourism-establishment registration | (under MICET — Ministério da Cultura, Indústria Criativa e Turismo) |
 | **INMG (Meteorologia e Geofísica)** | Seismic, volcanic, weather, climate | `https://www.inmg.gov.cv/` |
 | **Serviço Nacional de Proteção Civil (SNPC)** | Civil-protection, hazard maps | (verify URL via Ministério da Administração Interna) |
-| **ELECTRA** | Water + electricity + sewer connection, billing | `https://www.electra.cv/` |
+| **ELECTRA** | Water connection and billing (electricity is billed by EDEC since July 2024) | `https://www.electra.cv/` |
 | **Câmara Municipal** (per concelho) | PDM, urbanism, licença de utilização, IPI municipal collection | (concelho-specific) |
 | **IPC (Instituto do Património Cultural)** | Heritage-zone permits (Cidade Velha, Mindelo, etc.) | (under Ministério da Cultura) |
 | **Ordem dos Notários de Cabo Verde** | Notary directory + tariff | (verify) |
@@ -613,3 +617,15 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 **Status**: ✅ fully populated as of 2026-05-07
 **Confidence**: MEDIUM — HIGH for the foundational legal/fiscal framework (post-2026 IPI/ITI reform sourced to Lei 55/X/2025 (IPI) + Lei 54/X/2025 (ITI) + Boletim Oficial; CVE-EUR peg multi-source via IMF + BCV; foreigner-eligibility framework via government decree + AAI), and HIGH for volcanic + cyclone risk profile (Smithsonian GVP + WHO PHSA + IPCC). MEDIUM for price ranges (no national index; listing aggregation only with foreign-buyer-portal bias acknowledged) and rental-pool yield realism (developer brochures unreliable; historical operator distributions hard to obtain). MEDIUM for short-let regulatory regime (less codified than EU equivalents; in active reform). LOW for fine-grained municipal-level IPI assessments (post-reform implementation friction expected through 2027).
 **Last verified**: 2026-08-07 (`--tax` and `--macro` re-verified — IRPC general rate 20 % from economic year 2026 per Lei n.º 69/X/2025 Art. 29.º with the immediately preceding rate 21 % not 22 %, and the 2025 real-GDP outturn +6.3 % per IMF PR26/146 superseding the +5.2 % February estimate; balance of the 2026-05-27 pass unchanged). Tax tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Tax tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md).
+
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--price` | 2026-12-01 | 2026-12-01 maintenance run | Price bands remain estimates. On 2026-12-01 they were checked against current asks: Santa Maria asks on Properstar sit inside the Sal band, while Praia asks on CVX, the local classifieds site, sit at or below the Praia band. The matriz-to-market gap is labelled as a practitioner estimate, and the CVX count was re-read. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Hurricane Erin's impact was re-checked against the WHO Public Health Situation Analysis of 26 September 2025: 9 deaths, 2 missing and over 27,500 people directly affected. São Vicente and Santo Antão were hit hardest, and about 119,000 people were affected through damaged water systems. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | No official tariff or cost index publishes the connection, septic, cistern and borehole cost ranges, so they are estimates; get a quote from the operator. ELECTRA's 2024 annual report confirms that since July 2024 ELECTRA bills only water and EDEC bills electricity. |
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--price`, `--risks`, `--mains`; still open `--tax`, `--rental`, `--work=<profession>`, Cost benchmarks (Cape Verde 2026, est.).

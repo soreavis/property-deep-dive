@@ -275,9 +275,19 @@
   "evidence": "Art. 64, art. 65 and the art. 56 property list patched from gazette page images (OCR)."
  },
  {
+  "target": "scripts/primary-source-allowlist.txt",
+  "request": "Add alkotmanybirosag.hu (Constitutional Court of Hungary, publishes its own decisions, incl. media.alkotmanybirosag.hu) and magyarkozlony.hu (Hungary's official gazette) as primary sources; both are now cited in the hu playbook.",
+  "evidence": "https://media.alkotmanybirosag.hu/2026/11/sz_iv_836_2026.pdf (order IV/836/2026); https://magyarkozlony.hu/hivatalos-lapok/rxBwAVK3uWx1nZev87gM6b05d4785aee9/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/letoltes (Magyar Közlöny 2026/183)"
+ },
+ {
   "target": "shared/macro.md NBRSM row",
   "request": "Read the Nov 2026 Monetary Policy Executive Board release at nbrm.mk directly, then re-stamp row 150 with its date.",
   "evidence": "The 4.25% rate is already applied, so the two finding requests are done. No re-stamp patch: nbrm.mk could not be read for verification on 2026-11-04 by release, Macedonian page or archive. Secondary reports dated 3 Nov 2026 (SeeNews headline, Sloboden Pechat via time.mk) say the rate stayed at 4.25%, but they disagree on whether the session was on 2 or 3 Nov. Line 244 'MK 5.00%' needs no change: it sits in the 10-yr yield table, not a policy-rate table."
+ },
+ {
+  "target": "shared/regulatory-watch.md",
+  "request": "BS trust-VAT entry: still announced, not legislated as at 2026-12-01. On 12 Nov 2026 KPMG reported the guidance and legislative amendments as still planned before year-end. Update the entry's as-at date and add the KPMG link.",
+  "evidence": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/bahamas-vat-trust-services-real-property-transfers.html — \"Related guidance and legislative amendments are planned before year-end.\""
  },
  {
   "target": "si: MČN term in Active fiscal incentives (request 14)",
@@ -303,6 +313,11 @@
   "target": "skills/property-deep-dive/countries/be/playbook.md",
   "request": "The playbook does not give the Brussels regional tourist-accommodation tax. Add €5 per unit (standard) and €4 (home-hosted) from tax year 2026.",
   "evidence": "https://be.brussels/fr/impots-financement/impots-et-taxes/fiscalite-des-entreprises-et-activites-professionnelles/taxe-regionale-sur-les-etablissements-dhebergement-touristique"
+ },
+ {
+  "target": "skills/property-deep-dive/countries/hu/playbook.md",
+  "request": "For the --tax section (not in this cluster): Magyar Közlöny 2026/183 of 30 Nov 2026 promulgates 2026. évi LXXV. törvény a vagyonadóról, a wealth tax on net assets above HUF 1 billion that counts real estate (ingatlan) among taxable assets; check its scope, rate and start date for --tax › Future risk.",
+  "evidence": "https://magyarkozlony.hu/hivatalos-lapok/rxBwAVK3uWx1nZev87gM6b05d4785aee9/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/letoltes — quote: 'csökkentett összegnek az egymilliárd forintot meghaladó része'"
  },
  {
   "target": "skills/property-deep-dive/countries/me/playbook.md",
@@ -341,8 +356,23 @@
  },
  {
   "target": "skills/property-deep-dive/shared/regulatory-watch.md",
+  "request": "Add a Hungary tax entry: 5% VAT on new homes (Áfa tv. Annex 3 Part I rows 50–51) phase-out planned for 31 Dec 2026 CANCELLED — 2026. évi LXXX. törvény § 122 stops Act LV of 2024 § 53 and § 57 points 1 and 8 from entering into force; promulgated in Magyar Közlöny 2026/183 of 30 Nov 2026, in force 1 Dec 2026 (§ 128 (1), day after promulgation, computed); bill T/927 adopted 24 Nov 2026 (secondary: epitesijog.hu). The watch has no HU VAT entry today; the wealth-tax entry (line ~450) cites the same Közlöny issue.",
+  "evidence": "https://magyarkozlony.hu/hivatalos-lapok/rxBwAVK3uWx1nZev87gM6b05d4785aee9/dokumentumok/30e8e8c2ca778b496b2092fb6e8ac5b0b5538606/letoltes — 'Nem lép hatályba az egyes adótörvények módosításáról szóló 2024. évi LV. törvény 53. §-a, 57. § 1. és 8. pontja.'; https://net.jogtar.hu/jogszabaly?docid=A0700127.TV&timeshift=20270101 (state 2027.I.1. - 2027.VI.30.) keeps rows 50–51 and has no § 371; https://epitesijog.hu/14115-mar-az-orszaggyules-is-elfogadta-2027-evben-is-maradhat-az-5-os-lakasafa (secondary)"
+ },
+ {
+  "target": "skills/property-deep-dive/shared/regulatory-watch.md",
+  "request": "Add a KH entry: `2027-01-01 | work | Cambodia textile / garment / footwear / travel-goods / bag sector minimum wage rises to USD 212/month regular and USD 210/month probationary from 1 Jan 2027 (MLVT Prakas No. 226/26 of 30 Sept 2026; 2026 rates USD 210 / 208 under Prakas 214/25 of 17 Sept 2025) | KPMG Cambodia Nov 2026 (secondary) https://kpmg.com/kh/en/insights/2026/11/New-Minimum-Wage-for-2027.html + Prakas 214/25 text https://admin.taftac-cambodia.org/public/pdf_file/newsen_1758095322_ffIB6sgp.pdf | 2026-12-01 | 2027-01-05 | 4 | --work (KH)`",
+  "evidence": "KPMG Cambodia: 'PrakasNo. 226/26 dated 30 September 2026' / 'Regular workers/employees: USD 212 per month' / 'Probationary workers/employees: USD 210 per month'; no KH minimum-wage entry in regulatory-watch.md (grep, 2026-12-01)."
+ },
+ {
+  "target": "skills/property-deep-dive/shared/regulatory-watch.md",
   "request": "Add a Luxembourg entry for the planned withholding at source on real-estate capital gains from tax year 2028 (budget bill 8800 revenue commentary, filed 7 Oct 2026); planned only, no enacted text found. Add a Lithuania check that 17% foreign-entity withholding on immovable property from 1 Jan 2026 is logged.",
   "evidence": "https://wdocs-pub.chd.lu/docs/Dossier_Projet_de_loi8800/20261007_Depot.pdf ; https://taxsummaries.pwc.com/lithuania/corporate/withholding-taxes"
+ },
+ {
+  "target": "skills/property-deep-dive/shared/regulatory-watch.md",
+  "request": "Add a UZ mains entry: `2026-12-10 | mains | Household district-heating and hot-water tariffs reset nationally by a Cabinet of Ministers resolution of 25 Nov 2026, in force 10 Dec 2026 (incl. VAT): Tashkent heating UZS 314 per m² per day, heat UZS 203,636/Gcal, metered hot water UZS 11,607/m³, unmetered UZS 45,330 per person a month; regional heating UZS 103 (Andijan) to 602 (Surkhandarya) per m² a day; from 2028 tariffs indexed each 1 May to annual inflation, capped at 10 %. Resolution number and lex.uz text not yet located (secondary: Tashkent Times 30 Nov 2026) | https://tashkenttimes.uz/national/19856-new-household-heating-tariffs-to-take-effect-dec-10`",
+  "evidence": "Tashkent Times, 30 Nov 2026: \"New tariffs for household central heating and hot water will take effect on Dec. 10 across Uzbekistan's provinces, Karakalpakstan and the city of Tashkent under a Cabinet of Ministers resolution dated Nov. 25.\" and \"From 2028, tariffs will be indexed each year from May 1 based on annual inflation, with any adjustment capped at 10%.\""
  },
  {
   "target": "skills/property-deep-dive/shared/regulatory-watch.md",
