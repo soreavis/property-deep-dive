@@ -271,6 +271,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(ci): run the verifier and url-liveness tests on dependency bumps ([#622](https://github.com/soreavis/property-deep-dive/pull/622)) — by @soreavis
 
+- fix(regwatch): Hungary's wealth tax and Ireland's short-let Act are law ([#623](https://github.com/soreavis/property-deep-dive/pull/623)) — by @soreavis
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
