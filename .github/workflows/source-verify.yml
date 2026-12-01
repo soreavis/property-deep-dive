@@ -13,7 +13,9 @@ on:
     # :00 are most likely dropped under load. Monthly: gov-source change-rate doesn't warrant weekly.
     - cron: '23 9 1 * *'
   workflow_dispatch:
-  # Unit tests only, and only when the verifier or the scripts built on it change.
+  # Unit tests only, and only when the verifier, the scripts built on it, their pinned
+  # dependencies or this workflow change. No other PR job installs requirements.txt: without
+  # the requirements files here, a dependency bump goes green with no test importing it.
   pull_request:
     paths:
       - 'scripts/source-verify*.py'
@@ -21,6 +23,9 @@ on:
       - 'scripts/maintain*.py'
       - 'scripts/provenance*.py'
       - 'config/_source-verify.json'
+      - 'requirements.in'
+      - 'requirements.txt'
+      - '.github/workflows/source-verify.yml'
 
 concurrency:
   # PR test runs must not queue behind a 30-minute monthly audit.
@@ -51,12 +56,17 @@ jobs:
       - name: Install deps
         run: python3 -m pip install --quiet --require-hashes -r requirements.txt
 
-      - name: Verifier, evidence ledger and maintenance driver tests
+      - name: Verifier, url-liveness, evidence ledger and maintenance driver tests
         run: |
+          # source-verify.py treats pypdf as optional, so a broken import would only skip tests.
+          python3 -c 'import aiohttp, pypdf'
           python3 scripts/source-verify-test.py
           python3 scripts/evidence-ledger-test.py
           python3 scripts/maintain-test.py
           python3 scripts/provenance-test.py
+          # url-liveness.yml never runs on a PR, and the verifier imports url-liveness.py: these
+          # tests are the only ones that touch the aiohttp error types url-liveness.py maps.
+          python3 scripts/url-liveness-test.py
 
   maintenance-plan:
     # Which playbook clusters still need an agent this month. Re-reads every ledgered figure
