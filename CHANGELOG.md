@@ -269,6 +269,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - chore(deps): bump pypdf from 6.21.4 to 7.2.0 ([#621](https://github.com/soreavis/property-deep-dive/pull/621)) — by @dependabot[bot]
 
+- fix(ci): run the verifier and url-liveness tests on dependency bumps ([#622](https://github.com/soreavis/property-deep-dive/pull/622)) — by @soreavis
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
