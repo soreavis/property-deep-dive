@@ -52,6 +52,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 ## [Unreleased]
 
+## [2026.12.0] - 2026-12-01
+
 ### Fixed
 
 - **Hungary's wealth tax and Ireland's short-let Act are law: 28 regulatory-watch entries checked.** Act LXXV of 2026 (Magyar Közlöny 2026/183, 30 Nov) is in force on 31 Dec 2026 (computed), first return due 31 Aug 2027; the new kata act is in force from 1 Dec 2026, its kata rules from 1 Jan 2027. DETE opens Ireland's register on 2 Dec, existing units by 1 Feb 2027. Swiss voters rejected the AHV VAT rise on 29 Nov. Poland's new building regulation (Dz.U. 2026 poz. 1579) is in force from 1 Dec. The Dutch cabinet calls a 2028 box 3 start not feasible.
@@ -122,6 +124,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 - **Corpus audit of 21 Oct 2026 applied: 309 of 335 confirmed findings patched, plus 18 errors found in sample briefs.** 22 were already fixed on main; 4 touch only playbooks re-verified separately. 50 country playbooks, 54 shared files, SKILL.md and `config/_visa-programs.json` (re-rendered) changed; regwatch grows from 441 to 580 entries. Status changes include the end of Latvia's real-estate residence route (15 Sep 2026), Panama's US$500k resale threshold and Mauritius's Act 13 of 2026 permit reset.
 
 ### Changed
+
+- docs(install): point pin + verify snippets at 2026.10.0 ([#457](https://github.com/soreavis/property-deep-dive/pull/457)) — by @soreavis
 
 - fix(corpus): apply the 21 Oct 2026 audit — 309 confirmed findings and 18 brief errors ([#458](https://github.com/soreavis/property-deep-dive/pull/458)) — by @soreavis
 
