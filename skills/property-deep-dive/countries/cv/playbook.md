@@ -170,7 +170,7 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 | Item | Rate / amount | Source / notes |
 |---|---|---|
-| **ITI (Imposto sobre a Transmissão de Imóveis)** | **1 %** of transaction value (post-2026 reform) | Código do ITI, Lei n.º 54/X/2025 (Art. 11.º; 3 % where a party benefits from a privileged tax regime); payable to the Câmara Municipal *before* registration of the deed. (`https://boe.incv.cv/Bulletins/View?id=85812` for ITI Code; IPI Code is Lei n.º 55/X/2025, `https://boe.incv.cv/Bulletins/View?id=85811`) |
+| **ITI (Imposto sobre a Transmissão de Imóveis)** | **1 %** of transaction value (post-2026 reform) | Código do ITI, Lei n.º 54/X/2025 (Art. 11.º; 3 % where a party benefits from a privileged tax regime); paid at the municipal tax office before the deed is signed — the notary may not draw up the deed without the declaration and proof of payment (Arts. 27.º and 33.º). (`https://boe.incv.cv/Bulletins/View?id=85812` for ITI Code; IPI Code is Lei n.º 55/X/2025, `https://boe.incv.cv/Bulletins/View?id=85811`) |
 | **Imposto do Selo (stamp duty)** | No duty on the price itself: **15 %** of the notary and registry fees (computed: 15 % × (15,200 + 21,000) = CVE 5,430 ≈ €49); **0.5 %** on a mortgage loan if the purchase is financed | Código do Imposto do Selo (Lei n.º 33/VII/2008, republished B.O. I Série n.º 3 of 8 January 2015), Art. 18.º; rates per PwC Worldwide Tax Summaries (reviewed 29 May 2026) |
 | **Notary fees** | **CVE 15,200** flat per sale deed (≈ €138), not a share of the price (2009 tariff — rates/figures may have changed since) | Cartório Notarial; Decreto-Lei n.º 70/2009 of 30 December, Art. 20.º, which replaced value-based fees with flat fees (`https://caboverde.eregulations.org/media/dl_70.2009.pdf`) |
 | **Registo Predial (land-registry inscription)** | **CVE 21,000** flat per acquisition registration (≈ €190; 2009 tariff — rates/figures may have changed since) | Conservatória dos Registos; Decreto-Lei n.º 70/2009, Art. 21.º |
@@ -203,7 +203,7 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 (Source: PwC Worldwide Tax Summaries, Cabo Verde individual taxes, last reviewed 29 May 2026 — `https://taxsummaries.pwc.com/cabo-verde/individual/taxes-on-personal-income`. Cross-check with DGCI for current LdF.)
 
-- **Flat rental option**: PwC (reviewed 29 May 2026) says rental income (Category C) must be declared in the annual return and is taxed at the progressive rates above, with maintenance and repair costs of up to 30 % of gross rent deductible. Cabo Verde TradeInvest's investor guides, written before the 2026 reform, instead describe a final 10 % withholding on rent paid by businesses (annual declaration compulsory when the tenant is a private individual). Confirm at DGCI which regime applies before relying on either.
+- **Flat rental option**: the sources disagree. The IRPS Code as republished by Lei n.º 86/IX/2020 (Boletim Oficial I Série n.º 53, 28 April 2020; [copy](https://www.camara.cv/wp-content/uploads/2020/05/Lei86_IX_2020.pdf)) taxes Category C rent paid by companies with organised accounting (or REMPE small companies) through a final 10 % withholding on the gross rent, with the annual declaration optional, but compulsory when the tenant is a private individual or the landlord also receives rent from individuals (Arts. 37.º, 44.º and 49.º); Cabo Verde TradeInvest's [investor guide](https://cvtradeinvest.cv/assets/files/Sistema-Fiscal-Cabo-Verde.cleaned.pdf) gives the same 10 % final rate. PwC (reviewed 29 May 2026) instead says Category C must be declared and is taxed at the progressive rates above, with 20 % withheld on account and up to 30 % of gross rent deductible for maintenance and repairs, which matches the Code's original text of 31 December 2014. Confirm at DGCI which regime applies before relying on either.
 - **Withholding**: PwC's individual summary gives **20 %** WHT on rent as an advance payment on the final PIT; its corporate summary gives **10 %** on rent paid by companies. Confirm which applies to your lease at DGCI (both pages reviewed 29 May 2026).
 - **Non-residents**: subject to PIT only on Cabo-Verdean-source income, at flat rates that are the same as those applicable to residents (PwC, reviewed 29 May 2026).
 
@@ -257,7 +257,7 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 
 - Owner manages directly or via local manager.
 - **Registration**: tourism authority (Direção Geral do Turismo, DGT-CV) operates a **Cadastro Turístico** for accommodation establishments. Booking platforms increasingly require evidence of registration. **Verify before listing.**
-- **Tax**: rental income is IRPS Category C — subject to 20 % withholding as an advance on the annual liability, with up to 30 % of gross rent deductible for maintenance and repairs (PwC Worldwide Tax Summaries, last reviewed 29 May 2026; it lists no flat 10 % rental option — verify at DNRE); IVA implications above thresholds.
+- **Tax**: rental income is IRPS Category C (see `--tax`): the IRPS Code as republished by Lei n.º 86/IX/2020 gives a final 10 % withholding on rent paid by companies with organised accounting, with the annual declaration compulsory when the tenant is a private individual, and Cabo Verde TradeInvest's investor guides give the same 10 % final rate; PwC (last reviewed 29 May 2026) gives 20 % withheld on account, progressive rates and up to 30 % of gross rent deductible. Confirm at DGCI which applies; IVA implications above thresholds.
 - **Tourism tax (Contribuição Turística)**: charged on each guest over 16 per night in hotels and other tourist accommodation, up to 10 nights — **220 CVE/night** under Decreto-Lei n.º 61/2016 (Art. 21.º), raised to **276 CVE (≈ €2.50)/night** from January 2023 by the 2023 State Budget (2023 data, Lusa via RTP — rates/figures may have changed since; check the current Lei do Orçamento do Estado). Operator collects and remits.
 
 ### Realistic gross yields (est., 2025)
@@ -273,7 +273,7 @@ The **2017 FX liberalisation** package eliminated the prior central-bank-authori
 | Mindelo — long-let | ~4–6 % gross (est.; no published long-let data) |
 | Fogo / Santo Antão hiking-tourism cottage | ~3–6 % gross (est.; thin demand — INE counted 3.2 % of Q3 2026 hotel guests on Santo Antão) |
 
-Net yields after IPI + IRPS + management + maintenance + condomínio fees + utilities typically **45–65 % of gross** for managed rentals; 60–75 % for owner-managed long-lets (est.; no published data — for scale, IRPS lets landlords deduct up to 30 % of gross rent for maintenance and repairs, per PwC).
+Net yields after IPI + IRPS + management + maintenance + condomínio fees + utilities typically **45–65 % of gross** for managed rentals; 60–75 % for owner-managed long-lets (est.; no published data — for scale, IRPS lets landlords deduct up to 30 % of gross rent for maintenance and repairs (PwC); under the 2020 Code text only when the rent is declared, Art. 37.º(2)).
 
 ### Strategic notes
 
@@ -300,7 +300,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 ### Self-employment / business setup
 
 - **ENI (Empresário em Nome Individual)**: sole-trader regime for individual professionals; registered at Casa do Cidadão / DGCI.
-- **Sociedade Unipessoal por Quotas (Lda. Unipessoal)**: single-shareholder LLC, mirror of PT structure; minimum capital nominal (1 CVE) since reforms.
+- **Sociedade Unipessoal por Quotas (Lda. Unipessoal)**: single-shareholder LLC, mirror of PT structure; no statutory minimum share capital since the 2019 Código das Sociedades Comerciais (see S.A. below).
 - **Sociedade por Quotas (Lda.)**: standard LLC, 2+ shareholders.
 - **Sociedade Anónima (S.A.)**: no statutory minimum share capital — the Código das Sociedades Comerciais (Decreto-Legislativo n.º 2/2019, de 23 de julho, Boletim Oficial text) requires none for any company type and revoked Portaria n.º 17/2013, which had fixed 1 CVE; verify later amendments at Casa do Cidadão. In practice the founders and their bank set the working level (caboverdeexpert.com, secondary).
 - **Foreigners as managers/shareholders**: allowed; long-stay residence permit (Autorização de Residência) required for active management presence > 90 days. The **Investidor** subcategory of residency permit caters specifically to investor-managers.
@@ -623,7 +623,7 @@ Net yields after IPI + IRPS + management + maintenance + condomínio fees + util
 | Section | Last verified | Verifier | Notes |
 |---|---|---|---|
 | `--price` | 2026-12-01 | 2026-12-01 maintenance run | Price bands remain estimates. On 2026-12-01 they were checked against current asks: Santa Maria asks on Properstar sit inside the Sal band, while Praia asks on CVX, the local classifieds site, sit at or below the Praia band. The matriz-to-market gap is labelled as a practitioner estimate, and the CVX count was re-read. |
-| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Hurricane Erin's impact was re-checked against the WHO Public Health Situation Analysis of 26 September 2025: 9 deaths, 2 missing and over 27,500 people directly affected. São Vicente and Santo Antão were hit hardest, and about 119,000 people were affected through damaged water systems. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Hurricane Erin's impact was re-checked against the WHO Public Health Situation Analysis of 26 September 2025: 9 deaths, 2 missing and over 27,500 people directly affected. São Vicente and Santo Antão were hit hardest, and more than 119,000 people were affected through damaged water systems. |
 | `--mains` | 2026-12-01 | 2026-12-01 maintenance run | No official tariff or cost index publishes the connection, septic, cistern and borehole cost ranges, so they are estimates; get a quote from the operator. ELECTRA's 2024 annual report confirms that since July 2024 ELECTRA bills only water and EDEC bills electricity. |
 
 ## Update history

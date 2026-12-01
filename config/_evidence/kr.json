@@ -49,7 +49,8 @@
 "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=629&ccfNo=4&cciNo=1&cnpClsNo=2",
 "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2283&cntntsId=7699",
 "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=649&ccfNo=2&cciNo=2&cnpClsNo=1",
-"https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1827&ccfNo=3&cciNo=2&cnpClsNo=1"
+"https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=1827&ccfNo=3&cciNo=2&cnpClsNo=1",
+"https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=566&ccfNo=3&cciNo=1&cnpClsNo=3"
 ],
 "lines":{
 "043336e30de7":{"u":[28,29],"d":"2026-12-01","h":"4233dd3fee2f"},
@@ -85,6 +86,7 @@
 "78b0f1edda6c":{"u":[45],"d":"2026-12-01","h":"87fda41d493d"},
 "7a680a489559":{"u":[7],"d":"2026-12-01","h":"caf36867979b"},
 "7c1bfea8d5e4":{"u":[6,7],"d":"2026-12-01","h":"87ab18ec0fc4"},
+"7c517c1f59d8":{"u":[16,51],"d":"2026-12-02","h":"4b8d130ed5de"},
 "7f64ddf53865":{"u":[9,10],"d":"2026-12-01","h":"02ab1cc356ef"},
 "86e3a400e5e2":{"u":[15],"d":"2026-12-01","h":"84553e401861"},
 "8797408b4a4a":{"u":[4],"d":"2026-12-01","h":"b3a910c0e6c8"},

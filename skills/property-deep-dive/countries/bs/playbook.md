@@ -161,7 +161,7 @@ The Bahamas operates an **Economic Permanent Residence (EPR)** route administere
 - **Crown Land**: state-owned land; lease terms 21 / 99 years typical; buyback/extension at Crown discretion
 - **IPLA Registration / Permit**: post- or pre-completion filing for international buyers
 - **Real Property Tax (RPT)**: annual tax, banded by use + value
-- **VAT-on-Conveyance**: the transaction tax that replaced stamp duty on land transfers (10% flat for foreign buyers; 2.5–10% by value band for Bahamian buyers)
+- **VAT-on-Conveyance**: the transaction tax that replaced stamp duty on land transfers (10% flat for foreign buyers; 2.5–10% by value band for Bahamian buyers) (VAT Act Third Schedule items (2) and (3A); see `--tax`)
 
 ---
 
@@ -320,7 +320,7 @@ This is the **structural appeal of Bahamian property** for international buyers 
 ### Future risk
 
 - **OECD Pillar Two DMTT 15%** for large MNEs — enacted by the Domestic Minimum Top-Up Tax Act 2024; verify scope if structuring through a multinational.
-- **VAT on residential conveyance** — has been adjusted twice since 2018; further changes plausible in budgets.
+- **VAT on residential conveyance** — changed several times since 2019 (VAT replaced stamp duty on land transfers on 1 Jul 2019; the VAT (Amendment) Act 2022 replaced the Third Schedule from 1 Jul 2022; the VAT (Amendment) Act 2023 set a flat 10% for foreign persons from 1 Jul 2023); further changes plausible in budgets.
 - **VAT on transfers into family trusts — announced, not legislated** (news only, as at 2026-12-01): on 23 Sep 2026 (AIBT Nassau Conference) the Minister of Economic Affairs announced that VAT will be removed from trust services at the end of 2026 and from transfers of property into trusts for specified classes of beneficiaries, including family members; restated 19 Oct 2026. On 12 Nov 2026 [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/11/bahamas-vat-trust-services-real-property-transfers.html) still reported the guidance and legislative amendments as "planned before year-end". Until an amending Act is gazetted, a conveyance into a trust stays VAT-chargeable; arm's-length foreign purchases are outside the announcement and stay at the flat 10% VAT-on-Conveyance ([ZNS](https://znsbahamas.com/government-to-remove-vat-from-trust-services-and-launch-family-office-programme), [Eye Witness News](https://ewnews.com/government-targets-asian-wealth-with-special-investment-agreements-for-family-offices); see `shared/regulatory-watch.md` BS).
 - **Foreign-owner RPT differential** — has been a recurring policy-debate item; current foreign-owner vacant-land rates may be revised.
 - **Hurricane levy** debated periodically — not enacted.
