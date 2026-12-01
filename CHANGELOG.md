@@ -263,6 +263,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Budapest's District VIII has adopted its short-let caps ([#612](https://github.com/soreavis/property-deep-dive/pull/612)) — by @soreavis
 
+- chore(deps): bump the actions-minor-patch group with 8 updates ([#619](https://github.com/soreavis/property-deep-dive/pull/619)) — by @dependabot[bot]
+
 ## [2026.10.0] - 2026-10-23
 
 ### Added
