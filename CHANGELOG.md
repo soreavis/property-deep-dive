@@ -54,6 +54,7 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 ### Fixed
 
+- **The monthly maintenance plan no longer fails after printing its plan, and has 180 minutes to run.** In `source-verify.yml`, `tee _ci/plan.txt` opened its file before `maintain.py` had created `_ci/`, so the job's first scheduled run (2 Dec) exited 1 after printing the whole plan, with no step summary and no worklist artifact. The Plan step now creates `_ci` first. That run used 57 of its 60 minutes for the 54 countries in the evidence ledger, about one minute each, so the limit is now 180 minutes, an estimate from that one run.
 - **Tier-B refresh of BS CN CV HK HU IL JP KH KR MU NZ SG TW UZ: 1,069 refuted changes; no playbook re-dated.** All 14 were past the 180-day cadence. Hungary's 5 % VAT on new homes no longer ends on 31 Dec 2026 (Act LXXX of 2026 § 122), the Bank of Korea raised its base rate to 3.25 % on 26 Nov 2026, and an individual letting a home in mainland China pays 10 % IIT and 4 % house property tax on the rent, not 20 % and 12 %. Each playbook keeps its date: at least one fast section stays open in each.
 
 ## [2026.12.0] - 2026-12-01
