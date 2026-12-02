@@ -15,8 +15,8 @@ For each new money or percentage figure of a patch:
                 says a lot.
   * ungrounded  anything else, on a page the script could read.
 
-A quote copied from the page is checked by k-gram containment (Broder 1997), which survives
-reflowed whitespace and fails on invented text.
+A quote copied from the page must stand on it as one run of words, numbers and symbols, so
+reflowed whitespace does not matter and a changed, added or dropped word does.
 
 This is a second key, not the main defence. On 691 raw proposals of the 2026-10-23 gap run it
 flagged 16 and confirmed no digit error, while refuters caught 149 issues, mostly of scope, date
@@ -31,6 +31,7 @@ import itertools
 import operator
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 _spec = importlib.util.spec_from_file_location("evidence_ledger", Path(__file__).parent / "evidence-ledger.py")
@@ -44,7 +45,23 @@ RAW_NUMBER = re.compile(r"(\d[\d.,   ]*\d|\d)\s?(k|m|bn|million|billion)?\b",
 SCALE = {"k": 1e3, "m": 1e6, "million": 1e6, "bn": 1e9, "billion": 1e9}
 LABELLED = re.compile(r"(~|≈|\best\.|\bcomputed\b|\bverify (at|with)\b|data not publicly available)", re.I)
 OPS = (operator.add, operator.sub, operator.mul, operator.truediv)
-MAX_OPERANDS, QUOTE_K, QUOTE_MIN = 10, 5, 0.8
+MAX_OPERANDS = 10
+# Thai, Lao, Burmese and Khmer letters and marks, kana and Han: scripts written without spaces between words, so one
+# unit per character and a quote may start or end at any word. Their punctuation (។ ။) is not a unit, but the Burmese
+# particles ၌ ၍ ၎ ၏ (at, and, it, of) are, and so are the kana block's ・ and ゠, so ・動産 quoted from ・不動産 is held;
+# as punctuation they rescued no real quote.
+UNSPACED = "\u0e00-\u0e4e\u0e80-\u0eff\u1000-\u1049\u104c-\u104f\u1780-\u17d3\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
+# Symbols, combining marks, % ‰ and ‱ are units too: < is not >, € not $, दिन (day) not दीन (poor).
+# | is not: agents put it between the cells of a table row they quote.
+SIGNS = "".join(c for c in map(chr, range(0x10000)) if unicodedata.category(c)[0] in "MS" and c != "|") + "%‰‱"
+# A number keeps its sign and inner punctuation: -0.5, 1-5, 1/2 and 1,500 are not 0.5, 1.5, 1.2 and 1.500.
+UNIT = re.compile(rf"(?:(?<![^\W{UNSPACED}])-)?\d+(?:[.,/~-]\d+)*|[{UNSPACED}]|[^\W\d{UNSPACED}]+|[{re.escape(SIGNS)}]")
+# Dash and minus forms and ▲△ (a Japanese minus) read as -, ％ ﹪ ٪ as %, the Arabic ؉ ؊ as ‰ ‱, and the Arabic
+# decimal and thousands separators as . and ,; a zero-width space is dropped.
+FOLD = str.maketrans("\u2212\u2013\u2014\uff0d\u2010\u2011\u25b2\u25b3\uff05\ufe6a\u066a\u0609\u060a\u066b\u066c",
+                     "--------%%%‰‱.,", "\u200b")
+# The minus sign and ▲△ keep their number across a space, as tables print them (▲ 0.5); a dash does not.
+SPACED_SIGN = re.compile(r"([\u2212\u25b2\u25b3])[^\S\n]+(?=\d)")
 
 
 def readings(token: str) -> list[float]:
@@ -131,13 +148,13 @@ def derivable(intervals: list[tuple[float, float]], operands: list[float]) -> bo
     return any(inside(x) for x in expressions([o for o in operands if not inside(o)]))  # never from itself
 
 
-def containment(quote: str, text: str) -> float:
-    """Share of the quote's word k-grams found on the page."""
-    def grams(s: str) -> set[tuple[str, ...]]:
-        words = re.findall(r"\w+", s.casefold())
-        return {tuple(words[i:i + QUOTE_K]) for i in range(max(len(words) - QUOTE_K + 1, 1))}
-    q = grams(quote)
-    return len(q & grams(text)) / len(q) if q else 0.0
+def on_page(quote: str, text: str) -> bool:
+    """The quote's units stand on the page as one run. A unit is a word, a number with its minus sign
+    and inner punctuation, a character of UNSPACED or one of SIGNS, after NFC (some PDFs print
+    compatibility ideographs), SPACED_SIGN, FOLD and casefold; spaces, line breaks and other
+    punctuation are not."""
+    units = lambda s: " ".join(UNIT.findall(SPACED_SIGN.sub(r"\1", unicodedata.normalize("NFC", s)).translate(FOLD).casefold()))
+    return f" {units(quote)} " in f" {units(text)} "
 
 
 def readable(fr) -> bool:
@@ -173,6 +190,6 @@ def audit_patch(item: dict, fetches: dict) -> dict:
                 findings.append({"figure": v["raw"], "kind": "near miss" if miss else "ungrounded", "page_has": miss[:3]})
     for e in evidence:
         q, fr = e.get("quote"), fetches.get(e.get("url"))
-        if q and readable(fr) and containment(q, fr.text) < QUOTE_MIN:
+        if q and readable(fr) and not on_page(q, fr.text):
             findings.append({"figure": q[:60], "kind": "quote not on page", "url": e["url"]})
     return {"status": "FLAGGED" if findings else "CLEAN", "findings": findings}
