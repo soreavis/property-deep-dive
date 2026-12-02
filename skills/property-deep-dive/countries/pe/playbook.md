@@ -605,7 +605,7 @@ Peru has 28 of the 32 Holdridge life zones — extreme heterogeneity:
 ### Trampas
 
 - **Mortgage in USD if income in PEN**: Risk de cambio (PEN volatility 3.50-4.10 vs USD desde 2020 — históricamente más estable que LATAM peers, pero managed-float). SBS recomienda match currency to income.
-- **Tasa fija vs variable**: variable atada a TCP del banco; 2024-2026 BCRP mantuvo rate cuts — verificar sensitividad a TIR.
+- **Tasa fija vs variable**: variable atada a TCP del banco; BCRP rate cuts Sep 2023–Sep 2025, then a rise to 4.50 % from 13 Nov 2026 (2026 data, source BCRPData series PD12301MD) — verificar sensitividad a TIR.
 - **Seguro desgravamen + seguro contra todo riesgo (SCTR vivienda)**: obligatorio con hipoteca; ~0.04-0.08 % mensual sobre saldo.
 - **CTS + AFP fondos**: pueden usarse para downpayment hipotecario (Ley 30908 + amendments) — verificar reglas vigentes con AFP/SBS.
 
@@ -875,7 +875,7 @@ Peru as of 2026-05 has **no dedicated digital-nomad visa** comparable to Portuga
 - **GDP growth 2024**: ~2.8 % (BCRP / INEI estadísticas anuales) — recovering from 2023 contraction (-0.6 %) post-political-crisis 2022-23.
 - **GDP growth 2025 est.**: ~2.5-3.5 % (BCRP Reporte de Inflación Q4 2025 — verify current).
 - **Inflation (IPC Lima Metro)**: ~2.0-2.5 % YoY 2025 (within BCRP 1-3 % target).
-- **BCRP policy rate**: ~4.25 % (Q4 2025 — verify monthly Programa Monetario `https://www.bcrp.gob.pe/`).
+- **BCRP policy rate**: 4.50 % from 13 Nov 2026, up from 4.25 % (2026 data, source BCRPData series PD12301MD `https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD12301MD/html` — verify monthly Programa Monetario `https://www.bcrp.gob.pe/`).
 - **Unemployment (urbano)**: ~6-7 % INEI ENAHO; informal employment ~70 %.
 - **PEN/USD**: ~3.50-3.85 range Q4 2025.
 - **Soberano risk (EMBI+ Peru)**: ~150-200 bps over US Treasury (verify daily).

@@ -651,7 +651,7 @@ SAMA's USD foreign reserves ≈ USD 437B (Q4 2025; IMF data) supported by **hydr
 ### Capital controls
 
 - **No restrictions on outbound FX** for residents + non-residents (post-1986 liberalization)
-- **AML / source-of-funds** requirements stringent: SAMA + ZATCA + Saudi Financial Intelligence Unit (SAFIU) require declaration for transfers >SAR 60,000 ($16,000) — under [AML Law 1439 AH (2017)](https://laws.moj.gov.sa/)
+- **AML / source-of-funds** requirements stringent: SAMA + ZATCA + Saudi Financial Intelligence Unit (SAFIU) require declaration of cross-border currency, bearer instruments, gold and jewellery worth SAR 40,000 or more (≈ $10,700; was SAR 60,000) per [ZATCA](https://zatca.gov.sa/en/eServices/Pages/eServices-217.aspx) (2026 data) — under [AML Law 1439 AH (2017)](https://laws.moj.gov.sa/)
 - **Real-estate transactions** require source-of-funds documentation (bank statements, employment, prior asset sale) — enforced at MOJ Notary
 
 ---

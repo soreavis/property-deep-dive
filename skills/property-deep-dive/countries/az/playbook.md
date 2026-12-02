@@ -190,7 +190,7 @@ A 200 m² Baku Sahil flat, AZN 1.2 million market value, cadastral value AZN 800
 - Cash payments by legal entities: capped per Cabinet Decision on Cash Discipline; **AZN 30,000** per transaction is the residential-resale practical ceiling (Decree on Cash Operations 2016 — verify current cap)
 - Bank-to-bank wire is the standard channel for any transaction > AZN 10,000
 - Notaries are AML "obligated entities" under **Law on Prevention of Money Laundering and Financing of Terrorism No. 767-IIIQ of 2009** — must verify source of funds; PEP screening mandatory
-- **Financial Monitoring Service (FMS / FIU-Azerbaijan)** — a **standalone public legal entity since Presidential Decree No. 95 of 25 May 2018** (it sat under the Central Bank only from its creation by Decree No. 66 of 23 Feb 2009, and under the Financial Markets Supervision Authority from 3 Feb 2016): `https://fiu.gov.az/` — AML/CFT supervision, national risk assessment, red flags and reports. **CBAR** (`https://www.cbar.az/`) is the separate banking regulator (2026 data, source FMS; 2026-09-18 verified)
+- **Financial Monitoring Service (FMS / FIU-Azerbaijan)** — a **standalone public legal entity since Presidential Decree No. 95 of 25 May 2018** (it sat under the Central Bank only from its creation by Decree No. 66 of 23 Feb 2009, and under the Financial Markets Supervision Authority from 3 Feb 2016): `https://fiu.gov.az/` — AML/CFT supervision, national risk assessment, red flags and reports. **CBAR** (`https://www.cbar.az/`) is the separate banking regulator (2026 data, source [FMS — About](https://fiu.gov.az/en/about); 2026-09-18 verified)
 
 ### Future risk
 
@@ -1003,7 +1003,7 @@ AZ is a **niche** retirement destination — primarily for diaspora-return + Rus
 | **RSSC (rssc.az) — Republic Seismological Survey Center** | Seismic hazard data |
 | **FHN (fhn.gov.az) — Ministry of Emergency Situations** | Emergency response, hazard maps |
 | **ANAMA (anama.gov.az)** — Mine Action Agency | Karabakh + East Zangezur de-mining clearance certificates |
-| **FMS (fms.gov.az)** — Financial Monitoring Service | AML if anomaly suspected in cadastre/notary chain |
+| **FMS (fiu.gov.az)** — Financial Monitoring Service | AML if anomaly suspected in cadastre/notary chain |
 | **Tariff Council (tariffcouncil.gov.az)** | Utility tariff verification |
 | **State Tourism Agency (tourism.gov.az)** | STR classification certificate |
 | **SOFAZ (oilfund.az)** | Oil-revenue stabilisation context |

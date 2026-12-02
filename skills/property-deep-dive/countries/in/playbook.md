@@ -247,7 +247,7 @@ The **Foreign Exchange Management Act 1999** + **FEMA (Acquisition and Transfer 
 | **Delhi MCD** (post-trifurcation reunification 2022) | ARV × Rate | ~6–12 % of ARV (Category A–H zones) | [`https://mcdonline.nic.in/`](https://mcdonline.nic.in/) |
 | **Bengaluru BBMP** | Unit Area / zonal slabs | ~25–50 % of UAS-derived rate × built-up (varies by zone A–F) | [`https://bbmp.gov.in/`](https://bbmp.gov.in/) |
 | **Hyderabad GHMC** | ARV (Annual Rental Value) | ~17 % of ARV (slab-based) | [`https://www.ghmc.gov.in/`](https://www.ghmc.gov.in/) |
-| **Chennai Corporation** | ARV-based half-yearly | ~6.62–12.40 % of half-year ARV | [`https://chennaicorporation.gov.in/gcc/department/revenue`](https://chennaicorporation.gov.in/gcc/department/revenue) |
+| **Chennai Corporation** | ARV-based half-yearly | 12.40 % of annual rental value per half-year (9 % general + 2.5 % education + 0.9 % library cess) | [`https://chennaicorporation.gov.in/gcc/department/revenue`](https://chennaicorporation.gov.in/gcc/department/revenue) |
 | **Kolkata KMC** | Unit Area Assessment (since 2017 for new, ARV legacy) | varies per ward | [`https://www.kmcgov.in/`](https://www.kmcgov.in/) |
 | **Pune PMC** | Capital value (since 2020-21) | ~0.30–0.80 % of capital value | [`https://propertytax.punecorporation.org/`](https://propertytax.punecorporation.org/) |
 | **Ahmedabad AMC** | Carpet area-based | per-sqm slab × built-up × factors | [`https://ahmedabadcity.gov.in/`](https://ahmedabadcity.gov.in/) |

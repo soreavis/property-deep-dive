@@ -161,7 +161,7 @@ For each country, primary macro sources:
 | **TCMB (Turkey)** | 36.00% | cut 100 bp from 37% at PPK 22 Oct 2026 (TCMB 2026-45; 37% had applied from 23 Jan 2026); eased from 50% Mar-2024 peak; next PPK 10 Dec 2026 — verify against latest TCMB MPC |
 | **CBUAE (UAE)** | ~4.40% (EIBOR-aligned) | Fed-bound via AED/USD peg 3.6725 |
 | **BoJ (Japan)** | 1.25% | 0.50% (Jan 2025) → 0.75% (Dec 2025) → 1.0% (16 Jun 2026) → 1.25% (18 Sep 2026, effective 24 Sep 2026; 2026 data, source BoJ MPM k260918a); held at 1.25% on 30 Oct 2026 (8-1; 2026 data, source BoJ MPM k261030a); first hike cycle since 2007 — next MPM 17-18 Dec 2026 |
-| **BoT (Thailand)** | 2.50% | hold; cut path debated as THB strengthens |
+| **BoT (Thailand)** | 1.00% | hold since the 25 bp cut of 25 Feb 2026 (1.25% → 1.00%); held again at the 28 Oct 2026 MPC (2026 data, source bot.or.th MPC decisions 1/2026 and 5/2026) |
 | **BCRD (DR)** | 6.00% est. | gradual easing; verify latest BCRD comunicado |
 | **BanRep (Colombia)** | ~9.00% est. | mid-cycle cuts from 13.25% peak (Dec 2023) — verify |
 | **BCU (Uruguay)** | 8.50% est. | hold; TPM in restrictive territory — verify |
@@ -186,7 +186,7 @@ For each country, primary macro sources:
 | **BNM (Moldova)** | 6.50% est. | hold/easing trajectory post-2022 inflation peak — verify next BNM MPC https://www.bnm.md |
 | **QCB (Qatar)** | 4.60% (QMR lending rate; QMR deposit 4.10%, repo 4.35% — each +25 bp, effective 17 Sep 2026 per the QCB policy-rate panel, after the [QCB MPC resolution of 16 Sep 2026](https://www.qcb.gov.qa/en/News/Pages/16sep2026.aspx)) | Fed-bound via QAR/USD peg 3.64 since 2001 (2026-10-23 verified, qcb.gov.qa) |
 | **SAMA (Saudi Arabia)** | ~5.50% est. (SAMA Repo) | Fed-bound via SAR/USD peg 3.75 since 1986 — verify https://www.sama.gov.sa |
-| **BCRP (Peru)** | ~4.25% est. | mid-cycle cuts from 7.75% peak (2023) — verify https://www.bcrp.gob.pe |
+| **BCRP (Peru)** | 4.50% | raised +0.25pp from 4.25%, in effect from 13 Nov 2026 (2026 data, source BCRPData series PD12301MD); earlier cuts from the 7.75% peak (2023) — verify https://www.bcrp.gob.pe |
 | **BCE (Ecuador)** | n/a (USD adopted Sep 2000) | Fed-bound; no monetary independence — verify https://www.bce.fin.ec |
 | **BCP (Paraguay)** | ~6.00% est. | hold; CPI ~4% Q1 2026 — verify https://www.bcp.gov.py |
 | **CBA (Armenia)** | ~7.00% est. | gradual cuts as CPI near target — verify https://www.cba.am |
@@ -356,7 +356,7 @@ Approximate (verify on FRED / Refinitiv / each central bank's website):
 - VN (SBV accommodative; ~6% GDP)
 - ID (BI 6% holding; ~5% GDP)
 - MY (BNM OPR 3% steady; ~5% GDP)
-- TH (BoT 2.5% steady; ~3% GDP)
+- TH (BoT 1.0% steady since the Feb 2026 cut; ~3% GDP)
 - MA (BAM 2.5% stable)
 - DO (BCRD easing)
 
@@ -378,6 +378,7 @@ Approximate (verify on FRED / Refinitiv / each central bank's website):
 - TN (BCT 8.00% post-2022-23 inflation shock; CPI 7-8%; IMF EFF SUSPENDED Mar 2024)
 - AM (CBA ~7.00% gradual cuts as CPI near target)
 - AZ (CBAR 6.5% from 24 Sep 2026; AZN de-facto pegged USD)
+- PE (BCRP 4.50% from 13 Nov 2026, raised from 4.25%, the first rise since Jan 2023, after cuts from the 7.75% peak of 2023; 2026 data, source BCRPData series PD12301MD)
 
 ### Stable / pegged (additional Tier-4)
 - QA (QAR pegged USD 3.64 since 2001 — Fed-bound)
@@ -385,7 +386,6 @@ Approximate (verify on FRED / Refinitiv / each central bank's website):
 - EC (USD adopted Sep 2000 — Fed-bound, no monetary independence)
 
 ### Recovery / cutting (additional Tier-4)
-- PE (BCRP ~4.25% mid-cycle cuts from 7.75% peak 2023)
 - PY (BCP ~6.00% hold)
 
 ### Tier-5 additions (2026-05-01)
@@ -471,7 +471,7 @@ The 18 countries below were added to the skill in 2026-Q1/Q2 (Tier-1 PR #57; Tie
 
 **JP** — CPI ~2-3% (BoJ 2% target met first sustained period since 1990s); GDP ~1% (slow); BoJ policy rate 1.25% (NIRP exit Mar 2024 → 0.50% Jan 2025 → 0.75% Dec 2025 → 1.0% Jun 2026 → 1.25% 18 Sep 2026, effective 24 Sep 2026; 2026 data, source BoJ MPM k260918a https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf); 10y JGB ~1.50%. Macro flag: **post-NIRP normalization** — first sustained tightening cycle since 2007.
 
-**TH** — CPI ~1-2% (sub-target); GDP ~3% (2025); BoT 2.50% (hold; cut path debated); 10y THB ~2.50%. Macro flag: **stable / soft expansion**, THB strengthening.
+**TH** — CPI ~1-2% (sub-target); GDP ~3% (2025); BoT 1.00% (hold since the 25 Feb 2026 cut; held again 28 Oct 2026); 10y THB ~2.50%. Macro flag: **stable / soft expansion**, THB strengthening.
 
 **DO** — CPI ~3-5%; GDP ~5% (2025 est.); BCRD ~6.00% est. (gradual easing); 10y DOP ~11%, USD eurobonds ~7-8%. Macro flag: **stable expansion**, BB-rated.
 
@@ -527,7 +527,7 @@ The 18 countries below were added to the skill in 2026-Q1/Q2 (Tier-1 PR #57; Tie
 
 **SA** — CPI ~2.0% est. (Q1 2026 — verify GASTAT https://www.stats.gov.sa); GDP ~3-4% (2025 est. — non-oil sector growing under Vision 2030 mega-projects: NEOM, Diriyah, Red Sea, Riyadh expansion); SAMA Repo ~5.50% est. (Fed-bound via SAR/USD peg 3.75 since 1986 — verify https://www.sama.gov.sa); 10y SAR ~5%; USD eurobonds ~UST + 50-80 bps; A-rated. Macro flag: **stable / pegged via USD**, Vision 2030 mega-project capex driving Riyadh + Jeddah + Eastern Province; aridification + extreme heat (50°C+) infra-stress.
 
-**PE** — CPI ~2.5% est. (Q1 2026 — within BCRP 1-3% target; verify INEI https://www.inei.gob.pe); GDP ~3% (2025 est. — recovery post-2023 contraction); BCRP ~4.25% est. (mid-cycle cuts from 7.75% peak 2023 — verify https://www.bcrp.gob.pe); 10y PEN ~6.50%; USD eurobonds ~5-6%; BBB-rated. Macro flag: **cutting cycle**, IG-rated, Pacific Ring of Fire seismic + Andean glacier retreat physical-risk overlay.
+**PE** — CPI ~2.5% est. (Q1 2026 — within BCRP 1-3% target; verify INEI https://www.inei.gob.pe); GDP ~3% (2025 est. — recovery post-2023 contraction); BCRP 4.50% from 13 Nov 2026 (raised from 4.25%, the first rise since Jan 2023, after cuts from the 7.75% peak of 2023; 2026 data, source BCRPData series PD12301MD — verify https://www.bcrp.gob.pe); 10y PEN ~6.50%; USD eurobonds ~5-6%; BBB-rated. Macro flag: **cutting cycle Sep 2023–Sep 2025, then a 25 bp rise in Nov 2026**, IG-rated, Pacific Ring of Fire seismic + Andean glacier retreat physical-risk overlay.
 
 **EC** — CPI ~1.5% est. (Q1 2026 — USD-dollarized low-CPI regime; verify INEC https://www.ecuadorencifras.gob.ec); GDP ~1-2% (2025 est. — security-crisis + drought-driven energy rationing 2024); BCE n/a (USD adopted Sep 2000 — Fed-bound, no monetary independence); 10y USD eurobonds ~9% est., distressed-trading post-2024 default proximity — verify; B-/CCC. Macro flag: **USD-dollarized, sovereign-distress** — 2024 violent-crime peak Guayaquil/Esmeraldas/Manta + Cotopaxi/Tungurahua/Reventador volcanic + INOCAR tsunami coastal exposure.
 

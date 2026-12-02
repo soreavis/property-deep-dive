@@ -204,7 +204,7 @@ These are **listing-side asking prices** sampled from OpenSooq + Aqar.fm during 
 ### Compute
 
 1. Listing price/m² = listing JOD ÷ built-up m² (`المساحة المبنية`). **Clarify built-up vs. net usable** — Jordanian listings often advertise built-up incl. shared walls; net usable can be 10–20% smaller.
-2. Convert to USD at the **CBJ peg rate** (`https://www.cbj.gov.jo/`) — pegged at 1 JOD = 1.41 USD; the rate has been stable since 1995 and has no parallel-market premium.
+2. Convert to USD at the **CBJ peg rate** (`https://www.cbj.gov.jo/EN/Pages/Overview_of_the_Central_Bank_of_Jordan`: central rate 709 fils/USD) — pegged at 1 JOD = 1.41 USD; the rate has been stable since 1995 and has no parallel-market premium.
 3. Compare against the asking-side band table above for the relevant market.
 4. **Trap — gross floor area inflation**: developers may quote "shaqqa shamil" (apartment incl. shared services share) instead of net useable. Always ask for the deed-registered area (`المساحة في السند`).
 5. **Trap — common-area allocation**: Jordanian condos allocate land share by built area; the allocated land share affects re-sale value if the building is later redeveloped. Verify in the deed.
@@ -303,20 +303,20 @@ For a 250 m² villa in Abdoun (Zone A) at ~JOD 2.5/m²/year:
 
 ### Capital gains tax (on sale)
 
-- **Jordan does NOT levy capital gains tax on real estate sales by individuals** (Income Tax Law 38/2018 as amended). Source: ISTD `https://www.istd.gov.jo/`.
+- **Jordan does NOT levy capital gains tax on real estate sales by individuals** (Income Tax Law 34/2014 as amended by Law 38/2018; art. 4(a)(5) exempts capital gains realised in Jordan except on depreciable assets and specified company cases). Source: ISTD income tax law search `https://www.istd.gov.jo/AR/List/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84` + ISTD income tax laws list `https://www.istd.gov.jo/AR/Pages/2022_%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84`.
 - **Corporate sellers** are subject to corporate income tax on RE gains (typically 20% — verify rate at ISTD).
 - **Implication for foreign buyers**: a 0% individual CGT exit is uniquely favourable in MENA — it offsets the ~10–13% entry friction over a multi-year hold.
 
 ### VAT / General Sales Tax (GST)
 
-- **Standard GST rate**: **16%** on most goods + services (Jordanian GST Law). Source: ISTD `https://www.istd.gov.jo/`.
+- **Standard GST rate**: **16%** on most goods + services (General Sales Tax Law of 1994, art. 6(a)). Source: ISTD sales tax law search `https://www.istd.gov.jo/AR/List/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA`.
 - **First-sale residential by developer**: **5% reduced rate** under recent reforms (verify currency at ISTD).
 - **Resale residential**: **0% GST** (out of scope; Property Sales Tax applies instead).
 - **Commercial property new development**: 16% GST may apply to first sale.
 
 ### Income tax on rental (foreigner / non-resident)
 
-- **Non-resident landlords** taxed under Jordanian Income Tax Law 38/2018 + amendments. Rental income from Jordanian real estate is Jordan-sourced → taxable in Jordan regardless of landlord residency.
+- **Non-resident landlords** taxed under Jordanian Income Tax Law 34/2014 as amended by Law 38/2018. Rental income from Jordanian real estate is Jordan-sourced → taxable in Jordan regardless of landlord residency.
 - **Withholding**: **10% withholding tax** typical on gross rental paid to non-resident landlord (verify current at ISTD).
 - **Resident progressive PIT brackets**: **5–30%** across bands. Source: ISTD `https://www.istd.gov.jo/Pages/Income-Tax.aspx`.
 - **Maintenance/expense allowance**: deduction available; verify percentage at ISTD.
@@ -328,7 +328,7 @@ For a 250 m² villa in Abdoun (Zone A) at ~JOD 2.5/m²/year:
 
 ### Confidence
 
-**MEDIUM-HIGH** for the legal framework (Building & Land Tax Law, Income Tax Law 38/2018, 9% Property Sales Tax — all primary government sources). **MEDIUM** for exact rate values per municipality — GAM zone rates vary and have been adjusted multiple times.
+**MEDIUM-HIGH** for the legal framework (Building & Land Tax Law, Income Tax Law 34/2014 as amended by Law 38/2018, 9% Property Sales Tax — all primary government sources). **MEDIUM** for exact rate values per municipality — GAM zone rates vary and have been adjusted multiple times.
 
 ---
 

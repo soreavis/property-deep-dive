@@ -152,7 +152,7 @@ KZ underwent a **major tax reform in 2025**:
   - **VAT**: standard rate **raised from 12 % to 16 %** from 1 January 2026 (reduced 5 % rate for medicines/medical services in 2026, rising to 10 % in 2027; periodicals 10 %; book publishing exempt) (2026-05-27 verified, source [vatcalc.com Kazakhstan VAT rise](https://www.vatcalc.com/kazakhstan/kazakh-vat-rise-back-on/) + Astana Times)
   - **VAT registration threshold**: reduced from **20,000 MCI → 10,000 MCI** from 1 Jan 2026 (~KZT 43.25 M / ~$90k at MCI 4,325 — significantly more STR landlords pulled into VAT net) (2026-05-27 verified, source [VATupdate](https://www.vatupdate.com/2025/08/13/kazakhstan-lowers-vat-registration-threshold-new-tax-code-amendments-effective-january-2026/))
   - **Social tax (СН)**: standard rate **cut from 11 % to 6 %** from 1 January 2026 under new Tax Code [K2500000214](https://adilet.zan.kz/rus/docs/K2500000214) (Law 214-VIII ZRK signed 18 July 2025) — but the old offset reducing social tax by social contributions is **eliminated**, and **employer compulsory pension contribution (ОПВР)** rises from 2.5 % → 3.5 % in 2026 on a 2024-2028 phased trajectory (1.5 % 2024 → 2.5 % 2025 → 3.5 % 2026 → 4.5 % 2027 → 5 % 2028) — net employer payroll burden roughly unchanged. Sectoral rates: agricultural producers 1.8 %; ИП 2 MCI/month for self + 1 MCI/employee; крестьянские хозяйства 0.6/0.3 MCI; special-tax-regime users (simplified declaration, self-employed) exempt. (2026-05-27 verified, sources [State Revenue Committee Kostanay](https://kst.kgd.gov.kz/ru/news/socialnyy-nalog-izmeneniya-po-ischisleniyu-s-2026-goda-12-162396) + [ENPF on ОПВР trajectory](https://www.enpf.kz/en/press-center/news/282170/))
-  - Preserves: 15 % CIT for manufacturing/social-sector reduced rate; 20 % standard CIT; 1 % patent-regime PIT for individual landlords
+  - Preserves: 20 % standard CIT (reduced rates are now 3 % for agricultural producers, 6 % for agricultural cooperatives and 5 % for social-sector organisations, 10 % from 1 Jan 2027). Drops the 1 % patent regime: from 1 Jan 2026 the special regimes are self-employed, simplified declaration (4 %; maslikhats may move it by up to 50 %) and farm (2026 data, sources [KGD Shymkent, 23 Jan 2026](https://www.gov.kz/org/kgd-shymkent/press/news/details/1146580?directionId=_11536&lang=ru) + Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 
 ### Annual property tax — Property Tax (Налог на имущество / Мүлік салығы)
 
@@ -259,18 +259,18 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
    - Source: [BCC Bank — How to legally rent out an apartment](https://www.bcc.kz/en/bcc-journal/rent-out-apartment/)
    - **Non-resident landlord**: **10 %** WHT on KZ-source rental (Tax Code Art. 644)
 
-2. **Patent regime (Патент)** — for individual entrepreneur (IE / ИП / Жеке кәсіпкер) operating without employees:
+2. **Patent regime (Патент)** — **2025 and earlier; no patent regime under the new Tax Code from 1 Jan 2026** (patent IEs deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime) — for individual entrepreneur (IE / ИП / Жеке кәсіпкер) operating without employees:
    - **1 % of gross income** + minimal social contributions
    - Cap: annual revenue ≤ **3,528 MCI** (~KZT 13.87 M / ~$29k for 2025 MCI)
    - No VAT, no employees, single-owner only
    - Filing via E-Salyq Business app monthly
-   - Source: [BCC Bank rental guide]
+   - Source: [BCC Bank rental guide]; 2026 change: Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru) (Tax Code art. 840)
 
 3. **Simplified declaration regime (Упрощёнка / СНР)** — IE with employees allowed:
-   - **3 % combined** (1.5 % PIT + 1.5 % social tax) on turnover
-   - Cap: annual revenue ≤ **24,038 MCI** (~KZT 94.5 M / ~$197k); via TIS online cash-register up to **94,086 MCI** (~KZT 369.9 M)
+   - **3 % combined** (1.5 % PIT + 1.5 % social tax) on turnover; under the new Tax Code from 1 Jan 2026: **4 %** (local maslikhats may lower or raise it by up to 50 %)
+   - Cap: half-year revenue ≤ **24,038 MCI** (~KZT 94.5 M / ~$197k); via TIS online cash-register up to **94,086 MCI** (~KZT 369.9 M) per half-year; under the new Tax Code from 1 Jan 2026: income ≤ **600,000 MCI** per calendar year, with no limit on employees
    - Filing via Form 910 semi-annually
-   - Source: [BCC Bank rental guide]
+   - Source: [BCC Bank rental guide]; 2025 half-year cap: Ministry of National Economy, [gov.kz](https://www.gov.kz/org/economy/documents/details/808324?lang=ru); 2026 rate and cap: Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru) (Tax Code arts. 723 and 726)
 
 4. **Self-employed regime (Единый совокупный платёж — ЕСП / Salyk)** — pre-2026; 2026 change:
    - **2025**: ESP = 1 MCI/month if income <KZT 1.25 M/month
@@ -278,7 +278,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
    - Simplified for low-income occasional landlords
    - Source: [Moore Kazakhstan tax 2025 changes](https://kazakhstan.moore-global.com/tax-legislation-changes-effective-from-2025/)
 
-> The **patent regime (1 % of gross)** is the canonical low-tax path for a single-property foreign landlord with PRP — but requires IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) monthly filings. The **Form 270.00 PIT path (10 %)** is simpler administratively (annual return only) but doubles the tax cost.
+> The **patent regime (1 % of gross)** was the canonical low-tax path for a single-property foreign landlord with PRP until 2025, but the new Tax Code has no patent regime from 1 Jan 2026: patent IEs were deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime (4 %; maslikhats may move it by up to 50 %), which also needs IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) filings (Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru)). The **Form 270.00 PIT path (10 %)** is simpler administratively (annual return only).
 
 ### Short-term rentals (STR / Airbnb / Booking)
 
@@ -287,8 +287,8 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
 #### Tax classification
 
 - **Individual operating informally**: 10 % PIT on net rental + risk of being reclassified as "entrepreneurial activity" (предпринимательская деятельность) → triggers IE registration + retroactive penalty
-- **IE under Patent (1 %)**: works for STR if cap respected
-- **IE under Simplified (3 %)**: works for STR with employees / higher turnover
+- **IE under Patent (1 %)**: worked for STR if cap respected, until 2025; no patent regime from 1 Jan 2026 (new Tax Code)
+- **IE under Simplified (3 %; 4 % from 1 Jan 2026 under the new Tax Code; maslikhats may move it by up to 50 %)**: works for STR with employees / higher turnover (2026 data, source Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 - **VAT registration**: threshold reduced from **20,000 MCI → 10,000 MCI** from 1 Jan 2026 under the new Tax Code (was ~KZT 78.6 M / ~$164k at 2025 MCI) — VAT standard rate now **16 %** (raised from 12 % on 1 Jan 2026) (2026-07-02 verified, source [eGov.kz Tax Code Q&A](https://egov.kz/cms/en/information/help/tax_code))
 - **Tourist tax / accommodation fee**: **NONE national**; some Almaty + Astana districts experimenting with municipal levies — verify per district akimat before listing
 - **Hotel classification regime**: governed by Law on Tourism Activity No. 211-II of 2001 + Decree on Classification of Accommodation Establishments — applies to formal hotels/hostels; STR apartments mostly outside scope but enforcement tightening 2024 onward
@@ -315,7 +315,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
 
 For an Almaty Bostandyk 2-bed (70 m², asking KZT 55 M / ~$115k) under STR:
 
-| Option | Annual gross (est.) | Net (Patent IE 1 %) | Net (PIT 10 %) |
+| Option | Annual gross (est.) | Net (Patent IE 1 %, 2025 and earlier: no patent regime from 1 Jan 2026) | Net (PIT 10 %) |
 |---|---:|---:|---:|
 | Long-term, KZT 280,000/month | KZT 3.36 M (~$7.0k) | KZT 3.33 M (~$6.9k) | KZT 3.0 M (~$6.3k) |
 | STR 60 % occupancy × KZT 18,000/night | ~KZT 3.94 M (~$8.2k) | ~KZT 3.90 M | ~KZT 3.55 M |
@@ -340,8 +340,8 @@ For an Almaty Bostandyk 2-bed (70 m², asking KZT 55 M / ~$115k) under STR:
 
 - **Individual Entrepreneur (IE — Жеке кәсіпкер / Индивидуальный предприниматель)**: register at any Public Service Centre (ЦОН) in 1–3 days; ~free or KZT 5,000 fee
   - Default tax: **10 % PIT** on net (general regime)
-  - **Patent regime**: 1 % of turnover (≤ 3,528 MCI/yr)
-  - **Simplified regime**: 3 % of turnover (≤ 24,038 MCI/yr; up to 94,086 MCI with TIS)
+  - **Patent regime**: 1 % of turnover (≤ 3,528 MCI/yr), 2025 and earlier; no patent regime under the new Tax Code from 1 Jan 2026
+  - **Simplified regime**: 3 % of turnover (≤ 24,038 MCI per half-year, 2025 data, source Ministry of National Economy, [gov.kz](https://www.gov.kz/org/economy/documents/details/808324?lang=ru); up to 94,086 MCI with TIS); under the new Tax Code from 1 Jan 2026: 4 % (maslikhats may move it by up to 50 %) on income ≤ 600,000 MCI/yr (2026 data, source Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 - **TOO / LLP (Жауапкершілігі шектеулі серіктестік / Товарищество с ограниченной ответственностью)**: register via [eGov](https://egov.kz/) in 1–3 days; minimum capital **0 KZT** (statutory minimum was abolished); 20 % CIT + 5 %/10 % dividend WHT
 - **AIFC participant**: register via AIFC Authority at [aifc.kz](https://aifc.kz/) — English-law, separate tax regime, 0 % CIT until 2066 for qualifying activities (Astana International Financial Centre Constitutional Law No. 438-V of 2015)
 - **Astana Hub participant** (IT/tech only): register at [astanahub.com](https://astanahub.com/en) — **0 % CIT, 0 % VAT, 0 % PIT for resident IT employees, 0 % social tax for foreign employees, 5 % dividend WHT for non-residents** (Tax Code special-purpose articles + Order of Min Finance No. 1287 of 15 Dec 2022; subject to 100 % CIT-exemption rules under draft 2025 confirmation regime — see [Chambers and Partners 12 Nov 2025 article](https://chambers.com/articles/rules-on-cit-exemption-in-astana-hub))
@@ -642,8 +642,8 @@ KZ has a **free-floating tenge** since 20 August 2015 devaluation event. Key dyn
 - **Astana Hub IT regime** (0 % CIT, 0 % VAT, 0 % PIT for resident IT employees, 5 % dividend WHT to non-residents) — extended through 2066
 - **AIFC (Astana International Financial Centre)** — 0 % CIT for qualifying activities through 2066; English-law jurisdiction; AFSA financial regulator; 0 % personal income tax for AIFC body employees (limited scope)
 - **Special Economic Zones (СЭЗ / SEZ)**: 14 SEZs covering tech, manufacturing, port, petrochemical, agro — full or partial CIT/VAT/property tax exemption for in-zone resident activity (Almaty PIT, Astana Hub, Khorgos East Gate, Aktau Seaport, Pavlodar petrochemical, Park of Innovative Technologies "Almaty Tech Garden", etc.)
-- **Patent regime (1 % of turnover)** for IE landlords ≤ 3,528 MCI/yr
-- **Simplified declaration (3 % of turnover)** for IE ≤ 24,038 MCI/yr (94,086 MCI with TIS)
+- **Patent regime (1 % of turnover)** for IE landlords ≤ 3,528 MCI/yr, until 31 Dec 2025; no patent regime under the new Tax Code from 1 Jan 2026
+- **Simplified declaration (3 % of turnover)** for IE ≤ 24,038 MCI per half-year (2025 data, source Ministry of National Economy, [gov.kz](https://www.gov.kz/org/economy/documents/details/808324?lang=ru); 94,086 MCI with TIS); under the new Tax Code from 1 Jan 2026: 4 % (maslikhats may move it by up to 50 %) on income ≤ 600,000 MCI/yr (2026 data, source Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 - **Self-employed regime (4 % from 2026)** for individuals ≤ 1.25 M KZT/month income
 - **Investor visa $300k** (10-year residence, since 10 May 2025) — but real estate is **not a reported qualifying asset** (secondary guides — verify at MFA KZ)
 - **Pension-fund withdrawal for housing**: residents may withdraw portion of UAPF savings exceeding "sufficiency threshold" for housing purchase, mortgage payment, or housing-improvement (since 2021 Tokayev programme) — material demand-side driver of post-2021 price acceleration
