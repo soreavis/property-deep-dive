@@ -11,7 +11,7 @@ ISO2: `sk`. Status: ✅ Fully populated (researched 2026-04).
 - **Cadastre**: **ÚGKK SR** (Úrad geodézie, kartografie a katastra Slovenskej republiky)
 - **Identifier**: parcela číslo + katastrálne územie + obec; LV (list vlastníctva) = title deed
 - **CRITICAL note**: **No transfer tax (nadobúdacia daň) since 2005** — buyer-side costs very low like CZ
-- **Civil code**: based on the older Czechoslovak Občiansky zákonník; reformed but no NOZ-style overhaul like CZ 2014
+- **Civil code**: based on the older Czechoslovak Občiansky zákonník (40/1964 Zb.); a new Občiansky zákonník, zákon č. 260/2026 Z. z. (promulgated 30 Oct 2026), repeals it and takes effect on 1 Jul 2027 (§ 1919, § 1920, source Slov-Lex) — a NOZ-style overhaul like CZ 2014
 - **Bratislava-centric market**: Bratislavský kraj averaged 3,882 €/m² in 2Q 2026, 1.4–2.3× the other seven kraje (1,674 €/m² Nitriansky – 2,796 €/m² Košický) (2026 data, source NBS; ratio computed from kraj averages, flats + houses)
 
 ## Section: `--price`
@@ -534,7 +534,7 @@ Rows marked est. without a tariff calibration are curated market estimates from 
 - **No nadobúdacia daň since 2005** — buyer-side costs very low (~1–2 %); the cheapest-to-buy of the V4 + Western European countries
 - **Daň z nehnuteľností very low** — typically €30–€300/yr (similar to CZ but EUR-denominated)
 - **DPH reform 2025**: standard rate 20 % → 23 %, reduced rates 19 % and 5 % (2026 data, source Finančná správa); the 5 % rate on supply of buildings is a RETAINED pre-2025 rate limited to projects of state-supported rental housing (štátom podporované nájomné bývanie) — it is not a general housing rate, so verify the DPH applicable to a new-build purchase with the developer / Finančná správa
-- **No NOZ-style major civil reform** — older Občiansky zákonník still applies; some "predkupné právo" surprises possible
+- **New civil code from 1 Jul 2027** — zákon č. 260/2026 Z. z. replaces the older Občiansky zákonník from 1 Jul 2027 (§ 1919, § 1920, source Slov-Lex); contracts made before then stay, as a rule, under the old code (§ 1893 (3)); some "predkupné právo" surprises possible
 - **Bratislava market is 1.5–2.5× the rest of SK** — extreme price gradient
 - **Eastern Slovakia (Prešovský/Košický)** — much cheaper but lower liquidity + higher emigration
 - **Tatry chaty** — special restrictions (TANAP National Park rules)
@@ -571,12 +571,12 @@ Rows marked est. without a tariff calibration are curated market estimates from 
 
 - **Parcela registra "C" vs "E"**: registra C = current state, registra E = original (pre-collectivization). Some properties only on E — may need Registračné konanie to harmonize
 - **CICA viewing free + informative**; eSKN = legally binding (paid via slovensko.sk)
-- **Predkupné právo**: pre-emption rights common in inherited / cooperative properties — verify before signing; co-owners hold a statutory predkupné právo when a spoluvlastnícky podiel is transferred, except to a blízka osoba (Občiansky zákonník § 140, source Slov-Lex)
+- **Predkupné právo**: pre-emption rights common in inherited / cooperative properties — verify before signing; co-owners hold a statutory predkupné právo when a spoluvlastnícky podiel is transferred, except to a blízka osoba (Občiansky zákonník § 140, source Slov-Lex; from 1 Jul 2027 § 1512 ods. 1 of zákon č. 260/2026 Z. z.)
 - **Susedské vzťahy** (neighbour rights / disputes) — CZ-similar legal framework
 - **Vyznámenie zákazu zaťaženia** (encumbrance freeze) on LV = red flag
 - **LV parts**: časť A = majetková podstata (parcely, stavby), časť B = vlastník / iná oprávnená osoba (incl. poznámky), časť C = ťarchy (vecné bremená, záložné práva, predkupné práva with in-rem effect; the debt amount is not shown) — check both B (poznámky) and C (Zákon 162/1995 Z. z. § 8 ods. 1 písm. b bod 2, source Slov-Lex)
 - **Geodet vs notár roles**: geodet creates GP (geometric plan), notár handles transfer — both needed for parcela split
-- **Land vs building**: separate legal objects in SK generally, not only in pre-1990 properties — "Stavby ... nie sú súčasťou pozemku" (Občiansky zákonník § 120 ods. 2, source Slov-Lex); check on the LV that the stavba and the parcel under it have the same owner (unlike post-NOZ CZ)
+- **Land vs building**: separate legal objects in SK generally, not only in pre-1990 properties — "Stavby ... nie sú súčasťou pozemku" (Občiansky zákonník § 120 ods. 2, source Slov-Lex; from 1 Jul 2027 § 29 ods. 2 of zákon č. 260/2026 Z. z.); check on the LV that the stavba and the parcel under it have the same owner (unlike post-NOZ CZ)
 - **Žitný ostrov** groundwater protection zone — restrictions on industrial use
 - **TANAP / NAPANT / Slovenský raj** national parks — strict construction limits
 

@@ -324,7 +324,7 @@ est. — no primary source found that publishes connection-works prices: they de
 ## Active fiscal incentives (2025-2026)
 
 - **Eko sklad** (ekosklad.si): grant and/or loan for heat pumps, façade, roof and floor insulation, windows and external joinery, biomass boilers, heat-recovery ventilation, solar heating, self-supply solar plants and whole-building renovation (current incentive list, read 2026-10-23)
-- **Eko sklad loans only** (no grant): small wastewater plants (MČN), connection to the public sewer or water mains, asbestos-roof replacement (same list)
+- **Eko sklad loans only** (no grant): small wastewater plants (listed as 'Male čistilne naprave'; javni poziv 89OB26 names a mala komunalna čistilna naprava, MKČN in this playbook), connection to the public sewer or water mains, asbestos-roof replacement (same list, read 2026-12-02)
 - **Stanovanjski sklad RS**: no open loan call for individual buyers on its javni pozivi page (read 2026-10-23); its current calls cover public rental housing, including Javni najem, a standing call for offers from dwelling owners (Razpis zbiranja ponudb najemodajalcev) — verify at ssrs.si before citing any buyer loan
 - **Subvencije za mlade** (young families) per občina
 - **MKČN subsidies at občina level**: not verified — ask the občina (the Eko sklad small-plant offer is a loan)

@@ -227,7 +227,7 @@ ISO2: `is`. Status: ✅ Fully populated (researched 2026-04).
 
 **Reykjanes peninsula 2023-2025 eruption series** (CRITICAL UPDATE):
 
-- **9 eruptions since December 2023** on the Sundhnúkur crater row; no new eruption through 27 Oct 2026 (2026 data, source Veðurstofan news 5 Aug 2025 "The ninth eruption on the Sundhnúkur crater row has ended" + Reykjanes situation update 27 Oct 2026)
+- **9 eruptions since December 2023** on the Sundhnúkur crater row; no new eruption through 10 Nov 2026 (2026 data, source Veðurstofan news 5 Aug 2025 "The ninth eruption on the Sundhnúkur crater row has ended" + Reykjanes situation update 10 Nov 2026)
 - **12 eruptions on the Reykjanes peninsula since 2021** = 3 in the Fagradalsfjall area 2021–2023 (Fagradalsfjall / Litli-Hrútur) + 9 on the Sundhnúkur crater row (computed from Veðurstofan's Reykjanes overview and its 5 Aug 2025 news; Visit Reykjanes, secondary, also counts the July 2025 eruption as "the twelfth" since 2021)
 - **Most recent**: began 16 July 2025; crater activity stopped 4 August and Veðurstofan declared it over on 5 August 2025 (2025 data, source Veðurstofan)
 - **Still active (Oct 2026)**: ground uplift under Svartsengi continues at a relatively steady rate; latest published magma volume ≈ 29.1 million m³ accumulated 17 Jul 2025 – 16 Aug 2026 (range 28.3–29.9); a magma intrusion, possibly an eruption, on the Sundhnúkur crater row "remains the most likely scenario" and its timing cannot be predicted; Reykjanes–Svartsengi system at alert level 2 (orange); Grindavík in the "considerable" and Svartsengi in the "moderate" hazard category (Grindavík's overall hazard score lowered from 4.14 to 4.02 on 30 Sep 2026 after fracture repairs; hazard map valid until 5 Jan 2027 unless conditions change); past warning times ≈ 20 minutes to just over 4 hours (2026 data, source Veðurstofan Svartsengi updates 18 Aug, 30 Sep + 27 Oct 2026)
@@ -376,7 +376,7 @@ ISO2: `is`. Status: ✅ Fully populated (researched 2026-04).
 
 - **VOLCANIC + SEISMIC RISK IS REAL AND ACTIVE**:
   - Reykjanes 2023-2025 series destroyed homes in Grindavík
-  - **9 eruptions since Dec 2023** at Sundhnúkur; no new eruption through 27 Oct 2026, and a new magma intrusion, possibly an eruption, remains the most likely scenario (Veðurstofan update of 27 Oct 2026)
+  - **9 eruptions since Dec 2023** at Sundhnúkur; no new eruption through 10 Nov 2026, and a new magma intrusion, possibly an eruption, remains the most likely scenario (Veðurstofan update of 10 Nov 2026); the Veðurstofan update of 27 Oct 2026 keeps the Reykjanes–Svartsengi volcanic system at alert level 2 (orange)
   - **Long eruptive period**: Veðurstofan says eruptive episodes on the peninsula "can last for decades or centuries"; the last one, Reykjaneseldar, ran from ≈ 950 to 1240
   - Property in Reykjanes peninsula carries elevated risk
 - **Mandatory natural-hazard insurance (NTÍ)** is automatic via property insurance — major buyer protection
