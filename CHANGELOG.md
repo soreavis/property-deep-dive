@@ -74,6 +74,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(playbooks): settle the follow-ups left by the Tier-B refresh ([#630](https://github.com/soreavis/property-deep-dive/pull/630)) — by @soreavis
 
+- fix(regwatch): Korea's tax bills passed and Ireland's register opened ([#631](https://github.com/soreavis/property-deep-dive/pull/631)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
