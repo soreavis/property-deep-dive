@@ -73,7 +73,9 @@ jobs:
     # on the page that proved it (config/_evidence/); reports only, never edits or re-dates.
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    # ~1 min per ledgered country: the 54 on 2 Dec 2026 took 57 min, so all 126 playbooks est.
+    # ~130 min. 180 leaves room for slow hosts; GitHub-hosted jobs stop at 360 regardless.
+    timeout-minutes: 180
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -91,6 +93,7 @@ jobs:
       - name: Plan
         run: |
           set -euo pipefail
+          mkdir -p _ci
           codes=$(ls config/_evidence | sed 's/\.json$//' | paste -sd, -)
           python3 scripts/maintain.py plan --countries "$codes" --date "$(date -u +%F)" --out _ci/maint | tee _ci/plan.txt
           { echo '## Maintenance plan'; echo; echo '```'; cat _ci/plan.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
