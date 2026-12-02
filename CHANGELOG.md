@@ -66,6 +66,10 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 - **Tier-B refresh of BS CN CV HK HU IL JP KH KR MU NZ SG TW UZ: 1,069 refuted changes; no playbook re-dated.** All 14 were past the 180-day cadence. Hungary's 5 % VAT on new homes no longer ends on 31 Dec 2026 (Act LXXX of 2026 § 122), the Bank of Korea raised its base rate to 3.25 % on 26 Nov 2026, and an individual letting a home in mainland China pays 10 % IIT and 4 % house property tax on the rent, not 20 % and 12 %. Each playbook keeps its date: at least one fast section stays open in each.
 - **Tier-B follow-ups: China's luxury management fees, Cambodia's market sources, Hungary's flood record.** CN's luxury band is now est. ¥8–20 /m² a month, with named top projects at ¥28–37.94. KH: Knight Frank's report is half-yearly with no price per district, CBRE Cambodia has been APS Cambodia since January 2026, and the National Bank of Cambodia publishes a price index. HU: Szolnok's 2000 flood peak was 19 Apr 2000 (KÖTIVIZIG). Plus 14 single-line fixes (HK stamp-duty scales, KR buyer costs, SG commission), and 69 site-access notes in 27 playbooks no longer say how a page was fetched.
 
+### Changed
+
+- fix(playbooks): Tier-B refresh of 14 playbooks, 1,069 refuted changes; none re-dated ([#627](https://github.com/soreavis/property-deep-dive/pull/627)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
