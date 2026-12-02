@@ -21,7 +21,7 @@ ISO2: `qa`. Status: ✅ Fully populated (researched 2026-04 / verified 2026-05-0
   - **Title Deed (Sanad Mulkiyya — سند ملكية)** — issued by REA at registration; bears Plot No. + Block No. + Zone No. + Municipality
   - **Sale and Purchase Agreement (SPA)** — pre-registration binding; for off-plan sales the developer provides an interim allocation document until final Title Deed at handover
   - **Affection Plan (شهادة تخطيط)** — issued by Ministry of Municipality; cadastral plot info
-- **Population**: ~3.05 M (2024 figure, published by the then **Planning and Statistics Authority**, whose statistics function passed to the **National Planning Council** — [npc.qa](https://www.npc.qa/); `psa.gov.qa` is egress-filtered); ~12% Qatari nationals + ~88% expatriates (2020 census + 2024 PSA bulletin)
+- **Population**: ~3.05 M (2024 figure, published by the then **Planning and Statistics Authority**, whose statistics function passed to the **National Planning Council** — [npc.qa](https://www.npc.qa/); `psa.gov.qa` could not be read for verification from outside Qatar); ~12% Qatari nationals + ~88% expatriates (2020 census + 2024 PSA bulletin)
 - **Recent reforms** (12-month watchlist):
   - **Law 16/2018** + **Cabinet Resolution No. 28 of 2020** (a.k.a. Cabinet Decision 28/2020) + 2024 update — non-Qatari freehold expanded to 9 designated zones + 99-yr leasehold in 16 additional zones (was Pearl + West Bay Lagoon + Al Khor Resort only pre-2018)
   - **Amiri Decision No. 28 of 2023** — establishes **Aqarat / RERA** (General Authority for Regulating the Real Estate Sector) as central regulator for developers, brokers, freehold zones, and the Qatar Real Estate Platform (QREP) (2026-05-27 verified, source aqarat.gov.qa)

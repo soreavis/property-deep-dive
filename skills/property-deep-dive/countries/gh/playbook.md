@@ -491,7 +491,7 @@ Accra: Ghana International School, Lincoln Community School, Galaxy Internationa
 
 ## Section: `--climate`
 
-### Climate by zone (temperature ranges and month windows est. — not on a primary page fetched; GMet basics under Sources)
+### Climate by zone (temperature ranges and month windows est. — not on a primary page read; GMet basics under Sources)
 
 - **Coastal South (Accra, Tema, Cape Coast, Takoradi)**: tropical savannah; ~24-32°C year-round; main rains Apr-Jul + minor rains Sep-Oct; harmattan Dec-Feb (dust + cooler)
 - **Forest / Middle Belt (Kumasi)**: tropical wet/dry; ~22-30°C; bimodal rains Apr-Jul + Sep-Oct, generally wetter than coast

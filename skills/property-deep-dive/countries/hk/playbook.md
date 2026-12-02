@@ -368,7 +368,7 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
 ### Verification
 
 1. Agree the change-of-consumership date with the seller and complete WSD **Form WWO 1145** together, checking the service address and meter number; the new domestic account takes a HK$400 deposit (see Costs) ([WSD change of consumership](https://www.wsd.gov.hk/en/customer-services/manage-account-and-water-bills/taking-up-or-closure-of-accounts/change-of-consumership/index.html)). **Form WWO 46** is WSD's application to start plumbing works, used when plumbing is installed or altered ([WSD Guide to Application for Water Supply, Oct 2026](https://www.wsd.gov.hk/filemanager/en/content_1805/Guide%20to%20Application%20for%20Water%20Supply%20-%202026%20Oct_final.pdf))
-2. Confirm **DSD sewer connection** via Buildings Dept records or DSD enquiry hotline (2877 0418)
+2. Confirm **DSD sewer connection** via Buildings Dept records or DSD general enquiries (2877 0660)
 3. For NT village house / unauthorised structures — verify septic tank installation + EPD discharge licence (rural NT pre-1980s villages may discharge to nullah/stream pre-mains-extension)
 
 ### Costs (2026 typical)
@@ -633,7 +633,7 @@ Source: [Law Society of Hong Kong directory](https://www.hklawsoc.org.hk/) (~12,
 
 | Country | Foreign-buyer rule | Acquisition cost (typical) | Annual recurring | Yield (Q2 2025) | Currency risk |
 |---|---|---:|---:|---:|---|
-| **🇭🇰 Hong Kong** | Open since Feb 2024 (no BSD/SSD/NRSD); AVD Scale 2 only | ~1–5% (HK$4M–HK$50M, computed) | Rates 5% RV + Gov Rent 3% RV + mgmt fee | **3.46%** (Q3 2026, GlobalPropertyGuide; RVD 2.3–3.5% by flat size) | HKD pegged USD |
+| **🇭🇰 Hong Kong** | Open since Feb 2024 (no BSD/SSD/NRSD); AVD only, at Scale 2 rates (Part 1 of Scale 1 charges the same) | ~1–5% (HK$4M–HK$50M, computed) | Rates 5% RV + Gov Rent 3% RV + mgmt fee | **3.46%** (Q3 2026, GlobalPropertyGuide; RVD 2.3–3.5% by flat size) | HKD pegged USD |
 | **🇸🇬 Singapore** | ABSD 60% for foreigners (post Apr 2023) | 60–65%+ | Property tax progressive 0–32% | ~3.2% | SGD managed-float |
 | **🇯🇵 Japan** | Open; no foreign-buyer surcharge | 6–10% | 固定資産税 1.4% + 都市計画税 0.3% | ~4.0% Tokyo central | JPY free-float |
 | **🇰🇷 South Korea** | Open outside the permit zones; foreigner 토지거래허가구역 (all of Seoul, 23 Gyeonggi 시·군, 9 Incheon 자치구; to 25 Aug 2027) needs prior permission + 2-yr residence duty (MOLIT, 2026-10-21 verified — see `countries/kr/playbook.md`) | 5–10% | Acquisition + property taxes | ~3.5% | KRW free-float |
@@ -845,7 +845,7 @@ Hong Kong has **NO formal "digital nomad visa"** comparable to Portugal D8 / Spa
 |---|---|
 | Estate agent commission (seller side) | typically **1% of sale price** + 5% gov AVD on commission |
 | Solicitor fee (seller side) | HK$5,000–HK$10,000 |
-| **NO Special Stamp Duty** since 28 Feb 2024 abolition (was up to 20% for sales <3 yrs from purchase) — short-flip penalty removed |
+| **NO Special Stamp Duty** since 28 Feb 2024 abolition (was up to 20% on resale within 24 months of purchase; 36 months for disposals before 25 Oct 2023) — short-flip penalty removed |
 | Mortgage early-discharge fee | HK$2,000–HK$5,000 admin + clawback of any cash rebate received at origination (typically claw-back if held <2 yrs from drawdown) |
 | **No CGT on capital appreciation** (unless trading-recharacterized — see `--tax`) |
 | Total exit cost | **typically 1.5–3% of sale price** (vs 5–10% in many EU jurisdictions) |
@@ -887,7 +887,7 @@ If IRD assesses sale as "trading" rather than capital disposal:
 | Solicitor (residential conveyancing, seller side) | HK$5,000–HK$10,000 (est.; no fixed scale, fees negotiable per CLIC) |
 | Land Registry registration fee | HK$305–HK$605 per instrument; ~HK$1,585 for a typical mortgaged purchase (computed: HK$375 + HK$605 + HK$605; 2026 data, source Land Registry) |
 | Estate agent commission (each side) | ~1% of price (est., market custom; negotiable under EAA Form 3/4) |
-| AVD Stamp Duty (Scale 2) | HK$100–6.5% per band (6.5% only above HK$109,574,470) |
+| AVD Stamp Duty (Scale 2; Part 1 of Scale 1 charges the same rates) | HK$100–6.5% per band (6.5% only above HK$109,574,470) |
 | Mortgage instrument stamp | no mortgage rate in IRD Stamp Duty Rates Table (IRSD123, 5/2026) — confirm with solicitor |
 | Pre-purchase building survey | HK$5,000–HK$25,000 (est.; no published fee scale) |
 | Annual Rates (5% RV, typical 2-bed apt RV HK$300k est., i.e. open-market rent of HK$300,000 / 12 = HK$25,000/month; upper end of the range — at Q2 2026 average Class B (40–69.9 m²) rents of HK$436/m²/month on HK Island and HK$391 in Kowloon, a 55 m² flat lets for 436 × 55 = HK$23,980 and 391 × 55 = HK$21,505 a month (computed; 2026 data, source [RVD Monthly Supplement](https://www.rvd.gov.hk/doc/en/statistics/full.pdf) Table 1.1); New Territories rents are lower — check the flat's own RV on its rates demand note) | ~HK$15,000/yr (computed: 5% × HK$300,000) |
@@ -927,7 +927,7 @@ If IRD assesses sale as "trading" rather than capital disposal:
 - **Saleable area (實用面積) post-2013 mandatory** — pre-2013 listings may quote gross area, est. 18–43% above saleable (efficiency ratio 70–85%); always confirm 實用面積
 - **Cap. 349 short-let prohibition < 28 consecutive days** — kills standard Airbnb-style short-let model; pivot to monthly+ serviced apartment
 - **No CGT, no estate duty, no GST/VAT** — HK is structurally low-tax compared to UK/EU/JP; trading-recharacterization the main downside
-- **Stamp duty Scale 2 only since 28 Feb 2024** — historical BSD/SSD/NRSD analyses are obsolete; verify current state in any 2024+ analysis
+- **Only AVD since 28 Feb 2024** (Scale 2 rates; Part 1 of Scale 1 charges the same) — historical BSD/SSD/NRSD analyses are obsolete; verify current state in any 2024+ analysis
 - **HKMA LTV unified at a flat 70%** for all residential properties regardless of value post 16 Oct 2024 (the earlier tiered HK$30M / HK$35M schedule no longer applies — see `--finance`) — verify with target bank
 - **MBIS / MWIS levy exposure** for buildings >30 yrs — request Owners' Corporation compliance status
 - **DMC restrictions**: hotel/guesthouse/short-let prohibition near-universal in private residential; verify before any STR strategy

@@ -366,7 +366,7 @@ Basic personal allowances differ significantly across entities — FBiH **3,600 
 
 | Source | URL pattern |
 |---|---|
-| FBiH cadastre (FGU) | `https://fgu.com.ba/en/` — refused connections on 2026-10-23 (still indexed; retry); FGU's public data portal is `https://katastar.ba/` |
+| FBiH cadastre (FGU) | `https://fgu.com.ba/en/` — could not be read for verification on 2026-10-23 — check it directly; FGU's public data portal is `https://katastar.ba/` |
 | FBiH public portal | `https://katastar.ba/` |
 | FBiH geoportal | `https://www.katastar.ba/geoportal` — login required (free katastar.ba account; redirected to a log-in notice on 2026-10-23) |
 | RS entity cadastre | `https://www.rgurs.org/sr-lat` |

@@ -684,7 +684,7 @@ This is a **distinctive Lebanese quirk**. Even properties with mains EDL connect
 | Ministry of Labour | `https://labor.gov.lb/` |
 | Ministry of Tourism | `http://www.mot.gov.lb/` |
 | Ministry of Justice | `https://www.justice.gov.lb/` |
-| Ministry of Foreign Affairs and Emigrants | `https://mfa.gov.lb/` (resolves; unreachable from non-LB egress 2026-09-18) |
+| Ministry of Foreign Affairs and Emigrants | `https://mfa.gov.lb/` (resolves, but could not be read for verification from outside Lebanon on 2026-09-18) |
 | Ministry of Public Works and Transport — DG of Land and Maritime Transport | `http://www.transportation.gov.lb/ar/home` |
 | Ministry of Energy and Water (MoEW) | `https://www.energyandwater.gov.lb/` |
 | Ministry of Environment (MoE) | `https://www.moe.gov.lb/` |

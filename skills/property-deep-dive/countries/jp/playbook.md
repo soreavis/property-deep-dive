@@ -342,7 +342,7 @@ Progressive **10 % → 55 %** on each statutory heir's allotted share. Basic exe
 | **物件状況等報告書** (property condition disclosure) | 宅建業法 standard practice | seller's known defects |
 | **設備表 (setsubi-hyō — equipment table)** | standard | what's included / functional status |
 | **建物状況調査 (既存住宅状況調査 — home inspection)** | 宅建業法 § 34-2 (1)(iv) — the brokerage contract must state whether the agent will arrange an inspector; § 35 then requires a recent inspection's results to be explained | not mandatory; MLIT gives about ¥60,000 and up as a guide, varying with property size and inspector ([MLIT 建物状況調査活用の手引き](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001735147.pdf), April 2024 — rates/figures may have changed since) |
-| **既存住宅瑕疵保険 (existing-home defect insurance)** | optional, 5-year defect coverage typical | available post-kichūshin pass |
+| **既存住宅瑕疵保険 (existing-home defect insurance)** | optional; cover runs 1, 2 or 5 years depending on the product | available once the house passes an inspection: by the insurer (保険法人) when a 宅建業者 sells; in a private sale, by the insurer when the broker takes out the policy (仲介事業者保証型) or by a 検査事業者 registered with an insurer (検査事業者保証型) ([MLIT](https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/jigyousya/about_inspector_guarantee_type.html), 個人間売買タイプ; all three in [MLIT's overview](https://www.mlit.go.jp/common/001242825.pdf), 2018 — may have changed since) |
 | **管理に係る重要事項調査報告書** (for condos) | required for 区分所有 | 管理組合 financials, 修繕積立金 status, 大規模修繕 history |
 
 Source: [MLIT 既存住宅状況調査](https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/jigyousya/inspection.html), [Plaza Homes guide](https://www.realestate-tokyo.com/news/use-of-home-inspection/).

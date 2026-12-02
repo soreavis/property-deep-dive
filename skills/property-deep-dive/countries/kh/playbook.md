@@ -124,16 +124,16 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 - **Realestate.com.kh** (largest English-language portal): `https://www.realestate.com.kh/` — Phnom Penh-dominant, strong on foreign-buyer-facing condos
 - **Khmer24** (largest classifieds, Khmer + English): `https://www.khmer24.com/` — broad coverage, mixed quality
 - **IPS Cambodia**: `https://www.ips-cambodia.com/` — agency-driven, premium-segment
-- **Knight Frank Cambodia**: `https://www.knightfrank.com.kh/` — quarterly market reports (semi-primary; published methodology)
-- **CBRE Cambodia**: `https://www.cbre.com.kh/` — quarterly market reports (semi-primary)
+- **Knight Frank Cambodia**: `https://www.knightfrank.com.kh/` — half-yearly *Cambodia Real Estate Highlights* (H1 / H2 editions; H1 2026 published 10 Nov 2026) (semi-primary)
+- **APS Cambodia** (Advantage Property Services, which traded as CBRE Cambodia, a CBRE affiliate, until January 2026): `https://aps.com.kh/research-center/` — *Market Pulse* reports (Q1 and Q3 2026 listed) (semi-primary)
 - **Century 21 Cambodia**, **Coldwell Banker Cambodia** — agency networks
 - **Bonna Realty**, **Town City Real Estate**, **VTrust Appraisal** — local agencies / valuers
 
-> Knight Frank and CBRE Cambodia quarterly reports are the closest thing to a transparent index; both publish methodology and average prices by Phnom Penh district, condo segment, and grade. Use them as primary benchmarks alongside listing comp shopping.
+> Knight Frank Cambodia's half-yearly *Cambodia Real Estate Highlights* is the closest thing to a transparent condo benchmark: the H1 2026 edition gives developers' average launch price per m² city-wide and for urban versus suburban districts, the condo supply split by segment (prime, high-end, mid-tier, core) and by district, and the launch sales rate, but no price by district. APS Cambodia (CBRE Cambodia until January 2026) also publishes market reports. Use them alongside listing comp shopping.
 
-### Price benchmarks (Q4 2025 / Q1 2026 reference, USD-denominated as is standard)
+### Price benchmarks (H1 2026 launch prices and Dec 2026 asking medians, USD-denominated as is standard)
 
-> **Source warning**: Cambodia has no government-published equivalent of REIC's quarterly transfer-price index. Knight Frank Cambodia + CBRE Cambodia quarterly reports are the most reliable third-party indices; both are published by regulated property-services firms. Listing-platform averages (Realestate.com.kh, Khmer24, IPS) are seller-controlled. Use Knight Frank / CBRE for verdict, listings for comp shopping.
+> **Source warning**: the National Bank of Cambodia publishes a monthly Residential Property Price Index (2020 = 100) for Phnom Penh and the other provinces in its Economic and Monetary Statistics bulletin ([NBC, April 2026](https://nbc.gov.kh/files/publications/economic-and-monetary-statistics/en/Review%20386%20Apr-2026_En.pdf)) — a trend, with no district or segment levels. Knight Frank Cambodia's half-yearly report and APS Cambodia's (CBRE Cambodia until January 2026) market reports are the main third-party sources; Knight Frank's prices are developer launch prices and asking prices, not transactions. Listing-platform averages (Realestate.com.kh, Khmer24, IPS) are seller-controlled. Use Knight Frank for price levels by market (the Phnom Penh urban and suburban launch averages, the Sihanoukville and Siem Reap ranges), the NBC index for the trend, listings for comp shopping.
 
 | Locality | Segment | USD/m² range | Source |
 |---|---|---|---|
@@ -151,7 +151,7 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 ### Compute
 
 1. Listing price/m² = listing USD ÷ the floor area the listing states. Area definitions differ: Knight Frank quotes some prices per m² of gross floor area (GFA) and others per m² of net lettable area (NLA), and realestate.com.kh divides price by the stated floor area — confirm which definition the developer or seller uses before comparing.
-2. Compare to Knight Frank / CBRE quarterly report for the same Phnom Penh district / Cambodian city.
+2. Compare to Knight Frank's latest half-yearly prices for the matching market (the Phnom Penh urban or suburban launch average, the Sihanoukville or Siem Reap range) — it gives no price by Phnom Penh district.
 3. Compare to nearest 3–5 same-building / same-street listings on Realestate.com.kh.
 4. Pull the **MEF reference value** (appendix to MEF Prakas No. 962 — the floor of the Property Transfer Tax base; the contract price applies when it is higher) — est. **30–50 % of market value** in Phnom Penh prime (rule of thumb, no published ratio — the same band the `--tax` section uses for the TOIP committee value; calibrate by comparing the appendix value with recent sale prices nearby); useful as a tax-base reference, not as a price benchmark. Verify at GDT or via tax counsel.
 5. **Trap (off-plan strata-title risk)**: many Phnom Penh condos sell off-plan with instalments paid before handover, and strata title issuance can lag completion. Discount off-plan listings vs ready-Strata-title units accordingly (typical share paid upfront, title delay and discount: data not publicly available — check the project's strata-title status with MLMUPC `https://www.mlmupc.gov.kh/` before paying).
@@ -329,7 +329,7 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 ### Confidence
 
-**MEDIUM** — long-let yields well-documented by Knight Frank / CBRE / Realestate.com.kh. **LOW-MEDIUM** for STR specifically due to regulatory grey zone and post-COVID + post-Sihanoukville-cycle data variance.
+**MEDIUM** — long-let yields rest on realestate.com.kh's asking-based area guides (Dec 2026) and, for Siem Reap condos, Knight Frank H1 2026 (6–7 % gross); Knight Frank's H1 2026 report gives no Phnom Penh condo yield. **LOW-MEDIUM** for STR specifically due to regulatory grey zone and post-COVID + post-Sihanoukville-cycle data variance.
 
 ---
 
@@ -384,7 +384,7 @@ Key requirements:
 | NGO programme officer (international) | data not publicly available — MLVT's Job Outlook Survey does not report NGO roles; check current postings on CCC's job board `https://www.ccc-cambodia.org/en/announcements/jobs` |
 | Hospitality manager (mid) | est. $800–$2,000 (MLVT's Job Outlook Survey averages: hotel managers $1,887 plus $241 benefits, restaurant managers $863 plus $187, 2024 data — rates/figures may have changed since) |
 | Urban median wage, employees (all sectors, NIS Labour Force Survey 2019) | ≈ $250 (computed: KR 1,000,000 ÷ KR 4,000 per US$, the rate the survey applies when it converts KR 910,000 to $227.50 — rates/figures may have changed since) |
-| **Minimum wage 2026** (textile / garment / footwear / travel-products / bags sector) | **$210/mo regular** / **$208/mo probationary** (effective 1 Jan 2026, MLVT Prakas No. 214/25 of 17 Sept 2025) + $10/mo attendance + $7/mo transport-rent + $2–11/mo seniority bonuses. **2027**: $212/mo regular / $210/mo probationary from 1 Jan 2027 (MLVT Prakas No. 226/26 of 30 Sept 2026). Other sectors largely market-determined. (2026 data, source MLVT Prakas 214/25 + KPMG Cambodia + Xinhua.) | — |
+| **Minimum wage 2026** (textile / garment / footwear / travel-products / bags sector) | **$210/mo regular** / **$208/mo probationary** (effective 1 Jan 2026, MLVT Prakas No. 214/25 of 17 Sept 2025) + $10/mo attendance + $7/mo transport-rent + $2–11/mo seniority bonuses. **2027**: $212/mo regular / $210/mo probationary from 1 Jan 2027 (MLVT Prakas No. 226/26 of 30 Sept 2026). Other sectors largely market-determined. (2026 data, source MLVT Prakas 214/25 + KPMG Cambodia + Xinhua.) |
 
 Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR salary reports.
 
@@ -403,7 +403,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 | **National Committee for Disaster Management (NCDM, គណៈកម្មាធិការជាតិគ្រប់គ្រងគ្រោះមហន្តរាយ)** | `https://www.ncdm.gov.kh/` | Disaster declarations, flood/storm history |
 | **Ministry of Water Resources and Meteorology (MOWRAM)** | `https://www.mowram.gov.kh/` | Hydrology, flood-risk mapping, river-flow monitoring |
 | **Department of Meteorology (DoM, under MOWRAM)** | (under MOWRAM site) | Weather, monsoon, tropical-cyclone tracking |
-| **Ministry of Environment (MoE)** | `https://moe.gov.kh/` (apex refuses non-KH egress; the NCSD subtree `https://ncsd.moe.gov.kh/` answers) | Climate-change adaptation strategy, EIA, air quality (limited public dashboards) |
+| **Ministry of Environment (MoE)** | `https://moe.gov.kh/` (the apex could not be read for verification from outside Cambodia; the NCSD subtree `https://ncsd.moe.gov.kh/` can be) | Climate-change adaptation strategy, EIA, air quality (limited public dashboards) |
 | **MLMUPC** | `https://www.mlmupc.gov.kh/` | Urban planning master plans, hazard zoning for Phnom Penh / Sihanoukville / Siem Reap |
 | **Mekong River Commission (MRC, regional)** | `https://www.mrcmekong.org/` | Mekong basin flood + drought + hydrology — Cambodia is downstream of the Mekong |
 | **NCSD / Department of Climate Change (DCC)** — standing authority; the **Cambodia Climate Change Alliance (CCCA) programme ran to the end of its third phase, 2019–2024** | `https://ncsd.moe.gov.kh/dcc/program/cambodia-climate-change-alliance-ccca` | Climate-change strategy and programme documents (CCCSP 2014–2023, grant-facility projects) — **no vulnerability-assessment dataset is published on this page** (2026-09-18 verified) |
@@ -568,10 +568,10 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 - **Realestate.com.kh** — `https://www.realestate.com.kh/` — largest English-language portal, foreign-buyer-facing
 - **Khmer24** — `https://www.khmer24.com/` — largest Khmer-language classifieds, very high listing volume but mixed quality
 - **IPS Cambodia** — `https://www.ips-cambodia.com/` — agency-driven, premium-segment
-- **Knight Frank Cambodia** — `https://www.knightfrank.com.kh/` — quarterly market reports + agency
-- **CBRE Cambodia** — `https://www.cbre.com.kh/` — quarterly market reports + agency
+- **Knight Frank Cambodia** — `https://www.knightfrank.com.kh/` — half-yearly market reports + agency
+- **APS Cambodia** (CBRE Cambodia until January 2026) — `https://aps.com.kh/research-center/` — market reports + agency
 - **Century 21 Cambodia** — agency network
-- **Bonna Realty Group** — agency profile on Realestate.com.kh: `https://www.realestate.com.kh/offices/bonna-realty-group-co-ltd-1722/` *(listing platform — seller-controlled; on 2026-10-21 the profile showed one agent with no active listings, so whether the agency still trades is unconfirmed — verify before relying on it. No working company website: former domain `bonnarealty.com.kh` no longer resolves, and `bonnarealty.com` was a parked page by Dec 2024 and now refuses connections)*
+- **Bonna Realty Group** — agency profile on Realestate.com.kh: `https://www.realestate.com.kh/offices/bonna-realty-group-co-ltd-1722/` *(listing platform — seller-controlled; on 2026-10-21 the profile showed one agent with no active listings, so whether the agency still trades is unconfirmed — verify before relying on it. No working company website: the former domain `bonnarealty.com.kh` no longer resolves, and `bonnarealty.com` (a parked page by Dec 2024) could not be read for verification)*
 - **VTrust Appraisal** — `https://www.vtrustappraisal.com/`
 - **BongThom.com** — long-running classifieds (jobs + real estate)
 
@@ -628,7 +628,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 | **Ministry of Labour and Vocational Training (MLVT)** | Work permit, foreign labour rules, minimum wage | `https://www.mlvt.gov.kh/` |
 | **Council for Development of Cambodia (CDC)** | QIP investment, SEZ, large-project approvals | `https://www.cdc.gov.kh/` |
 | **Ministry of Tourism** | Hotel / guesthouse / accommodation licensing | `https://www.tourismcambodia.org/` |
-| **Ministry of Environment (MoE)** | EIA, climate adaptation, environmental | `https://moe.gov.kh/` (apex refuses non-KH egress; the NCSD subtree `https://ncsd.moe.gov.kh/` answers) |
+| **Ministry of Environment (MoE)** | EIA, climate adaptation, environmental | `https://moe.gov.kh/` (the apex could not be read for verification from outside Cambodia; the NCSD subtree `https://ncsd.moe.gov.kh/` can be) |
 | **MOWRAM (Water Resources & Meteorology)** | Flood, hydrology, weather | `https://www.mowram.gov.kh/` |
 | **Ministry of Public Works and Transport (MPWT)** | Road network, AADT | `https://www.mpwt.gov.kh/` |
 | **National Institute of Statistics (NIS)** | Population, CSES, housing module | `https://www.nis.gov.kh/` |
@@ -689,7 +689,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 | Khmer24 | `https://www.khmer24.com/` |
 | IPS Cambodia | `https://www.ips-cambodia.com/` |
 | Knight Frank Cambodia | `https://www.knightfrank.com.kh/` |
-| CBRE Cambodia | `https://www.cbre.com.kh/` |
+| APS Cambodia (CBRE Cambodia until January 2026) | `https://aps.com.kh/research-center/` |
 | Bonna Realty Group (agency profile on Realestate.com.kh) | `https://www.realestate.com.kh/offices/bonna-realty-group-co-ltd-1722/` |
 | BongThom.com | `https://www.bongthom.com/` |
 | PPWSA (Phnom Penh water) | `https://www.ppwsa.com.kh/` |

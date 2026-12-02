@@ -491,7 +491,7 @@ See **Foreign buyer eligibility** above for the property-linkage. Summary of rou
 
 ### Long Term Residency (LTR) — detail
 
-- **Status**: the **Foreigner (Long Term Residency) Order, 2025** was **government-approved ~September 2025** (corroborated by Business Recorder 2025-09 + Radio Pakistan 2025-09-13 — secondary). The statutory framework exists; the **LTR Digital Portal is "going live soon"** (online application not yet live as of the fetch). So: **operational framework enacted 2025; digital portal pending** — NOT an "unimplemented announcement."
+- **Status**: the **Foreigner (Long Term Residency) Order, 2025** was **government-approved ~September 2025** (corroborated by Business Recorder 2025-09 + Radio Pakistan 2025-09-13 — secondary). The statutory framework exists; the **LTR Digital Portal is "going live soon"** (online application not yet live when the page was read). So: **operational framework enacted 2025; digital portal pending** — NOT an "unimplemented announcement."
 - **BoI-stated figures (present BOTH; do NOT collapse)**: the BoI landing page gives a **minimum investment floor of USD 50,000** (materialized within one year via authorized banking channels; annual renewal USD 50,000; each dependent beyond seven = USD 50,000). The BoI FAQ tier table lists **USD 300,000 (5 yr) / USD 400,000 (7 yr) / USD 700,000 (10 yr)**. ⚠️ **These figures are NOT reconciled on BoI's own site** — *verify the exact investment-vs-fee structure and which tier unlocks real-estate acquisition at [invest.gov.pk/long-term-residency](https://invest.gov.pk/long-term-residency); figures differ between the BoI landing page and its FAQ.*
 - **NO citizenship** under any route — residency only.
 

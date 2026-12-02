@@ -517,7 +517,7 @@ Korea is **low-to-moderate seismic** — long considered stable but Pohang 2017 
 | 장기수선충당금 (long-term repair fund, monthly) | ₩30K–₩100K/mo (rises with age) |
 | Demolition (단독주택, ~100 m²) | ₩15M–₩40M |
 | Renovation (interior gutting + remodel, 84 m²) | ₩50M–₩150M |
-| **Total transaction cost (buyer side, residential 1세대 1주택)** | **est. ~2–5 % of price** — ≤₩600M: 1 % 취득세 + 0.1 % 교육세 + 0.4–0.6 % 중개 (+0.2 % 농특세 above 85 m²) + 법무사 and bond ≈ 2–3 %; >₩900M: 3 % + 0.3 % 교육세 + 0.5–0.7 % 중개 ≈ 3.8–4.0 %, +0.2 % 농특세 above 85 m², plus 법무사 and bond (≈ 0.2–0.4 % at this price, bond at a 10 % discount) ≈ 4–4.6 %; multi-home 조정: 8–12 % 취득세 plus higher 교육세/농특세 and the same fees ≈ 9–14 %+ — summed from the rows above, not a published figure |
+| **Total transaction cost (buyer side, residential 1세대 1주택)** | **est. ~1.6–4.6 % of price** — ≤₩600M: 1 % 취득세 + 0.1 % 교육세 + 0.4–0.6 % 중개 = 1.5–1.7 %, +0.2 % 농특세 above 85 m², plus the bond (at most 2.6 % × 10 % = 0.26 % of 시가표준액 in this band, computed) and the 법무사 fee (₩400K–₩1.5M: 0.07–0.25 % of a ₩600M price, up to 1.5 % of a ₩100M one) ≈ 1.6–3.5 % for a ₩100M–₩600M home, more below ₩100M where the fixed 법무사 fee weighs most; >₩900M: 3 % + 0.3 % 교육세 + 0.5–0.7 % 중개 ≈ 3.8–4.0 %, +0.2 % 농특세 above 85 m², plus 법무사 and bond (≈ 0.2–0.4 % at this price, bond at a 10 % discount) ≈ 4–4.6 %; multi-home 조정: 8–12 % 취득세 plus higher 교육세/농특세 and the same fees ≈ 9–14 %+ — summed from the rows above except the ₩150K–₩350K 인지세, not a published figure |
 
 ## Active fiscal incentives (2025–26)
 

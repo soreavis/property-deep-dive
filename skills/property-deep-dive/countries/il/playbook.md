@@ -263,7 +263,7 @@ Foreign nationals **may legally purchase residential property in Israel** subjec
 - **Tel Aviv-Yafo** (Zone 1, flats up to 140 m²): ILS 68.64–112.99/m²/year by building type; city-wide residential range ILS 46.64–139.60 (2026 data, source: Tel Aviv-Yafo Arnona order 2026, s.2.3; verify current at `https://www.tel-aviv.gov.il/`)
 - **Jerusalem**: ~ILS 60–90/m²/year (verify at `https://www.jerusalem.muni.il/`)
 - **Haifa**: ILS 43.12–119.57/m²/year for a regular flat by zone (A–D) and size band; zone B (older neighbourhoods) ILS 68.46–90.50 (2026 data, Haifa Arnona order 2026 as tabulated by kolhabait.com and calculatzia.com — verify on the municipality's own order)
-- **Periphery / smaller towns** (sample of 2026 orders): Kiryat Gat ILS 49.03 (older city) / 55.98 (new neighbourhoods), Akko ILS 50.33, Nahariya ILS 48.84–77.32/m²/year (2026 data, each town's 2026 Arnona order as tabulated by calculatzia.com; Kiryat Gat's order was still a draft — verify on the town's own order)
+- **Periphery / smaller towns** (sample of 2026 orders): Kiryat Gat ILS 49.03 (older city) / 55.98 (new neighbourhoods), Akko ILS 50.33, Nahariya ILS 48.84–77.32/m²/year (2026 data, each town's 2026 Arnona order as tabulated by calculatzia.com; Kiryat Gat's 2026 order text is marked as not yet approved by the council — verify on the town's own order)
 - **Kibbutzim / regional councils**: variable, often lower (special arrangements)
 - **Example calculation**:
 - 90 m² apartment in central Tel Aviv at ~ILS 92/m²/year → ~ILS 8,280/year (~$2,240/year est. at 3.7 ILS/USD)

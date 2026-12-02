@@ -166,10 +166,10 @@ Per [GCC Common Market 2008 + Resolution of GCC Supreme Council](https://www.gcc
 
 ### Primary sources
 
-- **Roads General Authority (RGA / الهيئة العامة للطرق)**: `https://rga.gov.sa/` — road-sector regulator (Saudi Road Code, network classification). ⚠️ Host is unreachable from outside the Kingdom (verified 2026-09-18; connection timed out again 2026-10-29). **Public traffic-count data: not publicly available at the authority's portal on this check — verify with the Roads General Authority (RGA) or the Ministry of Transport and Logistic Services.**
+- **Roads General Authority (RGA / الهيئة العامة للطرق)**: `https://rga.gov.sa/` — road-sector regulator (Saudi Road Code, network classification). ⚠️ The site could not be read for verification from outside the Kingdom (2026-09-18 and 2026-10-29). **Public traffic-count data: not publicly available at the authority's portal on this check — verify with the Roads General Authority (RGA) or the Ministry of Transport and Logistic Services.**
 - **Riyadh: Royal Commission for Riyadh City (RCRC)**: `https://www.rcrc.gov.sa/` — Riyadh-specific transport master plan + Riyadh Metro
 - **Ministry of Transport and Logistic Services**: `https://mot.gov.sa/`
-- **Saudi Open Data Portal**: `https://open.data.gov.sa/` — ⚠️ connection timed out from a non-Saudi connection on 2026-10-29 (same pattern as RGA); retry from inside the Kingdom
+- **Saudi Open Data Portal**: `https://open.data.gov.sa/` — ⚠️ could not be read for verification from outside the Kingdom on 2026-10-29 (as with RGA); check it from inside the Kingdom
 
 ### Coarse fallback (OSM `highway`)
 
@@ -188,7 +188,7 @@ Per [GCC Common Market 2008 + Resolution of GCC Supreme Council](https://www.gcc
 ### Notes
 
 - **Riyadh Metro** (6 lines, 176 km, 85 stations) — inaugurated **27 Nov 2024**; passenger service phased in from **1 Dec 2024** (Lines 1, 4, 6), all six lines running since 5 Jan 2025, some stations opening later (Western Station, May 2026) ([RCRC — Riyadh Metro project page (AR)](https://www.rcrc.gov.sa/projects/riyadh-public-transport-project/) + [RCRC — operation schedule, 27 Nov 2024](https://www.rcrc.gov.sa/en/rcrc-announces-sequential-operation-schedule-of-riyadh-metro-lines/) + [RCRC — Orange Line launch, 4 Jan 2025](https://www.rcrc.gov.sa/en/rcrc-announces-the-launch-of-riyadh-metros-orange-line-this-sunday-2/)); fundamentally re-rates property within ~800 m of stations
-- **King Fahd Road (Riyadh)** — primary north-south spine; est. 200,000+ v/d at peak central segments (unsourced — no published count located 2026-10-29; RGA portal unreachable); adjacency = chronic congestion + noise
+- **King Fahd Road (Riyadh)** — primary north-south spine; est. 200,000+ v/d at peak central segments (unsourced — no published count located 2026-10-29; the RGA portal could not be read for verification); adjacency = chronic congestion + noise
 - **Jeddah Corniche** — coastal arterial; high tourist + leisure traffic, especially Thurs-Sat
 - **Mecca + Medina** — pilgrimage traffic spikes during **Hajj** (Dhu al-Hijjah, ~5 days/yr) and **Umrah season** (Ramadan + year-round) saturate haram-area roads
 - Saudi Arabia has near-universal car-dependency outside Riyadh Metro corridor; **no national traffic-noise mapping** comparable to EU END Directive — request developer noise study for any property < 200 m from a primary arterial
@@ -331,7 +331,7 @@ Per [GCC Common Market 2008 + Resolution of GCC Supreme Council](https://www.gcc
 - **LinkedIn Saudi Arabia** — surge in tech/finance/consulting roles 2024–2026 with mega-project hiring
 - **Naukrigulf**: `https://www.naukrigulf.com/` (South Asian diaspora networks)
 - **Indeed Saudi Arabia** + **Mihnati (مهنتي)** local platform
-- **Jadarat (جدارات)** — Unified National Employment Platform for Saudi job seekers (HRDF eligibility: 'The applicant must be a Saudi national'), run by the Human Resources Development Fund under Cabinet Decision 241 of 18/3/1445 AH; it replaced the former Jadara platform (`https://jadarat.sa/` — returned a Cloudflare block to this check). The older **TAQAT** portal (`https://www.taqat.sa/`) timed out on 2026-10-29
+- **Jadarat (جدارات)** — Unified National Employment Platform for Saudi job seekers (HRDF eligibility: 'The applicant must be a Saudi national'), run by the Human Resources Development Fund under Cabinet Decision 241 of 18/3/1445 AH; it replaced the former Jadara platform (`https://jadarat.sa/` — could not be read for verification on 2026-10-29). The older **TAQAT** portal (`https://www.taqat.sa/`) could not be read for verification either
 
 ### Visa routes for working
 
@@ -469,7 +469,7 @@ Major Saudi cities (Riyadh, Jeddah, Mecca, Medina, Dammam-Khobar) are **fully re
 |---|---|
 | **Electricity** (national) | **Saudi Energy (السعودية للطاقة — formerly Saudi Electricity Company, SEC / الشركة السعودية للكهرباء)** `https://www.se.com.sa/` — calls itself "the primary source of electricity in the Kingdom" (generation, transmission, distribution); regulated by the **Saudi Electricity Regulatory Authority (SERA — الهيئة السعودية لتنظيم الكهرباء)**; the earlier "sole licensed distributor" wording is not supported; partly privatised, PIF major shareholder (not re-verified) |
 | **Water + Wastewater** | **National Water Company (NWC — شركة المياه الوطنية)** `https://www.nwc.com.sa/` — national operator (Riyadh, Jeddah, Mecca, Medina, Eastern Province operations) |
-| **Saline water + desalination** | **Saudi Water Authority (الهيئة السعودية للمياه)** — converted from SWCC (المؤسسة العامة لتحلية المياه المالحة) by Council of Ministers decision of 7 May 2024 and tasked with water-sector policy, planning and licensing standards (Arab News, 8 May 2024, secondary); a Jun 2022 Cabinet decision ordered the transfer of SWCC's assets to **Water Solutions Company (شركة حلول المياه)**, wholly PIF-owned — current bulk-production arrangements not verified; legacy site `https://www.swcc.gov.sa/` (Cloudflare block on 2026-10-29) |
+| **Saline water + desalination** | **Saudi Water Authority (الهيئة السعودية للمياه)** — converted from SWCC (المؤسسة العامة لتحلية المياه المالحة) by Council of Ministers decision of 7 May 2024 and tasked with water-sector policy, planning and licensing standards (Arab News, 8 May 2024, secondary); a Jun 2022 Cabinet decision ordered the transfer of SWCC's assets to **Water Solutions Company (شركة حلول المياه)**, wholly PIF-owned — current bulk-production arrangements not verified; legacy site `https://www.swcc.gov.sa/` (could not be read for verification on 2026-10-29) |
 | **District cooling** | **Saudi Tabreed** (Vision 2030 mega-project areas) + **National Central Cooling Co.** + private utility partners |
 | **Telecom + fiber** | **STC (Saudi Telecom Company)** + **Mobily** + **Zain KSA** (privatised; regulator: **Communications, Space & Technology Commission — CST**, formerly CITC; `https://www.cst.gov.sa/`) |
 
@@ -1164,16 +1164,16 @@ If individual seller is engaged in regular trading (multiple flips / short-hold)
 | Royal Commission for Riyadh City | `https://www.rcrc.gov.sa/` |
 | Saudi Geological Survey (SGS) | `https://sgs.gov.sa/` |
 | NCM (meteorology) | `https://ncm.gov.sa/` |
-| Civil Defence | `https://www.998.gov.sa/` (timed out from a non-Saudi network on 2026-10-29 — not re-verified) |
+| Civil Defence | `https://www.998.gov.sa/` (could not be read for verification from outside the Kingdom on 2026-10-29) |
 | MHRSD + Qiwa (labour) | `https://www.hrsd.gov.sa/` + `https://www.qiwa.sa/` |
-| Jadarat (HRDF national employment platform for Saudi job seekers; replaced Jadara — the older TAQAT portal `https://www.taqat.sa/` timed out from a non-Saudi network on 2026-10-29) | `https://jadarat.sa/` + `https://www.hrdf.org.sa/en/products-and-services/programs/individuals/other/jadarat/` (jadarat.sa returned a Cloudflare block on 2026-10-29) |
+| Jadarat (HRDF national employment platform for Saudi job seekers; replaced Jadara — the older TAQAT portal `https://www.taqat.sa/` could not be read for verification from outside the Kingdom on 2026-10-29) | `https://jadarat.sa/` + `https://www.hrdf.org.sa/en/products-and-services/programs/individuals/other/jadarat/` (jadarat.sa could not be read for verification on 2026-10-29) |
 | Saudi Energy (ex-SEC — electricity; consumption tariffs) | `https://www.se.com.sa/` + `https://www.se.com.sa/en/Ourservices/ColumnC/Bills-and-Consumption/ConsumptionTariffs/CT1` |
 | NWC (water) | `https://www.nwc.com.sa/` + adjusted tariff from 1 Jan 2027 `https://www.nwc.com.sa/EN/pages/adujstedwaterandwastewaterservicesrate.aspx` (both could not be read for verification on 2026-10-29) |
-| SWCC (desalination) — now the Saudi Water Authority (الهيئة السعودية للمياه), since 7 May 2024 | `https://www.swcc.gov.sa/` (Cloudflare 403 on 2026-10-29; the authority's current domain not verified) |
+| SWCC (desalination) — now the Saudi Water Authority (الهيئة السعودية للمياه), since 7 May 2024 | `https://www.swcc.gov.sa/` (could not be read for verification on 2026-10-29; the authority's current domain not verified) |
 | Saudi Post (national addressing) | `https://www.splonline.com.sa/` |
 | CST — Communications, Space & Technology Commission (telecom regulator, ex-CITC) | `https://www.cst.gov.sa/` |
 | Saudi Real Estate Refinance Co. | `https://www.srco.com.sa/` |
-| REDF (Real Estate Development Fund) | `https://www.redf.gov.sa/` (timed out from a non-Saudi network on 2026-10-29 — not re-verified) |
+| REDF (Real Estate Development Fund) | `https://www.redf.gov.sa/` (could not be read for verification from outside the Kingdom on 2026-10-29) |
 | Mostadam (green building) | `https://mostadam.sa/` |
 | Saudi Green Initiative | `https://sgi.gov.sa/` |
 | Vision 2030 | `https://www.vision2030.gov.sa/` |
@@ -1189,7 +1189,7 @@ If individual seller is engaged in regular trading (multiple flips / short-hold)
 | Absher (citizen / resident services) | `https://www.absher.sa/` |
 | Ejar (tenancy registration) | `https://www.ejar.sa/` |
 | Saudi Press Agency (SPA — official news) | `https://www.spa.gov.sa/` |
-| Bureau of Experts at the Council of Ministers (laws) | `https://laws.boe.gov.sa/` (timed out from a non-Saudi network on 2026-10-29) — the Ministry of Justice legal portal (البوابة القانونية) is `https://laws.moj.gov.sa/` |
+| Bureau of Experts at the Council of Ministers (laws) | `https://laws.boe.gov.sa/` (could not be read for verification from outside the Kingdom on 2026-10-29) — the Ministry of Justice legal portal (البوابة القانونية) is `https://laws.moj.gov.sa/` |
 
 ## Status
 
