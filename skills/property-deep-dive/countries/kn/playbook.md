@@ -196,7 +196,7 @@ Governed by Federation property-tax provisions; administered by the [IRD](https:
 
 ### Stamp duty / transfer tax on a SALE — MEDIUM confidence
 
-> ⚠️ The **2023 reform shifted the stamp-duty / transfer-tax burden from SELLER to BUYER** (per the amended Stamp Act). The schedule below is **widely reported across multiple market/legal sources** (globalpropertyguide, immigrantinvest 2026) but **NOT yet pulled from the IRD page itself** (the sknird.com stamp-duty page rendered as a nav hub on fetch). **Confirm the exact current schedule + buyer-vs-seller position at** [sknird.com](https://www.sknird.com/) **/ the amended Stamp Act before stating as fact.**
+> ⚠️ The **2023 reform shifted the stamp-duty / transfer-tax burden from SELLER to BUYER** (per the amended Stamp Act). The schedule below is **widely reported across multiple market/legal sources** (globalpropertyguide, immigrantinvest 2026) but **NOT yet pulled from the IRD page itself** (the sknird.com stamp-duty page showed only navigation links when read on 2026-05-28). **Confirm the exact current schedule + buyer-vs-seller position at** [sknird.com](https://www.sknird.com/) **/ the amended Stamp Act before stating as fact.**
 
 | Transaction | Reported rate (buyer, post-2023) |
 |---|---|

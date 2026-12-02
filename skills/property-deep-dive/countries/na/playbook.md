@@ -515,7 +515,7 @@ MEDIUM — the ThinkHazard! national screening is primary, but parcel-level floo
 
 ### LTV / deposit
 
-> ⚠️ The BoN amended its loan-to-value regulations (reported effective 2023), introducing a **deposit ladder for additional residential properties**. The dossier cited a 2023 BoN media release that **could not be independently re-opened this pass**, and the "first property" deposit was not specified. **Re-fetch the BoN media release / amended LTV regulations directly before stating the ladder as fact.**
+> ⚠️ The BoN amended its loan-to-value regulations (reported effective 2023), introducing a **deposit ladder for additional residential properties**. The dossier cited a 2023 BoN media release that **could not be independently re-opened this pass**, and the "first property" deposit was not specified. **Re-read the BoN media release / amended LTV regulations directly before stating the ladder as fact.**
 
 | Borrower / property | Deposit (per BoN 2023 amended LTV regulations — RE-VERIFY at [BoN](https://www.bon.com.na/)) |
 |---|---|
@@ -742,7 +742,7 @@ These are medium-signal jurisdiction facts: the legal/tax/currency spine is prim
 ## Extension TODOs (deepen on first real run)
 
 - [ ] Land Bill enactment tracker — introduced 30 Sep 2025, at second reading in the National Assembly as of 2026-10-21 (closure of the debate moved 20 Oct 2026); tracked in `shared/regulatory-watch.md` § NA — by 2026-11-20 check the parliament.na order papers and minutes for second reading agreed, committee stage, third reading, the National Council and the Government Gazette
-- [ ] BoN amended LTV regulations (2023) — re-fetch the live media release; confirm the deposit ladder + 1st-property deposit
+- [ ] BoN amended LTV regulations (2023) — re-read the live media release; confirm the deposit ladder + 1st-property deposit
 - [ ] Non-resident mortgage deposit + whether BoN/Authorised-Dealer approval is required for non-resident borrowing — confirm per-bank
 - [ ] NamRA — exact Government Gazette notice number for the 1 Oct 2024 transfer-duty/stamp-duty commencement; personal-income-tax bracket schedule
 - [ ] BoN Exchange Control — non-resident property-sale repatriation procedure/forms (Currency-and-Exchanges manual)

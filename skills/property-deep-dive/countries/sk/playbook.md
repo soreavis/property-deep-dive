@@ -345,7 +345,7 @@ Renting property is a živnosť when services other than the basic ones tied to 
 | **SVP MP-T portál** | `https://mpt.svp.sk/svp_vmapportal/` | Map portal supplementary |
 | **SHMÚ Hydro stupne aktivity** | `https://www.shmu.sk/sk/?page=1&id=hydro_stpa` | Real-time flood activity stages 1-3 |
 | **Minzp.sk povodňové mapy** | `https://www.minzp.sk/voda/ochrana-pred-povodnami/manazment-povodnovych-rizik/povodnove-mapy.html` | Ministry environment flood policy + maps |
-| **ŠGÚDŠ Mapy prírodnej rádioaktivity** | `https://app.geology.sk/radio/` | Natural-radioactivity + radon-risk map application, 1:500,000 and 1:200,000 (ŠGÚDŠ; the former `apl.geology.sk/radio/` host was unreachable on 2026-10-23) |
+| **ŠGÚDŠ Mapy prírodnej rádioaktivity** | `https://app.geology.sk/radio/` | Natural-radioactivity + radon-risk map application, 1:500,000 and 1:200,000 (ŠGÚDŠ; the former `apl.geology.sk/radio/` address could not be read for verification on 2026-10-23) |
 | **ŠGÚDŠ map portal** | `https://www.geology.sk/maps-and-data/geophysical-maps/maps-of-natural-radioactivity/?lang=en` | Description + link to the natural-radioactivity / radon-risk maps (old `/mapovy-portal/` path 301-redirects here, 2026-10-23) |
 | **Geoportal.gov.sk radon** | `https://geoportal.gov.sk/articles/radonove-riziko` | Mapa radónového rizika SR 1:500,000 — indicative overview (Národný geoportál) |
 | **ÚVZ SAV seizmicita** (Ústav vied o Zemi SAV; Geofyzikálny ústav SAV merged into it 1 Jul 2015) | `https://www.seismology.sk/Maps/` | Seismic hazard maps for a 475-yr return period (PGA, GFÚ SAV 2012; macroseismic intensity) + epicentre map 1034–present |

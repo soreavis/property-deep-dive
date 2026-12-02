@@ -207,7 +207,7 @@ Administered by the **Office of the Tax Commissioner** on the **ARV** set by the
 | $90,001 – $120,000 | 35.00% |
 | $120,001+ | 55.00% |
 
-> ⚠️ The live gov.bm/land-tax fetch returned an **ambiguous structure** — alongside the marginal bands above it rendered a **flat base figure (~$150)** for the lowest tier; whether that $150 is per-period (×2 = ~$300/yr) needs reconciling. **Land Tax IS marginal/banded on ARV**; **verify the exact base-row treatment + current effective FY at [gov.bm/land-tax](https://www.gov.bm/land-tax) before relying.** Note the top marginal rate (55%) is on the ARV portion above $120,000 — high-ARV homes (i.e. exactly the homes a non-Bermudian must buy) carry a **material annual Land Tax**.
+> ⚠️ When read on 2026-05-28, the gov.bm/land-tax page showed an **ambiguous structure** — alongside the marginal bands above it showed a **flat base figure (~$150)** for the lowest tier; whether that $150 is per-period (×2 = ~$300/yr) needs reconciling. **Land Tax IS marginal/banded on ARV**; **verify the exact base-row treatment + current effective FY at [gov.bm/land-tax](https://www.gov.bm/land-tax) before relying.** Note the top marginal rate (55%) is on the ARV portion above $120,000 — high-ARV homes (i.e. exactly the homes a non-Bermudian must buy) carry a **material annual Land Tax**.
 - **Commercial**: 9.5% (from 1 Jul 2019); **Economic Empowerment Zones**: 7%; **tourist properties**: 8.9% (gov.bm/land-tax — *verify current*).
 - **Senior relief**: residents **65+** owning/occupying their dwelling — exemption up to **$1,791/yr** for ARV up to **$45,500** (gov.bm/land-tax — *verify current*).
 

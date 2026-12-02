@@ -199,7 +199,7 @@ For borettslag, always compute:
 - **Finn Jobb** — biggest: `https://www.finn.no/job`
 - **NAV (Arbeids- og velferdsetaten)**: `https://www.nav.no/` — its job board **arbeidsplassen.no** ("Alle ledige jobber, samlet på én plass"): `https://arbeidsplassen.nav.no/`
 - **LinkedIn NO**, **Indeed.no**, **Jobb.no** (`https://jobb.no/`)
-- **Karriereguiden** — ❌ DEPRECATED — dead on 2026-10-23 (karriereguiden.no refuses connections); verify with arbeidsplassen.nav.no
+- **Karriereguiden** — ❌ DEPRECATED — dead on 2026-10-23; verify with arbeidsplassen.nav.no
 - **Statens lønnsstatistikk** for civil service salaries
 
 ### Self-employment

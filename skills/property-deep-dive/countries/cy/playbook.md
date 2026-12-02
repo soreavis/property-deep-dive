@@ -221,7 +221,7 @@ Limassol financial-services + tech relocation hub; Nicosia Greek-Cypriot middle-
 
 **Department of Lands and Surveys** (under Min of Interior):
 - **Main portal**: https://portal.dls.moi.gov.cy/ — fully accessible to foreigners
-- **Geoportal / interactive cadastral map**: https://eservices.dls.moi.gov.cy/#/national/geoportalmapviewer — Cloudflare-challenged, browser only
+- **Geoportal / interactive cadastral map**: https://eservices.dls.moi.gov.cy/#/national/geoportalmapviewer — opens in a browser only
 - **Geospatial Information Portal**: https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/index_en/index_en — Lotus Domino legacy
 - **Search method**: by district → municipality/community → registration block (sheet/plan) → registration number (e.g., "Plot 0/123 Sheet/Plan 51/12.W.2"). **Full title search (encumbrances, mortgages, prohibitions) requires "interested person" status + fee**. Lawyer can request on buyer's behalf
 

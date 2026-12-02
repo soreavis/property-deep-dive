@@ -123,7 +123,10 @@
 "https://bank360.hu/blog/lakaseladas-koltsegei",
 "https://net.jogtar.hu/jogszabaly?docid=a1300005.tv",
 "https://www.ksh.hu/stadat_files/mun/hu/mun0046.html",
-"https://net.jogtar.hu/jogszabaly?docid=99500117.tv&timeshift=20270101"
+"https://net.jogtar.hu/jogszabaly?docid=99500117.tv&timeshift=20270101",
+"https://www.kotivizig.hu/kozep-tisza-videki/hireink/ovf-hirek/25-eve-vonult-le-az-evszazad-arvize",
+"https://www.vizugy.hu/print.php?webdokumentumid=42",
+"https://www.kotivizig.hu/kozep-tisza-videki/arvizvedelem-vizkarelharitas/arvizvedelem"
 ],
 "lines":{
 "03f67942cf8b":{"u":[67],"d":"2026-12-01"},
@@ -254,6 +257,7 @@
 "be8807b4cac5":{"u":[67,117],"d":"2026-12-01","h":"3104be91fc4c"},
 "c389aa5b8e43":{"u":[67],"d":"2026-12-01"},
 "c478643b9c17":{"u":[36,37],"d":"2026-10-23"},
+"c79e0c6c4c6e":{"u":[85,125,126,127],"d":"2026-12-02","h":"e6a426dc4566"},
 "c9e3b4063d0d":{"u":[102,103],"d":"2026-12-01","h":"f473334aa7ab"},
 "ca2e476aab51":{"u":[35],"d":"2026-10-23"},
 "cdd61ee3419f":{"u":[77],"d":"2026-10-23","h":"921b655e2e04"},
