@@ -70,6 +70,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(playbooks): Tier-B refresh of 14 playbooks, 1,069 refuted changes; none re-dated ([#627](https://github.com/soreavis/property-deep-dive/pull/627)) — by @soreavis
 
+- fix(ci): let the monthly maintenance plan finish ([#629](https://github.com/soreavis/property-deep-dive/pull/629)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
