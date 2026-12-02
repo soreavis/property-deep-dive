@@ -364,7 +364,7 @@ Key requirements:
 | **Permanent Residence Card (Thẻ Thường trú)** | Indefinite; card renewed every 10 years (Art. 43(1)) | Art. 39: state-decorated contributors; scientists / experts residing in Vietnam; foreigners sponsored by a Vietnamese-citizen parent, spouse or child permanently residing in Vietnam, after 3+ years' continuous temporary residence (Art. 40(3)); stateless persons resident since 2000 or earlier — overseas-Vietnamese status is not itself a ground | Housing Law 2023 has no separate category for permanent-resident foreigners (Art. 8(1), 17(1)); the citizen-equivalent route is marriage to a Vietnamese citizen living in Vietnam (Art. 20(2)(c)) |
 
 - **Investment visa DT category source**: Immigration Department under Ministry of Public Security `https://www.xuatnhapcanh.gov.vn/`.
-- **eVisa portal**: `https://evisa.xuatnhapcanh.gov.vn/`. The 90-day e-visa (single or multiple entry) came from Law 23/2023/QH15, in force 15 Aug 2023; Government Resolution 127/NQ-CP (14 Aug 2023, same effective date) opened e-visas to citizens of all countries and lists the entry ports. Together they made Vietnam a much easier "in-and-out" destination for foreign property owners.
+- **eVisa portal**: `https://evisa.gov.vn/`. The 90-day e-visa (single or multiple entry) came from Law 23/2023/QH15, in force 15 Aug 2023; Government Resolution 127/NQ-CP (14 Aug 2023, same effective date) opened e-visas to citizens of all countries and lists the entry ports. Together they made Vietnam a much easier "in-and-out" destination for foreign property owners.
 - **There is NO Vietnam "Golden Visa" tied to property purchase** — unlike Greece, Portugal (pre-2024 changes), Spain, etc. Property purchase does not automatically grant residency. The DT investment visa requires capital injection into a Vietnamese enterprise, not real estate purchase per se. The preferential UĐ1 visa (up to 5 yr; TRC up to 10 yr) added by Law 118/2025/QH15 from 1 Jul 2026 covers high-quality digital-technology-industry personnel and other cases preferred by a law or a resolution of the NA or its Standing Committee (UĐ2 = their spouse and children under 18) — not a property route. A long-stay 'Golden Visa' floated in 2025 remained a proposal with no enacted instrument found as at 2026-10-21.
 
 ### Self-employment / freelance reality
@@ -645,7 +645,7 @@ Sources: **NSO** (National Statistics Office, formerly GSO) `https://www.nso.gov
 | **Provincial Department of Construction (Sở Xây dựng)** | Foreign-eligible project list, building permits, sinking-fund regulation | per province (HCMC, Hanoi, Da Nang each have own portal) |
 | **Provincial Department of Agriculture and Environment (Sở Nông nghiệp và Môi trường — holds land since the 1 Mar 2025 department merger, now under Decree 150/2025/NĐ-CP, which replaced Decree 45/2025/NĐ-CP from 16 Jun 2025; formerly Sở TN&MT)** | Pink Book transfer, encumbrance search, cadastral map | per province |
 | **Provincial VPĐKĐĐ (Office for Land Use Rights Registration)** | Pink Book issuance and transfer | under the provincial Sở Nông nghiệp và Môi trường (formerly Sở TN&MT) |
-| **Vietnam Immigration (Cục Quản lý Xuất nhập cảnh)** | Visa, eVisa, TRC, work permit immigration angle | `https://www.xuatnhapcanh.gov.vn/` and `https://evisa.xuatnhapcanh.gov.vn/` |
+| **Vietnam Immigration (Cục Quản lý Xuất nhập cảnh)** | Visa, eVisa, TRC, work permit immigration angle | `https://www.xuatnhapcanh.gov.vn/` and `https://evisa.gov.vn/` |
 | **Ministry of Home Affairs (Bộ Nội vụ — absorbed MOLISA's labour portfolio, 1 Mar 2025)** | Work permit, foreign labour rules — current instrument **Nghị định 219/2025/NĐ-CP**, signed and in force **7 Aug 2025** (2026-09-18 verified) | `https://moha.gov.vn/` |
 | **Provincial Sở Cảnh sát PCCC (Fire Police)** | Fire safety inspection certificate | per province |
 | **Cục Môi trường / Department of Environment, MAE (formerly VEA)** | Air & water quality | `https://vea.mae.gov.vn/` |
@@ -692,7 +692,7 @@ Sources: **NSO** (National Statistics Office, formerly GSO) `https://www.nso.gov
 | National Assembly (statutes) | `https://quochoi.vn/` |
 | Government Portal (cabinet resolutions) | `https://chinhphu.vn/` |
 | Vietnam Immigration | `https://www.xuatnhapcanh.gov.vn/` |
-| Vietnam eVisa | `https://evisa.xuatnhapcanh.gov.vn/` |
+| Vietnam eVisa | `https://evisa.gov.vn/` |
 | Ministry of Home Affairs (work permit) | `https://moha.gov.vn/` |
 | Ministry of Public Security | `https://bocongan.gov.vn/` |
 | Ministry of Home Affairs (admin units) | `https://www.moha.gov.vn/` |
