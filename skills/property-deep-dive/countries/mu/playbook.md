@@ -105,26 +105,26 @@ The **Pas Géométriques** are the State's coastal reserve, fixed by colonial-er
 
 ### Indicative 2025 listing bands (foreign-accessible inventory)
 
-> ⚠️ Listings, not transactions. Foreign-accessible inventory (PDS / SCS / IRS / RES / IHS / G+2) is priced in **EUR or USD** by most developers; local-market inventory (which foreigners cannot buy) is in MUR and runs ~30–50 % cheaper per m². The two sets of prices are not comparable — they are different markets.
+> ⚠️ Listings, not transactions. Foreign-accessible inventory (PDS / SCS / IRS / RES / IHS / G+2) is priced in **EUR or USD** by most developers; local-market inventory (which foreigners cannot buy) is in MUR and runs ~30–50 % cheaper per m² (est., 2025 listings; no official series compares the two markets). The bands below are estimates read from agency and developer listings in 2025 (secondary tier): no official source publishes scheme prices per m², so compare current listings in the same scheme before relying on them. The two sets of prices are not comparable — they are different markets.
 
 | Locality | Segment | Listing EUR/m² (est., 2025) | Source basis |
 |---|---|---:|---|
-| **Grand Baie / Pereybère** (north) | High-end PDS / G+2 apartment | ~€4,500–€6,500 | Mauritius Luxury Estate, Pam Golding, Sotheby's listings, Q1 2025 |
-| **Grand Baie villa (PDS / IRS)** | Luxury freehold | €1.5 M–€5 M+ unit-level | agency listings 2025 |
+| **Grand Baie / Pereybère** (north) | High-end PDS / G+2 apartment | ~€4,500–€6,500 | est. from Mauritius Luxury Estate, Pam Golding, Sotheby's listings, Q1 2025 (secondary) |
+| **Grand Baie villa (PDS / IRS)** | Luxury freehold | €1.5 M–€5 M+ unit-level | est. from agency listings, 2025 (secondary) |
 | **Tamarin / Black River** (west) | PDS / SCS apartment | ~€3,500–€5,500 (≈ 15–20 % below Grand Baie) | Mauritius Luxury Estate 2025; Properstar Tamarin index |
-| **Flic en Flac** (west, mid-tier) | G+2 apartment | ~€3,000–€4,500 | Property Cloud / Lexpress Property listings 2025 |
-| **Cap Malheureux / Calodyne** (north tip) | Smaller-scale RES / villa | ~€3,000–€4,500 | listings 2025 |
-| **Bel Ombre / Le Morne** (south-west) | Resort / IHS / IRS | ~€4,000–€6,500 | IRS + IHS listings 2025 |
-| **Beau Plan / Moka / Cap Tamarin Smart Cities** | SCS apartment | ~€3,000–€4,800 | Smart City developers 2025 |
+| **Flic en Flac** (west, mid-tier) | G+2 apartment | ~€3,000–€4,500 | est. from Property Cloud / Lexpress Property listings, 2025 (secondary) |
+| **Cap Malheureux / Calodyne** (north tip) | Smaller-scale RES / villa | ~€3,000–€4,500 | est. from agency listings, 2025 (secondary) |
+| **Bel Ombre / Le Morne** (south-west) | Resort / IHS / IRS | ~€4,000–€6,500 | est. from IRS + IHS developer listings, 2025 (secondary) |
+| **Beau Plan / Moka / Cap Tamarin Smart Cities** | SCS apartment | ~€3,000–€4,800 | est. from Smart City developer price lists, 2025 (secondary) |
 | **Port Louis CBD** | Office / mixed-use, limited foreign-residential inventory | n/a residential foreign | Mostly local-market |
 | **Curepipe / Plaines Wilhems** (interior plateau) | Local-market house — **not foreign-accessible** outside scheme | n/a | — |
 
 ### Compute steps
 
-1. Listing EUR/m² = listing EUR ÷ surface m². Clarify: is the surface **interior habitable** or **including verandahs / pool deck / parking**? Mauritian luxury listings often inflate surface by 20–30 % via outdoor decks. Re-measure on viewing.
-2. Cross-check the **same scheme**'s phase-1 vs phase-2 pricing — developers re-price phase-by-phase; phase-1 buyers historically capture 5–15 % indexation.
+1. Listing EUR/m² = listing EUR ÷ surface m². Clarify: is the surface **interior habitable** or **including verandahs / pool deck / parking**? Mauritian luxury listings often inflate surface by 20–30 % via outdoor decks (est. from listing practice; no published measure). Re-measure on viewing.
+2. Cross-check the **same scheme**'s phase-1 vs phase-2 pricing — developers re-price phase-by-phase; phase-1 buyers historically capture 5–15 % indexation (est. from developer phase price lists; no published series).
 3. **For resale (secondary market)**: pull the **prior sale price** at RGD (paid search by PIN) — the realised transaction beats any listing.
-4. **Trap — IRS/PDS unit "fee for management & services"**: monthly HOA fees of **€300–€1,500/mo** are common in luxury schemes. Net of HOA + tax, the cap rate is materially lower than gross yield suggests.
+4. **Trap — IRS/PDS unit "fee for management & services"**: monthly HOA fees of **€300–€1,500/mo** (est. from scheme sales literature, 2025; data not publicly available — ask the syndic for the scheme's *état des charges* and budget) are common in luxury schemes. Net of HOA + tax, the cap rate is materially lower than gross yield suggests.
 5. **Trap — Pas Géométriques leasehold**: if any part of the property's beachfront garden is on PG, the implicit lease cost + lease-tail risk are not in the headline price. Read the *titre*.
 6. **Trap — currency mismatch**: developers price in EUR or USD but local labour/maintenance is in MUR. Carrying costs scale with MUR; capital value scales with EUR/USD. The MUR depreciation tailwind has supported foreign-buyer returns historically — not guaranteed forward.
 
@@ -187,13 +187,13 @@ The **Pas Géométriques** are the State's coastal reserve, fixed by colonial-er
 | **Registration duty (droit d'enregistrement) — Mauritian buyer or non-scheme transaction** | **5 %** on deed value; a citizen of Mauritius with total income ≤ MUR 2 M may claim an RDA s.27 reduction capped at MUR 150,000 (freehold bare land ≤ 844 m² or droit de surélévation) or MUR 300,000 (residential co-propriété lot, freehold land with a residential building, ex-CHA / NHDC unit), excluding RES 2007 scheme property — caps raised from MUR 125,000 / 250,000 by Finance Act 2026 s.16(c), in force 13 Aug 2026; not available to non-citizens | Registration Duty Act, MRA (`https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=UmVnaXN0cmF0aW9uIER1dHkgQWN0&docnumber=&doctype=act`) |
 | **Registration duty — non-citizen buyer under EDB scheme (IRS/RES/PDS/SCS/IHS) OR G+2 / R+2** | **5 %** (the 10 % rate from 1 Jul 2026 was **repealed**) | Finance Act 2025 §49 had inserted RDA s.3(1G) at 10 %; **Finance Act 2026 (Act No. 14 of 2026, gazetted 13 Aug 2026) s.16(b) repeals s.3(1G)** — treatment of deeds registered 1 Jul–12 Aug 2026: verify with MRA (2026 data, source [Finance Bill No. XII of 2026](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1226.pdf) + EY Alert on Finance Act 2026); history: (2026-07-02 verified, source: [Finance Act 2025 PDF](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2025/08/18_THE-FINANCE-ACT-2025-.pdf); KPMG SA Tax Alert 95; PwC Mauritius National Budget 2025-26) |
 | **Land transfer tax (taxe de transfert sur les biens immobiliers) — seller pays** | **5 %** standard (the flat 10 % non-citizen resale rate under LDTA s.4(9) is repealed by Finance Act 2026 s.9(a)(i) — Act No. 14 of 2026, gazetted 13 Aug 2026); **+10 % additional duty** (transferor pays) on transfer to a non-citizen of residential property on State land / Pas Géométriques under NCPRA s.3(3)(c)(v), unless a notarial presale agreement predates 19 Jun 2026 (LDTA s.4(11) + Seventh Schedule Part IV) | Land (Duties and Taxes) Act 1984, as amended by Finance Act 2025 §29 — Seventh Schedule Part III (`https://www.mra.mu/download/TheLandAct.pdf`) |
-| **Notary fees** | **0.5–2 % sliding scale + 15 % VAT**; total typically **0.6–1.15 %** of deed value | Sliding: 2 % first MUR 250k → 1.5 % next 500k → 1 % next 1M → 0.5 % balance (Notarial profession barème) |
+| **Notary fees** | **0.5–2 % sliding scale + 15 % VAT**; total typically **0.6–1.15 %** of deed value | Sliding: 2 % first MUR 250k (min. MUR 1,000) → 1.5 % next 500k → 1 % next 1M → 0.5 % balance (2026 data, source [Notaries Act 2008, Schedule Part I](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=Tm90YXJpZXMgQWN0&docnumber=&doctype=act)); computed for the worked example's MUR 27.84 M deed (USD 600,000 × 46.4): 5,000 + 7,500 + 10,000 + 130,450 (0.5 % of the MUR 26.09 M balance) = MUR 152,950; × 1.15 VAT = MUR 175,893 ≈ 0.63 % of the deed; agency guides quote 0.6–1.15 % incl. VAT, the top being a flat 1 % + VAT often charged on IRS / RES / PDS / SCS deeds (secondary: Novaterra 2026) |
 | **EDB application fee (PDS / IRS / RES)** | **MUR 25,000** non-refundable | EDB Guidelines 2025 |
-| **Stamp duty / minor admin (extracts, certificates)** | ~MUR 2,500–10,000 | Notary discretion |
+| **Stamp duty / minor admin (extracts, certificates)** | ~MUR 2,500–10,000 | Statutory notary fees: Rs 500 per copy or extract (Part VI) and at least Rs 1,000 per other document signed in the notary's office (Part V) (2026 data, source [Notaries Act 2008, Schedule](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=Tm90YXJpZXMgQWN0&docnumber=&doctype=act)); the MUR 2,500–10,000 total for searches, stamps and file opening is an agency-guide range (2026, secondary: Creole Mauritius) — confirm on the notary's itemised fee note |
 | **Total transaction cost (buyer side, EDB scheme, current 5 % regime)** | **~7–8 %** of price | Sum |
 | **Total transaction cost (buyer side, EDB scheme, post-10 % regime)** | n/a — the 10 % regime (from 1 Jul 2026) was repealed by Finance Act 2026 (gazetted 13 Aug 2026); deeds registered 1 Jul–12 Aug 2026: verify with MRA | — |
 
-> ⚠️ The Finance Act 2025 5 → 10 % shift was **repealed by Finance Act 2026** (gazetted 13 Aug 2026) — registration duty for EDB-scheme non-citizen buyers is back to 5 %. Separate new cost: a 10 % transferor-paid additional duty where a non-citizen buys residential property on State land / Pas Géométriques (check the land tenure in the title). Budget Speech 2026-27 (19 Jun 2026, paras 180-181) also ANNOUNCED that no new G+2 leases authorising the sale of apartments on State land / Pas Géométriques to foreigners will be granted; that measure is not in Finance Act 2026 and no implementing instrument was located as at 2026-10-21 — verify with the Ministry of Housing and Lands / EDB before reserving such a unit.
+> ⚠️ The Finance Act 2025 5 → 10 % shift was **repealed by Finance Act 2026** (gazetted 13 Aug 2026) — registration duty for EDB-scheme non-citizen buyers is back to 5 %. Separate new cost: a 10 % transferor-paid additional duty where a non-citizen buys residential property on State land / Pas Géométriques (check the land tenure in the title). Budget Speech 2026-27 (19 Jun 2026, paras 180-181) also ANNOUNCED that no new G+2 leases authorising the sale of apartments on State land / Pas Géométriques to foreigners will be granted; that measure is not in Finance Act 2026, and the [Non-Citizens (Property Restriction) Act](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=Tm9uLUNpdGl6ZW5zIChQcm9wZXJ0eSBSZXN0cmljdGlvbikgQWN0&docnumber=&doctype=act) carries no amendment after Act 18 of 2025 as at 2026-12-01 — verify with the Ministry of Housing and Lands / EDB before reserving such a unit.
 
 ### Annual property taxes — Mauritius is light
 
@@ -214,9 +214,9 @@ Source: **Finance Act 2026 (Act No. 14 of 2026) s.7(v) + s.28(12)**, gazetted 13
 | Next 11,000,000 (i.e., 1,000,001–12,000,000) | **20 %** |
 | Above 12,000,000 | **35 %** |
 
-- The exempt monthly income threshold (PAYE) was raised from MUR 30,000 → MUR 38,462 by the Finance Act 2025 reform; MRA's PAYE page still showed the 3-band scale when fetched 2026-10-21 — confirm the 2026-27 withholding schedule with MRA.
+- The exempt monthly income threshold (PAYE) was raised from MUR 30,000 → MUR 38,462 by the Finance Act 2025 reform; [MRA's PAYE page](https://www.mra.mu/index.php/employers/paye) still showed the Rs 38,462 exemption and the 3-band scale on 2026-12-01 — confirm the 2026-27 withholding schedule with MRA.
 - History: Finance Act 2025 replaced the eleven-band 0–20 % schedule of 1 July 2023 with 3 brackets (0/10/20 %) for income year 2025-26; Finance Act 2026 s.7(v) adds the fourth **35 %** band above MUR 12 M from income year 2026-27 (tax year ending 30 Jun 2027), with no sunset.
-- **Solidarity Levy** (formerly 25 % surcharge over MUR 3 M) — abolished (MRA communiqué of 8 Jun 2023). **Fair Share Contribution** (15 % of leviable income above MUR 12 M) applied to individuals for income year 2025-26 only: Finance Act 2026 s.7(b) amended ITA s.16C(3) so it does not apply to individuals for TY 2027 or TY 2028 — the 35 % band replaces it (MRA's PAYE page still showed FSC "up to 30 June 2028" on 2026-10-21; the Act supersedes it).
+- **Solidarity Levy** (formerly 25 % on leviable income above MUR 3 M, capped at 10 % of net income) — abolished from income year 2023-24 (KPMG Mauritius Budget 2023-24 tax analysis, secondary). **Fair Share Contribution** (15 % of leviable income above MUR 12 M) applied to individuals for income year 2025-26 only: Finance Act 2026 s.7(b) amended ITA s.16C(3) so it is payable only for the income year commencing 1 July 2025 — the 35 % band replaces it (MRA's PAYE page still showed FSC "up to 30 June 2028" on 2026-12-01; the Act supersedes it) (2026 data, source [Income Tax Act s.16C](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=SW5jb21lIFRheCBBY3Q&docnumber=&doctype=act)).
 
 ### Capital gains tax — none (residential property)
 
@@ -229,28 +229,28 @@ Source: **Finance Act 2026 (Act No. 14 of 2026) s.7(v) + s.28(12)**, gazetted 13
 - Resident or non-resident: **rental income is taxable as ordinary income** at the progressive 0/10/20/35 % rates — 35 % on chargeable income above MUR 12 M from income year 2026-27 (Income Tax Act First Schedule as replaced by Finance Act 2026 s.7(v)).
 - **Non-residents pay only on Mauritius-source income**, no allowances/reliefs (PwC).
 - **Deductions** allowed: interest on home loan, repairs, agency commission, insurance, council rate, depreciation per the schedule.
-- **VAT (TVA)**: 15 % standard rate. **Letting of bare residential land or unfurnished residential dwellings**: VAT-exempt. **Furnished holiday lets** above the **MUR 6 M annual turnover** threshold: VAT-registrable (verify at MRA).
+- **VAT (TVA)**: 15 % standard rate. **Letting of bare residential land or unfurnished residential dwellings**: VAT-exempt. **Furnished holiday lets** above the **MUR 3 M annual turnover** threshold (cut from MUR 6 M on 1 Oct 2025; [MRA VAT registration guide](https://www.mra.mu/download/GuideVATReg.pdf)): VAT-registrable.
 
-### Worked example — buy and sell a USD 600,000 G+2 apartment, hold 8 years
+### Worked example (illustrative) — buy and sell a USD 600,000 G+2 apartment, hold 8 years
 
 > Illustrative computation; verify rates and effective dates with MRA + a Mauritian notary before relying.
 
 - Purchase 2026 deed value: USD 600,000 ≈ MUR 27.84 M (@ 46.4)
 - Registration duty (5 %; the 10 % regime was repealed by Finance Act 2026): 5 % × 27.84 M = **MUR 1.392 M ≈ USD 30,000**
-- Notary fees (1 % + VAT, est.): ~USD 6,900
-- EDB fee + admin: ~USD 600
-- **Total acquisition cost**: ~USD 37,500 (≈ 6.3 % of price)
-- 8 years of net rental at, say, USD 25,000/yr × 0.8 (post-tax + management) = USD 160,000 cumulative
-- Sale 2034 at USD 800,000 (assume 3.3 %/yr appreciation in USD)
+- Notary fees (statutory scale + 15 % VAT, computed in the Notary fees row above): MUR 175,893 ≈ USD 3,790 (computed: 175,893 ÷ 46.4); a notary charging a flat 1 % + VAT would bill ~USD 6,900 (computed: 600,000 × 1.15 %)
+- EDB fee + admin: ~USD 600 (est.: the EDB's [G+2 acquisition guidelines](https://edbmauritius.org/wp-content/uploads/2022/10/Guidelines-acquisition-of-apartments-incl.residency.pdf) list no processing fee — confirm with the EDB; budgeted at the MUR 25,000 [PDS processing fee](https://edbmauritius.org/wp-content/uploads/2024/05/Guidelines-PDS.pdf) ÷ 46.4 ≈ USD 539 plus bank and courier charges)
+- **Total acquisition cost**: ~USD 34,400 (≈ 5.7 % of price; computed: 30,000 + 3,790 + 600 = 34,390), or ~USD 37,500 (≈ 6.3 %) with a flat 1 % + VAT notary fee
+- 8 years of net rental at, say, USD 25,000/yr × 0.6 (post-tax + management) × 8 = USD 120,000 cumulative (est.: USD 25,000 is ~4.2 % gross on USD 600,000, between the long-let and short-let bands in `--rental`; 0.6 is the midpoint of the 50–70 % net-of-gross range given there)
+- Sale 2034 at USD 800,000 (assumes ~3.7 %/yr appreciation in USD: 1.037 compounded over 8 years = × 1.337, and USD 600,000 × 1.337 ≈ USD 802,000; est., illustrative)
 - Land Transfer Tax (5 %, seller; the flat 10 % non-citizen resale rate was repealed by Finance Act 2026 s.9(a)(i)): 5 % × USD 800,000 = **USD 40,000** — plus a further 10 % additional duty only if the unit sits on State land / Pas Géométriques and the buyer is a non-citizen
-- Net to seller before notary: ~USD 760,000
+- Net to seller before notary: USD 800,000 − USD 40,000 = ~USD 760,000 (computed)
 - Capital + currency repatriation via authorised bank under original investment file
 
 ### Future risk
 
-- The **5 → 10 % registration duty hike** (Finance Act 2025) was **repealed by Finance Act 2026** (gazetted 13 Aug 2026); the live watch items are the new 10 % additional duty on non-citizen transfers of State-land / Pas Géométriques residential property and the Budget 2026-27 announcement (not legislated as at 2026-10-21) that no new G+2 leases authorising sale to foreigners will be granted on State land / Pas Géométriques.
+- The **5 → 10 % registration duty hike** (Finance Act 2025) was **repealed by Finance Act 2026** (gazetted 13 Aug 2026); the live watch items are the new 10 % additional duty on non-citizen transfers of State-land / Pas Géométriques residential property and the Budget 2026-27 announcement (not in Finance Act 2026, and the [Non-Citizens (Property Restriction) Act](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=Tm9uLUNpdGl6ZW5zIChQcm9wZXJ0eSBSZXN0cmljdGlvbikgQWN0&docnumber=&doctype=act) carries no amendment after Act 18 of 2025 as at 2026-12-01) that no new G+2 leases authorising sale to foreigners will be granted on State land / Pas Géométriques.
 - **Tax treaty pressures**: Mauritius–India DTA was revised in 2017 to remove the legacy CGT exemption on Indian-source equity gains (post-2017 grandfathering). Future reform of any active DTA could shift effective rates for cross-border investors.
-- **OECD BEPS / Pillar Two** participation — Mauritius is implementing a 15 % global minimum tax on qualifying multinationals from 2025–2026, but this is corporate, not residential.
+- **OECD BEPS / Pillar Two** participation — Mauritius levies a 15 % Qualified Domestic Minimum Top-up Tax on qualifying multinational groups (Income Tax Act Sub-Part AF, added by Finance Act 2025 with effect from 1 July 2025), but this is corporate, not residential (2026 data, source [Income Tax Act](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=SW5jb21lIFRheCBBY3Q&docnumber=&doctype=act)).
 - **Verify all rates at `https://www.mra.mu/` and `https://mof.govmu.org/`** before any transaction.
 
 ---
@@ -259,7 +259,7 @@ Source: **Finance Act 2026 (Act No. 14 of 2026) s.7(v) + s.28(12)**, gazetted 13
 
 ### Long-term residential lease
 
-- **Lease law**: governed by the **Code Civil mauricien** (articles 1708 onwards, *louage des choses*) + specific tenancy provisions in the **Landlord and Tenant Act 1999** for controlled lettings (mostly older / lower-rent stock).
+- **Lease law**: governed by the **Code Civil mauricien** (articles 1708 onwards, *louage des choses*) + specific tenancy provisions in the **Landlord and Tenant Act 1999** (Act 6 of 1999) for controlled lettings (mostly older / lower-rent stock); that Act does not apply to premises let at a rent that includes furniture, board or equipment (s.3(2)(a)), so a furnished let rests on the Code Civil (2026 data, sources [Code Civil Mauricien](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=Q29kZSBDaXZpbCBNYXVyaWNpZW4=&docnumber=&doctype=act) + [Landlord and Tenant Act](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=TGFuZGxvcmQgYW5kIFRlbmFudCBBY3Q=&docnumber=&doctype=act), Laws of Mauritius).
 - **Standard lease**: 1–3 year term; deposit 1–2 months; rent escalation typically annual indexed to CPI (Statistics Mauritius CPI, `https://statsmauritius.govmu.org/`).
 - **Eviction**: judicial via the District Court; non-payment recovery 6–18 months realistic.
 - **Foreign owner** can let freely if the property is in an EDB scheme; for **G+2 apartments**, the foreign owner **must occupy the property as primary residence** under EDB rules unless explicitly approved for letting — **verify with EDB before letting a G+2 unit**.
@@ -267,25 +267,25 @@ Source: **Finance Act 2026 (Act No. 14 of 2026) s.7(v) + s.28(12)**, gazetted 13
 ### Short-term / tourist rentals (location meublée touristique)
 
 - **Tourism Authority Act + Tourism Act 2006** (administered by the **Tourism Authority** — `https://tourismauthority.mu/`) — short-let on Airbnb/Booking is regulated as a **"Tourist Residence"** or **"Hosted Apartment"** licence
-- **Required**: Tourism Authority licence (TA), registration with EDB if scheme property, VAT registration above MUR 6 M turnover, payment of **Environmental Protection Fee (PRGF / TPT-equivalent)** per night in some cases
+- **Required**: Tourism Authority licence (TA), registration with EDB if scheme property, VAT registration once taxable turnover exceeds **MUR 3 M** a year (MUR 6 M until 30 Sep 2025), the **tourist fee of €3 per tourist per night** (under-12s exempt) that the manager of licensed tourist accommodation collects from 1 Oct 2025 (Tourism Authority Act s.39B), and the **Environment Protection Fee of 0.85 % of monthly turnover** for a guest house or tourist residence of more than 4 bedrooms (Environment Act 2024 s.94) (2025 data, sources [MRA VAT registration guide, Sep 2025](https://www.mra.mu/download/GuideVATReg.pdf) + [Finance Act 2025](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2025/08/18_THE-FINANCE-ACT-2025-.pdf) + [Environment Act 2024](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2024/05/act0324.pdf))
 - **Local-council clearance**: Building & Land Use Permit (BLP) at the relevant municipal/district council for the change-of-use; in scheme developments the management company often handles the licence centrally
-- **Tax**: rental income at 0/10/20/35 % progressive (35 % band above MUR 12 M chargeable income from income year 2026-27; see `--tax`); VAT 15 % above threshold
+- **Tax**: rental income at 0/10/20/35 % progressive (35 % band above MUR 12 M chargeable income from income year 2026-27; see `--tax`); VAT 15 % once taxable turnover exceeds MUR 3 M (2026 data, sources [Income Tax Act, consolidated](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=SW5jb21lIFRheCBBY3Q=&docnumber=&doctype=act) + [MRA VAT registration guide, Sep 2025](https://www.mra.mu/download/GuideVATReg.pdf))
 - **Enforcement**: increasingly active — Tourism Authority published 2024 guidelines on platform-listed unlicensed lets; verification against the licence register is straightforward for compliance
 
 ### Indicative gross yields (2025, est.)
 
-> Listings + agency reports + 2Futures / Diamond Estates indicative; verify per-property.
+> Estimates from 2025 listings and agency reports (2Futures / Diamond Estates, secondary tier); no official rent or yield series covers scheme property. Compute gross yield yourself as achieved annual rent (not the listed rent) ÷ purchase price, and verify per property.
 
 | Configuration | Gross yield (est.) |
 |---|---|
-| Grand Baie — luxury PDS villa, short-let peak-season | ~5–7 % gross (long-let lower at ~3–4 %) |
-| Tamarin / Black River — PDS apartment, short-let | ~5–7 % gross |
-| Flic en Flac — G+2 apartment, short-let | ~5–8 % gross |
-| Beau Plan / Moka SCS — long-let to expat employee | ~3–4 % gross |
+| Grand Baie — luxury PDS villa, short-let peak-season | ~5–7 % gross, est. (long-let lower at ~3–4 %, est.) |
+| Tamarin / Black River — PDS apartment, short-let | ~5–7 % gross, est. |
+| Flic en Flac — G+2 apartment, short-let | ~5–8 % gross, est. |
+| Beau Plan / Moka SCS — long-let to expat employee | ~3–4 % gross, est. |
 | Port Louis — local-market apartment (foreigner not eligible to buy outside scheme) | n/a foreign |
-| Bel Ombre / Le Morne — IHS hotel-room investment (managed pool) | ~4–6 % net (managed pool, owner usage 30–45 days/yr typical) |
+| Bel Ombre / Le Morne — IHS hotel-room investment (managed pool) | ~4–6 % net, est. (managed pool; owner usage 30–45 days/yr typical, est.) |
 
-Net yields after **HOA fees** (€300–€1,500/mo for IRS/PDS), management commission (typically **15–25 %** for short-let), local rate, insurance, maintenance, and **20 % marginal income tax** (35 % on chargeable income above MUR 12 M from income year 2026-27) typically come in at **50–70 % of gross**.
+Net yields after **HOA fees** (€300–€1,500/mo for IRS/PDS), management commission (typically **15–25 %** for short-let), local rate, insurance, maintenance, and **20 % marginal income tax** (35 % on chargeable income above MUR 12 M from income year 2026-27) typically come in at **50–70 % of gross** (est.: the HOA, commission and net-share figures are agency-practice estimates, not a published series — check the scheme's *état des charges* and the manager's mandate; tax bands per the consolidated Income Tax Act).
 
 ### Strategic notes
 
@@ -312,28 +312,30 @@ Net yields after **HOA fees** (€300–€1,500/mo for IRS/PDS), management com
 
 ### Self-employment / business setup
 
-OP criteria below: EDB Act First Schedule Part I as replaced by the **Economic and Financial Measures (Miscellaneous Provisions) Act 2026** (Act No. 13 of 2026) s.15(e), in force 13 Aug 2026 except the new Technical category (date fixed by Proclamation) (2026 data, source [EFMMP Bill No. XIII of 2026](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf) + KPMG Tax Alert 09, Aug 2026).
+OP criteria below: EDB Act First Schedule Part I as replaced by the **Economic and Financial Measures (Miscellaneous Provisions) Act 2026** (Act No. 13 of 2026) s.15(e), in force 13 Aug 2026 except the new Technical category (not yet in force; date to be fixed by Proclamation); permit validity per Immigration Act 2022 s.12(8) (2026 data, sources [EDB Act 2017, consolidated](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=RWNvbm9taWMgRGV2ZWxvcG1lbnQgQm9hcmQgQWN0IDIwMTc=&docnumber=&doctype=act) + [Immigration Act 2022, consolidated](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web?doctitle=SW1taWdyYXRpb24gQWN0IDIwMjI=&docnumber=&doctype=act), Laws of Mauritius; commencement per [EFMMP Bill No. XIII of 2026](https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf)).
 
-- **Occupation Permit (OP) — Self-Employed**: initial investment **USD 50,000**, services sector only, at least 3 letters of intent (2 from local clients); turnover **MUR 2 M from year 3** and **MUR 3 M from year 5** for renewal. Initial 3-year OP, renewable 10-year on track record.
+- **Occupation Permit (OP) — Self-Employed**: initial investment **USD 50,000**, services sector only, at least 3 letters of intent (2 from local clients); turnover **MUR 2 M from year 3** and **MUR 3 M from year 5** for renewal. The OP is valid for 10 years from issue (Immigration Act 2022 s.12(8)(a)).
 - **Occupation Permit (OP) — Investor**: initial investment **USD 100,000**, transferred from abroad into a Mauritian bank account within 60 days of the OP being issued; turnover **MUR 5 M from year 3** and **MUR 8 M from year 5** for renewal (the Finance Act 2025 USD 50,000 track is removed). 10-year permit, renewable.
-- **Occupation Permit (OP) — Professional**: salaried role with a Mauritian employer; minimum **monthly basic salary MUR 50,000** in every sector, no ICT/BPO exception (was MUR 30,000); existing holders are assessed under the old criteria at their first renewal (Immigration Act s.40(3B), in force 1 Oct 2026). 3-year permit (typically aligned with employment contract).
+- **Occupation Permit (OP) — Professional**: salaried role with a Mauritian employer; minimum **monthly basic salary MUR 50,000** in every sector, no ICT/BPO exception (was MUR 30,000); existing holders are assessed under the old criteria at their first renewal (Immigration Act s.40(3B), in force 1 Oct 2026). Valid for the length of the employment contract or 10 years from issue, whichever is shorter (Immigration Act 2022 s.12(8)(b)).
 - **Family Occupation Permit** — **ABOLISHED** (Act No. 13 of 2026 s.15(e) repeals Part II of the First Schedule; it required a USD 250,000 contribution to the COVID-19 Projects Development Fund).
 - **20-year Permanent Residence Permit (PRP)** — all routes need 5 years on the permit (criteria unchanged since Finance Act 2025, gazetted 9 Aug 2025): Investor with turnover of MUR 15 M a year for 5 years or MUR 75 M in total over 5 consecutive years; Professional with MUR 400,000 monthly salary for 5 consecutive years; Self-Employed with MUR 3 M a year for 5 years or MUR 15 M in total (KPMG Tax Alert 09 pre/post table, secondary — verify with the EDB; `https://passport.govmu.org/passport/?page_id=626` still shows the superseded 3-year criteria). Act No. 13 of 2026 adds an AI Founder (USD 1 M) alternative and the golden-visa route below.
 - **Golden visa** (Act No. 13 of 2026, in force 13 Aug 2026): issued by the Passport Officer on the EDB's recommendation; a holder who invests at least **USD 1 M** within 12 months of issue "in any business activity other than acquisition of a residential property under the EDB property schemes" qualifies for a PRP — **buying EDB-scheme property does NOT count**; the property-linked residence route stays the USD 375,000 EDB-scheme RP. The EDB describes a renewable two-year e-visa covering spouse and dependent children; Finance Act 2026 extends the Premium Visa tax treatment (ITA s.73B, s.74A) to holders. Whether applications are open: data not publicly available — verify with the EDB at `https://residency.mu/` (2026 data, source EFMMP Bill No. XIII of 2026 + [EDB newsroom, 1 Jul 2026](https://edbmauritius.org/newsroom/edb-board-advances-policy-measures-to-strengthen-skills-investment-and-innovation) + KPMG Tax Alert 09).
-- **Company structures**: **Domestic Company** (Companies Act 2001) — minimum capital nominal; **Global Business Licence (GBL)** — for international cross-border activity, regulated by Financial Services Commission (`https://www.fscmauritius.org/`); **Authorised Company (AC)** — outside Mauritius management. **GBL companies pay 15 % CIT** with **80 % partial exemption** on qualifying foreign income → effective 3 % CIT for qualifying activities. **Domestic** companies pay 15 % CIT.
+- **Company structures**: **Domestic Company** (Companies Act 2001) — minimum capital nominal; **Global Business Licence (GBL)** — for international cross-border activity, regulated by Financial Services Commission (`https://www.fscmauritius.org/`); **Authorised Company (AC)** — outside Mauritius management. **GBL and domestic companies both pay 15 % CIT**; any company, GBL or domestic, can claim the **80 % partial exemption** on specified foreign-source income (e.g. foreign dividends, interest), which gives an effective 3 % on that income (computed: 15 % × (1 − 80 %) = 3 %), with no foreign tax credit on income so exempted (2026 data, source [PwC Worldwide Tax Summaries, last reviewed 15 Jun 2026](https://taxsummaries.pwc.com/mauritius/corporate/taxes-on-corporate-income), secondary — verify at `https://www.mra.mu/`).
 - **CSG (Contribution Sociale Généralisée)**: replaced the NPF (National Pensions Fund) for employees in 2020; ~1.5 % employee + ~3 % employer for income up to MUR 50,000/mo, ~3 % + ~6 % above; self-employed ~MUR 150/mo (est. — CSG rates have been revised since 2020; verify current schedule with the MRA / Mauritius Revenue Authority).
 - **Mauritius Africa Strategy / Africa Centre of Excellence**: Mauritius positions itself as a financial hub between Africa and Asia; many fund management, treasury, and holding-company roles open to qualified expats
 
 ### Salary benchmarks (est., 2025)
 
-| Role | Gross MUR/month (est.) | EUR equiv. |
+| Role | Gross MUR/month (est.) | EUR equiv. (MUR ÷ 51.4) |
 |---|---:|---:|
-| Junior IT / BPO agent | ~25,000–45,000 | ~€500–€900 |
-| Mid-level developer / accountant | ~50,000–100,000 | ~€1,000–€2,000 |
-| Senior finance / fund administration (GBL sector) | ~120,000–250,000 | ~€2,400–€5,000 |
-| Hospitality manager (luxury hotel) | ~80,000–180,000 | ~€1,600–€3,600 |
-| Bilingual EN/FR admin | ~30,000–60,000 | ~€600–€1,200 |
-| **National minimum wage (2025)** | **MUR 16,500/mo** (export-sector workers); ~MUR 18,500 non-export (verify current at Ministry of Labour) | ~€330–€370 |
+| Junior IT / BPO agent | ~25,000–45,000 (est.) | ~€490–€880 |
+| Mid-level developer / accountant | ~50,000–100,000 (est.) | ~€970–€1,950 |
+| Senior finance / fund administration (GBL sector) | ~120,000–250,000 (est.) | ~€2,330–€4,860 |
+| Hospitality manager (luxury hotel) | ~80,000–180,000 (est.) | ~€1,560–€3,500 |
+| Bilingual EN/FR admin | ~30,000–60,000 (est.) | ~€580–€1,170 |
+| **National minimum wage (2026)** | **MUR 17,745/mo** (up from MUR 17,110; National Minimum Wage (Amendment) Regulations 2026) | ~€345 |
+
+Role bands are 2025 estimates: no official survey publishes pay by these roles. Calibration: Statistics Mauritius puts the 2024 average monthly income of employees at MUR 32,800 (median about MUR 25,000), MUR 50,100 for managers, professionals and technicians (ISCO 1–3) and MUR 28,000 for clerical support workers ([Labour Force, Employment and Unemployment 2024](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2025/EI1855/LF_Emp_Unemp_Yr24_200525.pdf) — rates/figures may have changed since). Every band sits above the 2026 minimum wage of MUR 17,745, and an OP Professional needs at least MUR 50,000 basic a month, so most junior IT/BPO and admin salaries fall below what the work-permit route requires. EUR column computed: MUR ÷ 51.4, the mean of the Bank of Mauritius consolidated indicative EUR TT buying (50.6545) and selling (52.1726) rates on 30 Nov 2026 (2026 data, sources [Cabinet decisions, 9 Jan 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%2009.01.2026.pdf) + [Bank of Mauritius](https://www.bom.mu/markets/foreign-exchange/consolidated-indicative-exchange-rates)).
 
 ### Catchment heuristics
 
@@ -345,7 +347,7 @@ OP criteria below: EDB Act First Schedule Part I as replaced by the **Economic a
 
 ### Sector-by-sector remote-work / digital-nomad fit
 
-- **Digital nomad / remote employee for foreign company**: **Premium Visa** (introduced 2020; renewed 2024 framework) — 1-year renewable, no Mauritian employment, requires foreign income ≥ USD 1,500/mo (verify current threshold at `https://edbmauritius.org/premium-visa`). Tax residency depends on day count.
+- **Digital nomad / remote employee for foreign company**: **Premium Visa** — 1-year renewable, multi-entry, no Mauritian employment; proof of monthly income of at least **USD 1,500 per adult applicant** plus **USD 500 per dependent child** (2023 data, source [EDB Premium Visa FAQs](https://edbmauritius.org/wp-content/uploads/2023/12/FAQs-Premium-Visa.pdf) — rates/figures may have changed since; verify current threshold at `https://edbmauritius.org/premium-visa`). Tax residency depends on day count.
 
 ---
 
@@ -379,11 +381,11 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 #### Historical impact
 
 - **Carol (1960)**: 42 deaths, ~100,000 homes destroyed (pre-modern building code)
-- **Gervaise (1975)**: peak gust **280 km/h** at Plaisance — the highest ever recorded on the island; 10 deaths; ~USD 200 M damage (1975 USD)
-- **Hollanda (1994)**: ~USD 135 M damage; 2 deaths
+- **Gervaise (1975)**: peak gust **280 km/h** — the highest on the [MMS list of historical cyclones](https://metservice.intnet.mu/publications/list-of-historical-cyclones.php) (recorded at Mon Desert per Wikipedia); 10 deaths; ~USD 200 M damage (1975 USD) (deaths and damage: Wikipedia, tertiary)
+- **Hollanda (1994)**: gusts 216 km/h ([MMS](https://metservice.intnet.mu/publications/list-of-historical-cyclones.php)); ~USD 135 M damage (1994 USD); 2 deaths (damage and deaths: Wikipedia, tertiary)
 - **Dina (2002)**: structural damage; insurance industry stress
 - **Bella (1990)** + **Connie (2000)**: severe Rodrigues impact
-- **Belal (Jan 2024)**: severe flooding in Port Louis CBD + central plateau; multiple deaths; commercial damage substantial; flagged climate-attribution debate
+- **Belal (Jan 2024)**: torrential rain and flooding in many areas of Mauritius on 15–16 Jan, Port Louis roads impassable, cars washed away or submerged; at least 2 deaths, ~100,000 people affected (2024 data, source [OCHA Flash Update No. 1, 16 Jan 2024](https://reliefweb.int/report/mauritius/mauritius-cyclone-season-flash-update-no-1-16-january-2024) — rates/figures may have changed since)
 - **Garance (2025)**: Réunion / Mauritius / Madagascar — early-2025 event; impact under assessment
 - **Average**: 3–5 system passages within forecast range per season (Nov–April), 1–2 making sufficiently close approach to trigger Class III–IV in any given year
 
@@ -394,13 +396,13 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 
 ### Flood risk (heavy rain + flash)
 
-- **Tropical depressions + climate-change intensified rainfall** drive the bigger property-impact events. **Belal (Jan 2024)** flash-flooded Port Louis CBD with metres of water; 2013 Port Louis flash flood killed 11.
+- **Tropical depressions + climate-change intensified rainfall** drive the bigger property-impact events. **Belal (Jan 2024)** flooded Port Louis, leaving roads impassable (OCHA); the 30 Mar 2013 Port Louis flash flood (around 15 cm of rain in about 2 hours) killed at least 11 (2013 data, source [FloodList](https://floodlist.com/africa/flash-floods-mauritius), secondary — rates/figures may have changed since).
 - **Land Drainage Authority** publishes flood-prone-zone maps for major catchments. Verify **building permit** explicitly addressed flood mitigation if property is on a low-lying lot near a *rivière* or *ravin*.
 - **Topographic flood-risk pattern**: Port Louis CBD (low coastal plain at the foot of the Moka range), Plaines Wilhems valleys, Black River outlet, Mahebourg flats — all elevated risk. Coastal village stock is generally **not** in heavy-flood zones (most coast is on raised coral platform); the central-plateau river basins are the bigger flood concern.
 
 ### Coastal erosion + sea-level rise
 
-- **MOI + UNDP-supported reports** identify ~25 % of Mauritian beaches actively eroding. Coastal-zone property faces compounded SLR + cyclone surge risk through 2050.
+- Surveys found **~17 % of Mauritian beaches (about 13 km)** suffering from erosion (2017 data, source [WIO Journal of Marine Science special issue, hosted by UNFCCC](https://unfccc.int/sites/default/files/resource/Recent%20acceleration%20of%20sea%20level%20rise%20in%20Mauritius%20and%20Rodrigues.pdf), secondary — rates/figures may have changed since). Coastal-zone property faces compounded SLR + cyclone surge risk through 2050.
 - **Pas Géométriques** (81 m 21 cm coastal reserve) provides a **statutory buffer**: no permanent freehold structure is built within 81 m of HWM. This is the strongest coastal-property protection in the Indian Ocean — but PG-leasehold structures (typical for hotel beach gardens) face full surge exposure.
 - **30 m setback** from HWM is mandatory for *new* hard structures (Coastal Development Design Guidelines).
 
@@ -465,23 +467,23 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 
 | Operator | Coverage | URL |
 |---|---|---|
-| **CWA — Central Water Authority** | National potable water; ~99 % population coverage | `https://cwa.govmu.org/` |
-| **WMA — Wastewater Management Authority** | Public sewerage system; **~98,000 customer connections** total (Nov 2025) — **only ~30 % of households** are connected to mains sewer | `https://www.wmamauritius.mu/` |
+| **CWA — Central Water Authority** | National potable water; 99.7 % of households (Republic of Mauritius) have piped water on the premises (96.4 % inside the house + 3.3 % outside = 99.7 %, computed) (2022 data, source [Statistics Mauritius, 2022 Housing Census](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2022/EI1686/2022%20Housing%20Census_Main%20Results_18112022.pdf) — rates/figures may have changed since) | `https://cwa.govmu.org/` |
+| **WMA — Wastewater Management Authority** | Public sewerage system; **over 95,000 households** connected — **28.6 % of the population** (2023 data, source [Observatoire de l'Environnement](https://ode.govmu.org/ode-data/management-of-water-and-wastewater), as at Dec 2023 — rates/figures may have changed since) | `https://www.wmamauritius.mu/` |
 | **CEB — Central Electricity Board** | Electricity (24 hr/day, 230 V / 50 Hz, EU plug) | `https://ceb.mu/` |
 | **GIS / IPP private water** | Private boreholes + tankers in some rural areas | various |
 
 ### Critical gap — sewerage is NOT universal
 
-- **Only ~30 %** of Mauritian households are connected to mains sewer. The WMA network is concentrated in **Port Louis, Plaines Wilhems urban core, Grand Baie, Beau Bassin, Quatre Bornes, Curepipe, Vacoas–Phoenix** + a handful of resort cluster areas.
+- **Only ~29 %** of the Mauritian population (28.6 % at Dec 2023, Observatoire de l'Environnement) is connected to mains sewer. The WMA network is concentrated in **Port Louis, Plaines Wilhems urban core, Grand Baie, Beau Bassin, Quatre Bornes, Curepipe, Vacoas–Phoenix** + a handful of resort cluster areas.
 - Most other properties — including **a large fraction of north-coast and west-coast IRS / PDS / SCS schemes** — use **on-plot septic tanks (fosses septiques) + soakaways** or **package treatment plants** managed by the scheme.
-- **~815 km** (est.) of sewer mains > 200 mm and **~9 treatment plants** (est.) (St Martin, Grand Baie, Baie-du-Tombeau, Montagne Jacquot are the four main) cover only the saturated catchments — verify current network figures with the WMA.
+- **Over 750 km** of sewer network, **69 pumping stations** and **10 treatment plants** (St Martin, Grand Baie, Baie-du-Tombeau, Montagne Jacquot are the four main) cover only the saturated catchments (2023 data, source [Observatoire de l'Environnement](https://ode.govmu.org/ode-data/management-of-water-and-wastewater), as at Dec 2023 — rates/figures may have changed since) — verify current network figures with the WMA.
 - Major sewer-extension projects under WMA + funding partners (World Bank, AfDB, JICA) ongoing — verify the parcel's connection year-by-year.
 
 ### Verification path
 
 1. Identify the sewer status from the listing (look for "raccordé tout-à-l'égout" / "connected to mains sewer" / "fosse septique" / "private treatment plant")
 2. Phone WMA Customer Service (number on `https://www.wmamauritius.mu/customer-service/`) — give the parcel address + PIN — they confirm whether the address is within a connected catchment and whether the property has an active connection account
-3. **Demand the latest CWA water bill + WMA wastewater levy** from seller. The wastewater levy (currently ~7.5 % of CWA water bill) appears as a line item on the CWA invoice if the property is connected
+3. **Demand the latest CWA water bill + WMA wastewater levy** from seller. The wastewater levy is not a share of the water bill but WMA's own monthly tariff on metered water use — living quarters: Rs 55.00 for 10 m³ or less; above 10 m³, Rs 7.50/m³ for the first 10 m³, Rs 9.00/m³ for 11–20 m³, Rs 20.00/m³ for 21–50 m³ and Rs 45.00/m³ from 51 m³; IRS / RES / PDS / Smart City units: Rs 1,584 minimum for the first 33 m³, then Rs 48.00/m³ (2026 data, source [WMA wastewater fees](https://www.wmamauritius.mu/wastewater-fees-rates)). It appears as a line item on the CWA invoice if the property is connected
 4. For scheme property: get the **scheme's central treatment plant operating licence** + maintenance budget from the management company — these private package plants need annual inspection + capacity audit
 5. **Rural / non-scheme parcel** (very common): assume no mains sewer; budget for septic + verify the soakaway capacity matches household size
 
@@ -519,7 +521,7 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 | Annual home insurance (cyclone-rated, mid-range) | ~25,000–100,000 |
 | Annual contents insurance | ~15,000–50,000 |
 | Annual property management (long-let) | 1 month rent |
-| Annual short-let management | 15–25 % of gross rents |
+| Annual short-let management | 15–25 % of gross rents (2026, agency guide — Stone Investment, secondary; no official schedule) |
 | Cyclone-shutter retrofit | ~150,000–500,000 |
 | Roof renewal (200 m²) | ~300,000–1,000,000 |
 | Asbestos-cement sheeting removal (200 m²) | ~150,000–500,000 |
@@ -564,7 +566,7 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 - **5 → 10 % transaction-tax hike (Finance Act 2025, Act No. 18 of 2025, gazetted 9 Aug 2025)**: was due from 1 July 2026 but **repealed by Finance Act 2026** (Act No. 14 of 2026, gazetted 13 Aug 2026 — s.16(b) RDA; s.9(a)(i) LDTA s.4(9)); 5 % applies again, and deeds registered 1 Jul–12 Aug 2026 should be checked with MRA; new: 10 % transferor-paid additional duty on non-citizen transfers of State-land / Pas Géométriques residential property (the "higher of 10 % resale price or 30 % capital gain" CGT-style formula was proposed but **not enacted** — MU stays CGT-free) (2026-07-02 verified).
 - **Pas Géométriques 81 m 21 cm coastal reserve**: public-domain leasehold, not freehold; many beachfront gardens / hotel grounds sit on PG. Read the *titre* line by line.
 - **Cyclone season Nov–April**: Class III–IV warnings can shut the island for 24–72 hr; major events (Belal 2024, Gervaise 1975) leave structural + flood damage. Insurance + shutters are essential, not optional.
-- **Sewer is NOT universal**: only ~30 % of households on mains sewer; many scheme properties use private package treatment plants — verify capacity + maintenance contract.
+- **Sewer is NOT universal**: only ~29 % of the population on mains sewer (28.6 % at Dec 2023, Observatoire de l'Environnement); many scheme properties use private package treatment plants — verify capacity + maintenance contract.
 - **MUR not freely convertible** but registered foreign investments are repatriable through authorised banks; keep the bank investment letter + notary deed forever for resale.
 - **85 / 15 MUR / FX payment rule (in force 13 Dec 2024)**: on a **first sale** under IRS/RES/IHS/PDS/SCS (resales and Ground+2 out of scope), 85 % of the price must reach the promoter in MUR and only 15 % may stay in hard currency — and above **USD 750,000** the first USD 750,000 must be own funds paid in MUR, with a Mauritian bank loan for the balance only (2026-10-21 verified; see Foreign-buyer eligibility → Currency-flow + AML).
 - **Currency mismatch**: deal price in EUR/USD; carrying cost in MUR; rent typically in MUR (long-let) or EUR (short-let). MUR has depreciated steadily 2015–2025 — historical tailwind for foreign-buyer USD/EUR returns, not a forecast.
@@ -677,5 +679,20 @@ Mauritius sits in the **South-West Indian Ocean cyclone belt**. The MMS issues f
 ## Status
 
 **Status**: ✅ fully populated as of 2026-05-07
-**Confidence**: HIGH — the Finance Act 2025 (Act No. 18 of 2025) 5 → 10 % non-citizen registration duty was repealed by Finance Act 2026 (Act No. 14 of 2026, gazetted 13 Aug 2026, s.16(b)); HIGH that the flat 10 % non-citizen resale LTT (LDTA s.4(9)) is also repealed (Finance Act 2026 s.9(a)(i), confirmed in the gazetted Act text 2026-10-21); the "10 % sale OR 30 % gain" CGT-style formula was never enacted (re-verified 2026-09-24). HIGH for the scheme decision tree (EDB Guidelines + 2025 FAQ are primary), the no-CGT/no-inheritance regime (PwC + MRA), the cyclone Class I–IV system (MMS), the cadastre architecture (RGD), and PIT brackets (Finance Act 2026 s.7(v) four-band scale from income year 2026-27; MRA's PAYE page still showed the 3-band scale on 2026-10-21). MEDIUM on price bands (listing-derived, not transaction-grade). LOW on parcel-level municipal-rate quantum (varies by council, often unenforced for residential, no consolidated registry).
+**Confidence**: HIGH — the Finance Act 2025 (Act No. 18 of 2025) 5 → 10 % non-citizen registration duty was repealed by Finance Act 2026 (Act No. 14 of 2026, gazetted 13 Aug 2026, s.16(b)); HIGH that the flat 10 % non-citizen resale LTT (LDTA s.4(9)) is also repealed (Finance Act 2026 s.9(a)(i), confirmed in the gazetted Act text 2026-10-21); the "10 % sale OR 30 % gain" CGT-style formula was never enacted (re-verified 2026-09-24). HIGH for the scheme decision tree (EDB Guidelines + 2025 FAQ are primary), the no-CGT/no-inheritance regime (PwC + MRA), the cyclone Class I–IV system (MMS), the cadastre architecture (RGD), and PIT brackets (Finance Act 2026 s.7(v) four-band scale from income year 2026-27; MRA's PAYE page still showed the 3-band scale on 2026-12-01). MEDIUM on price bands (listing-derived, not transaction-grade). LOW on parcel-level municipal-rate quantum (varies by council, often unenforced for residential, no consolidated registry).
 **Last verified**: 2026-08-07 (EDB USD 375,000 threshold and Land (Duties and Taxes) Act consolidation corrected 2026-09-18 per edbmauritius.org + mof.govmu.org). Foreign-buyer / tax / visa tracker entries re-checked 2026-09-24 (October and November regwatch waves, the November wave run early; see shared/regulatory-watch.md). Foreign-buyer / tax / visa tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). `--tax` PIT scale (Finance Act 2026), RDA s.27 caps, the G+2 State-land lease announcement and the `--work` OP / PRP / golden-visa block (Act No. 13 of 2026) updated 2026-10-21 against the National Assembly Bills XII and XIII of 2026, the Budget Speech 2026-2027 and the EY / KPMG Finance Act 2026 alerts.
+
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--price` | 2026-12-01 | 2026-12-01 maintenance run | The listing bands, the gap between local-market and scheme prices, and the rules of thumb on deck area, phase pricing and HOA fees are 2025 estimates from agency and developer listings (secondary tier). No official source publishes scheme prices per m², so check current listings and the Registrar-General's recorded sale price for the parcel. |
+| `--rental` | 2026-12-01 | 2026-12-01 maintenance run | Lease law and income-tax bands are confirmed against the Code Civil Mauricien, the Landlord and Tenant Act 1999 and the consolidated Income Tax Act. The short-let rules now show the MUR 3 M VAT threshold in force from 1 Oct 2025 (MRA), the €3 per-night tourist fee (Finance Act 2025) and the 0.85 % Environment Protection Fee (Environment Act 2024). Yields and cost shares remain estimates from agency reports. |
+| `--work=<profession>` | 2026-12-01 | 2026-12-01 maintenance run | Occupation Permit criteria are confirmed against the consolidated EDB Act 2017 and Immigration Act 2022 as amended by Act 13 of 2026; permits run 10 years, or the contract length for professionals. The 2026 minimum wage is MUR 17,745 a month (Cabinet, 9 Jan 2026), any company can claim the 80 % foreign-income exemption (PwC, secondary), and the Premium Visa needs USD 1,500 a month per adult (EDB FAQs). Salary bands are estimates, converted at the Bank of Mauritius rate of 30 Nov 2026. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | Gervaise's 280 km/h is the highest gust on the Mauritius Meteorological Services list of historical cyclones; the station (Mon Desert, not Plaisance) comes from Wikipedia. Belal's toll now follows OCHA (at least 2 deaths), and the share of eroding beaches was corrected from ~25 % to ~17 % (about 13 km). |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | Water coverage now follows the 2022 Housing Census (99.7 % of households have piped water on the premises). Sewer figures follow the Observatoire de l'Environnement (28.6 % of the population, over 95,000 households, 10 treatment plants, Dec 2023). The wastewater charge is WMA's per-m³ tariff, not a share of the water bill. |
+| Cost benchmarks (Mauritius 2026, est.) | 2026-12-01 | 2026-12-01 maintenance run | The notary scale is confirmed in the Notaries Act 2008 Schedule and land transfer tax in the Land (Duties and Taxes) Act. Short-let management is an agency-guide range; there is no official schedule. |
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--price`, `--rental`, `--work=<profession>`, `--risks`, `--mains`, Cost benchmarks (Mauritius 2026, est.); still open `--tax`.

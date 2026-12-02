@@ -25,14 +25,14 @@ ISO2: `kh`. Status: ✅ Fully populated (researched 2026-05).
 - **Major reforms / regulatory landscape** (date-stamped — verify via `shared/regulatory-watch.md`):
   - **Land Law 2001 (Law on Land, RKM/0801/14, promulgated 30 Aug 2001)** — the foundational property statute. Source: Royal Government Council of Jurists / Cambodian Constitutional Council `https://www.ccc.gov.kh/`. Establishes the categories of land (state public, state private, private), the cadastral framework, and the foreign-ownership prohibition (Article 8: only natural and legal persons of Khmer nationality may own land).
   - **Sub-Decree No. 126 ANK.BK on Co-Ownership of Buildings (12 Aug 2009)** — created the legal concept of co-owned (strata) buildings and registered private units. Issued by the Royal Government.
-  - **Law on Providing Foreigners with Ownership Rights in Private Units of Co-Owned Buildings (NS/RKM/0510/015, May 2010, "Foreign Ownership Law")** — opened strata-titled units in co-owned buildings to foreign ownership, capped at 70 % of total private-unit area per single building, excluding the ground floor / 1st floor and below. Source: Royal Gazette / National Assembly.
+  - **Law on Providing Foreigners with Ownership Rights in Private Units of Co-Owned Buildings (NS/RKM/0510/006, May 2010, "Foreign Ownership Law")** — opened strata-titled units in co-owned buildings to foreign ownership, capped at 70 % of total private-unit area per single building, excluding the ground floor / 1st floor and below. Source: Royal Gazette / National Assembly.
   - **Investment Law (LCI) 2021 (NS/RKM/1021/014, promulgated 15 Oct 2021)** — replaced the 1994 Law on Investment of the Kingdom of Cambodia; administered by the Council for Development of Cambodia (CDC). Real-estate development can qualify as a Qualified Investment Project (QIP) in some sectors but residential foreign ownership pathway is governed by Land Law / Foreign Ownership Law, not LCI.
   - **Law on Taxation 2023 (NS/RKM/0523/004, May 2023)** — consolidated and updated the prior 1997 Law on Taxation; affects Property Transfer Tax (Stamp Duty), Tax on Immovable Property (TOIP), Tax on Unused Land (TROD), rental income tax, and capital gains. Administered by the General Department of Taxation (GDT) `https://www.tax.gov.kh/`.
   - **Tax on Capital Gains** — **Prakas 346 MEF.PrK (1 Apr 2020) is ABROGATED on the GDT register**, and **Prakas No. 1130 MEF.Prk.GDT dated 31 December 2025 (status: Valid; issued with Instruction No. 022 of the same date)** is the operative CGT instrument. 1130 did not replace 346 directly: it supersedes the intermediate **Prakas No. 496 MEF.PrK of 18 July 2025**, whose start dates were suspended (KPMG Cambodia, Jan 2026, secondary); the register does not name the instrument that abrogated 346. The regime is now FIXED, not pending: **Article 18(2) applies 20 % CGT to gains on the sale or transfer of IMMOVABLE PROPERTY arising from 1 January 2027 onward**, after repeated deferrals since 2020. **Article 18(1) is already live from 1 January 2026** for leases, investment assets, goodwill, IP and foreign currency. **Article 18(3) leaves INDIRECT capital transfers to separate regulation** — the status of that separate regulation is not established here; verify at GDT before structuring an indirect exit. Immovable-property gain is computed either by an **80 % standard deduction on proceeds** (⇒ 20 % × the remaining 20 % of proceeds = effective 4 % of proceeds) **OR** by actual costs. Law on Taxation 2023 (NS/RKM/0523/004) basis unchanged. (2025 Prakas; 2026-08-07 verified, source GDT `https://www.tax.gov.kh/` + `https://www.tax.gov.kh/u6rhf7ogbi6/gdtstream/db67bc15-3ee3-40ca-9ae4-4ca5caaca0d4`.)
-  - **Tax on Immovable Property (TOIP)** — annual 0.1 % tax on immovable property valued > 100M KHR (~$25k); **does not apply to most agricultural land or to immovable property below the threshold**. Tax base is the official assessed value set by the Property Assessment Committee (committee is ad hoc; many properties have outdated assessments).
+  - **Tax on Immovable Property (TOIP)** — annual 0.1 % tax on immovable property valued > 100M KHR (~$25k); **does not apply to most agricultural land or to immovable property below the threshold**. Tax base is 80 % of the value set by the Immovable Property Evaluation Committee less KHR 100 million (Andersen 2023–24; Beach and Houses 2026 — PwC Apr 2026 omits the 80 % step); the committee is ad hoc and many properties have outdated assessments.
   - **Tax on Unused Land (TROD)** — annual 2 % on the market value of unused/undeveloped urban land — applies to vacant urban parcels above a size threshold. Re-energized 2018 to discourage land speculation, but enforcement is patchy.
   - **Proposed but NOT enacted as of 2026-05**: a comprehensive Real Estate Business Law (multiple drafts since 2018; a 2018 Sub-Decree on the Management of Real Estate Business and Pawnshop Business under MEF was a partial step). Verify cabinet status at Royal Government website.
-  - **Sihanoukville (Preah Sihanouk Province) regulatory cycle**: **2019 online-gambling ban (sub-decree of 18 Aug 2019)** abruptly shut down ~$3.5B / yr Chinese-online-gambling sector that had driven Sihanoukville's 2017–2019 construction boom. Combined with COVID border closures (2020–2022), the city saw a wave of stranded / unfinished construction (estimated 300+ shell buildings as of 2022 according to municipal authorities and World Bank reporting). Partial recovery 2023–2025; foreign-buyer caution remains warranted on Sihanoukville off-plan transactions.
+  - **Sihanoukville (Preah Sihanouk Province) regulatory cycle**: **2019 online-gambling ban (Prime Minister's directive of 18 Aug 2019)** abruptly shut down ~$3.5B / yr Chinese-online-gambling sector that had driven Sihanoukville's 2017–2019 construction boom. Combined with COVID border closures (2020–2022), the city saw a wave of stranded / unfinished construction (estimated 300+ shell buildings as of 2022 according to municipal authorities and World Bank reporting). Partial recovery 2023–2025; foreign-buyer caution remains warranted on Sihanoukville off-plan transactions.
 
 ---
 
@@ -42,7 +42,7 @@ ISO2: `kh`. Status: ✅ Fully populated (researched 2026-05).
 
 Foreigners **cannot own land in Cambodia in their own name** under any direct structure. **Article 44 of the 1993 Constitution** reserves land ownership to "natural persons or legal entities of Khmer nationality." The 2001 Land Law (Article 8) restates this. The clean foreign-ownership paths are narrow:
 
-1. **Strata-titled private unit in a co-owned building** under the May 2010 Foreign Ownership Law — capped at 70 % of total private-unit floor area per single building, **excluding ground floor / 1st floor and below**. THIS IS THE ONLY DIRECT FREEHOLD-EQUIVALENT FOR FOREIGNERS.
+1. **Strata-titled private unit in a co-owned building** under the May 2010 Foreign Ownership Law — capped at 70 % of total private-unit floor area per single building, **excluding ground-floor and underground units** (ownership runs from the first floor up). THIS IS THE ONLY DIRECT FREEHOLD-EQUIVALENT FOR FOREIGNERS.
 2. **Long-term lease registered with the MLMUPC cadastre** — typically marketed as 50-year + 50-year-renewal; only the registered term is enforceable as a real right (encumbrance). Renewal is contractual.
 3. **Cambodian-spouse ownership** — the Cambodian spouse owns the land in their sole name; foreign spouse has no direct claim. Marital property law (Civil Code 2007) protects equitable interests but not against the constitutional prohibition.
 4. **Cambodian-majority company structure (51 %+ Cambodian-held)** — a Cambodian limited liability company with majority Cambodian shareholders may hold land freehold. **Legal as a structure, but the foreign funder's side-protection is void by statute**: Land Law 2001 Art. 9 counts only the percentages stipulated in the articles of incorporation, and "Any private agreement signed by a shareholder that is contrary to this article is null and void" — so the side-agreement / share-pledge / power-of-attorney bundle offers no enforceable protection. No published MLMUPC / GDCG / GDT campaign against such companies was located (2026 data, source Land Law 2001 via asset.cambodia.gov.kh).
@@ -53,9 +53,9 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 ### Path 1: Strata-titled unit (✅ recommended for most foreign buyers)
 
 - **Statute**: **Law on Providing Foreigners with Ownership Rights in Private Units of Co-Owned Buildings (May 2010)**, building on Sub-Decree 126/2009 on Co-Ownership of Buildings.
-- **70 % cap**: foreigners may collectively own up to **70 % of the total private-unit floor area of any single co-owned building**. The cap is per building, not per project (multi-building projects each have their own 70 % cap). Source: Article 4 Foreign Ownership Law 2010.
-- **Ground-floor / first-floor exclusion**: foreigners may NOT own private units that are **on the ground floor or below the ground floor (basement)**, because these have direct land-contact and would imply land ownership. The 2nd floor and above is foreign-eligible (subject to the 70 % cap). Source: Article 4 Foreign Ownership Law 2010 + practitioner consensus per major Phnom Penh law firms (DFDL, Tilleke, BNG Legal — verify current published guides).
-- **Border / boundary exclusion**: foreigners may NOT own units in a co-owned building **within 30 km of any land border** (with some exceptions for designated economic zones / SEZs / Special Provincial Areas). Source: Article 4 Foreign Ownership Law 2010 + implementing Prakas. This excludes most of the immediate Thai-border, Vietnam-border, and Lao-border regions for foreign-condo purchases.
+- **70 % cap**: foreigners may collectively own up to **70 % of the total private-unit floor area of any single co-owned building**. The cap is per building, not per project (multi-building projects each have their own 70 % cap). Source: Sub-decree No. 82 ANK.BK of 29 July 2010, Article 2 (Article 6 of the Foreign Ownership Law 2010 delegates the percentage to a sub-decree).
+- **Ground-floor exclusion**: foreigners may NOT own private units that are **on the ground floor or below the ground floor (basement)**, because these have direct land-contact and would imply land ownership. Units from the first floor up (the first level above the ground floor) are foreign-eligible (subject to the 70 % cap). Source: Article 6 Foreign Ownership Law 2010 + practitioner consensus per major Phnom Penh law firms (DFDL, Tilleke, BNG Legal — verify current published guides).
+- **Border / boundary exclusion**: foreigners may NOT own units in a co-owned building **within 30 km of any land border** or in other areas the Royal Government designates, except buildings in Special Economic Zones, important urban areas and other areas the Royal Government designates. Source: Article 6 Foreign Ownership Law 2010 + implementing Prakas. This excludes most of the immediate Thai-border, Vietnam-border, and Lao-border regions for foreign-condo purchases.
 - **Quota verification before deposit**: ask the developer (or the building's co-ownership association / បរិវេណរួម / "borivenh ruom") for a written **Foreign-Quota Confirmation** stating the current foreign-owned floor-area % and confirming the unit you intend to buy is within the 70 % cap. Without it, MLMUPC will not register the strata-title transfer to a foreign name.
 - **MLMUPC strata title registration**: the developer must first register the building as a "co-owned building" with MLMUPC to obtain strata titles (unit-by-unit certificates). New developments frequently market and sell off-plan BEFORE strata titles are issued — meaning the buyer's interim instrument is a Sale and Purchase Agreement (SPA) only. **Strata title issuance can take 12–36 months post-completion** and depends on the developer fully discharging mortgages on the parent land title and registering the master-strata plan. Off-plan strata-title buyers carry meaningful issuance risk.
 - **No FX-form requirement**: unlike Thailand's FET form, Cambodia has **no specific cross-border-remittance form mandated for property transfer**. NBC Prakas on FX (Prakas B7-014-218, 2014) require banks to report inward / outward transfers above thresholds, but there is no buyer-side mandatory documentation tied to the property transfer. **Practical**: most foreign buyers wire USD into their personal Cambodian bank account (typically with ABA Bank, ACLEDA, Phillip Bank, Maybank Cambodia, or Canadia Bank) and make the purchase payment from there. Keep wire receipts for repatriation evidence.
@@ -104,7 +104,7 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 ### Confidence
 
-**HIGH** — Constitution Article 44, Land Law 2001 (NS/RKM/0801/14), Foreign Ownership Law 2010 (NS/RKM/0510/015), Sub-Decree 126/2009, Trust Law 2019 are all primary statutes published by the Royal Government / National Assembly. **MEDIUM** for parcel-level enforcement variation across provinces (Phnom Penh and Siem Reap have most-developed cadastral processes; outer provinces and Sihanoukville more variable). **MEDIUM** for anti-nominee enforcement intensity (no published prosecution statistics and no published enforcement campaign located; the statutory position — Land Law Art. 9 voidance of contrary shareholder agreements — is HIGH). **MEDIUM** for the 30-km border buffer (Article 4 Foreign Ownership Law 2010 mentions border-area restrictions; precise distance + SEZ exemptions vary by Prakas — verify current list at MLMUPC).
+**HIGH** — Constitution Article 44, Land Law 2001 (NS/RKM/0801/14), Foreign Ownership Law 2010 (NS/RKM/0510/006), Sub-Decree 126/2009, Trust Law 2019 are all primary statutes published by the Royal Government / National Assembly. **MEDIUM** for parcel-level enforcement variation across provinces (Phnom Penh and Siem Reap have most-developed cadastral processes; outer provinces and Sihanoukville more variable). **MEDIUM** for anti-nominee enforcement intensity (no published prosecution statistics and no published enforcement campaign located; the statutory position — Land Law Art. 9 voidance of contrary shareholder agreements — is HIGH). **MEDIUM** for the 30-km border buffer (Article 6 Foreign Ownership Law 2010 sets the 30 km; the excepted SEZs, important urban areas and other designated areas are set by the Royal Government — verify current list at MLMUPC).
 
 ---
 
@@ -137,31 +137,31 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 | Locality | Segment | USD/m² range | Source |
 |---|---|---|---|
-| **Phnom Penh BKK1 / Daun Penh / Tonle Bassac premium** | New condo, premium developer | $2,500–$4,000 | Knight Frank + CBRE Q4 2025 |
-| **Phnom Penh BKK1 / BKK2 / BKK3** | Resale condo 5–10 yr | $1,800–$3,000 | Knight Frank + Realestate.com.kh Q1 2026 |
-| **Phnom Penh mid-tier** (Toul Kork, Chamkar Mon outer, Russian Market / Toul Tom Poung) | New condo | $1,500–$2,500 | Realestate.com.kh + CBRE |
-| **Phnom Penh suburban** (Sen Sok, Chroy Changvar, Russey Keo) | Condo / borey landed-equivalent | $1,000–$1,800 | Realestate.com.kh |
-| **Sihanoukville (Preah Sihanouk) — central / coast** | Condo (post-2019 cycle correction) | $1,000–$2,200 | Realestate.com.kh + post-cycle Knight Frank notes |
-| **Sihanoukville — Otres / Independence / Victory Hill** | Villa / land lease (long-term lease) | $700–$1,800 | Realestate.com.kh — caution on Soft Title prevalence |
-| **Siem Reap (province)** | Condo / boutique villa | $800–$1,800 | Realestate.com.kh + IPS |
-| **Battambang, Kampot, Kep** | Villa lease / borey | $400–$1,200 | Realestate.com.kh — small market, high variance |
+| **Phnom Penh BKK1 / Daun Penh / Tonle Bassac premium** | New condo, premium developer | est. $2,300–$3,000 | est. from Knight Frank H1 2026 (urban-district condo launch average US$2,616/m²) + realestate.com.kh asking medians, Dec 2026 (BKK 1 $2,582/m², Tonle Bassac $2,320/m²); upper bound set above the urban average because premium launches price above the district mix; Daun Penh's all-home median ($1,614/m²) sits lower |
+| **Phnom Penh BKK1 / BKK2 / BKK3** | Resale condo 5–10 yr | est. $1,750–$2,600 | est. from realestate.com.kh asking medians, Dec 2026 (BKK 3 $1,763/m², BKK 1 $2,582/m², all home types) — asking, not transaction prices |
+| **Phnom Penh mid-tier** (Toul Kork, Chamkar Mon outer, Russian Market / Toul Tom Poung) | New condo | est. $1,500–$2,500 | est. between realestate.com.kh's Toul Kork asking median ($1,550/m², Dec 2026) and Knight Frank's H1 2026 urban-district launch average (US$2,616/m²); city-wide condo launch average US$1,997/m² (Knight Frank H1 2026) |
+| **Phnom Penh suburban** (Sen Sok, Chroy Changvar, Russey Keo) | Condo / borey landed-equivalent | est. $1,000–$1,800 | est. from Knight Frank H1 2026 (suburban condo launch average US$1,037/m²; landed launch average US$1,830/m² GFA) + realestate.com.kh asking medians, Dec 2026 (Russey Keo $1,269/m², Sen Sok $1,437/m², Chroy Changvar $1,440/m²) |
+| **Sihanoukville (Preah Sihanouk) — central / coast** | Condo (post-2019 cycle correction) | $1,200–$1,800 | Knight Frank H1 2026 (asking prices of the latest launches; remaining pipeline averages US$1,490/m²); realestate.com.kh all-home median $1,543/m² (Dec 2026) |
+| **Sihanoukville — Otres / Independence / Victory Hill** | Villa / land lease (long-term lease) | est. $800–$1,000 | est. from Knight Frank H1 2026 Sihanoukville landed-housing prices (US$800–1,000/m² GFA, correcting); villa leases are not tracked separately — caution on Soft Title prevalence |
+| **Siem Reap (province)** | Condo / boutique villa | $1,100–$2,700 (condo) | Knight Frank H1 2026 (condo asking prices US$1,100–2,700/m²; its yields passage gives US$1,100–2,515/m²); boutique villas not tracked — realestate.com.kh all-home median $1,153/m² (Dec 2026) |
+| **Battambang, Kampot, Kep** | Villa lease / borey | est. $400–$1,200 | est. around realestate.com.kh asking medians, Dec 2026 (Kampot $626/m² from 56 homes, Battambang $714/m² from 31 homes; Kep: too few listings state a floor area for a per-m² median) — small market, high variance |
 
-> Ranges are listing-derived; Knight Frank / CBRE quarterly reports are the closest to realized prices and broadly agree within ±15 % for Phnom Penh prime / mid-tier condos. **Sihanoukville range is unusually wide because of the 2019–2022 cycle correction + high prevalence of stalled / unfinished projects**. Treat Sihanoukville off-plan listings with caution.
+> Ranges marked est. combine Knight Frank's H1 2026 developer launch prices with realestate.com.kh asking medians per m² (all home types, read 1 Dec 2026); both are asking-side, not realized prices, and the portal medians move as listings change. **Sihanoukville prices remain depressed after the 2019–2022 cycle correction, with a high prevalence of stalled / unfinished projects**: Knight Frank finds only 4 of 30 tracked condo projects still active and an asking-price index about 28 % below its H1 2020 level (H1 2026). Treat Sihanoukville off-plan listings with caution.
 
 ### Compute
 
-1. Listing price/m² = listing USD ÷ saleable area (the typical Cambodian-listing convention is internal floor area, similar to "carpet area"; verify which definition the developer uses — some include balcony at 50 % weighting).
+1. Listing price/m² = listing USD ÷ the floor area the listing states. Area definitions differ: Knight Frank quotes some prices per m² of gross floor area (GFA) and others per m² of net lettable area (NLA), and realestate.com.kh divides price by the stated floor area — confirm which definition the developer or seller uses before comparing.
 2. Compare to Knight Frank / CBRE quarterly report for the same Phnom Penh district / Cambodian city.
 3. Compare to nearest 3–5 same-building / same-street listings on Realestate.com.kh.
-4. Pull the **MLMUPC official assessed value** (the "tax base" for Property Transfer Tax) — this is set by the Property Assessment Committee periodically and is typically **30–50 % of market value** in Phnom Penh prime; useful as a tax-base reference, not as a price benchmark. Verify at GDT or via tax counsel.
-5. **Trap (off-plan strata-title risk)**: many Phnom Penh condos sell off-plan with 80–95 % paid before handover. Strata title issuance can lag completion by 12–36 months. Discount off-plan listings vs ready-Strata-title units accordingly (typically 10–20 %).
+4. Pull the **MEF reference value** (appendix to MEF Prakas No. 962 — the floor of the Property Transfer Tax base; the contract price applies when it is higher) — est. **30–50 % of market value** in Phnom Penh prime (rule of thumb, no published ratio — the same band the `--tax` section uses for the TOIP committee value; calibrate by comparing the appendix value with recent sale prices nearby); useful as a tax-base reference, not as a price benchmark. Verify at GDT or via tax counsel.
+5. **Trap (off-plan strata-title risk)**: many Phnom Penh condos sell off-plan with instalments paid before handover, and strata title issuance can lag completion. Discount off-plan listings vs ready-Strata-title units accordingly (typical share paid upfront, title delay and discount: data not publicly available — check the project's strata-title status with MLMUPC `https://www.mlmupc.gov.kh/` before paying).
 6. **Trap (Sihanoukville unfinished-project risk)**: as of 2026-05, multiple shell buildings from the 2017–2019 boom remain unfinished. Verify the project's current construction status, developer track record, and (if applicable) any new owners / restructuring before deposit.
-7. **Trap (foreign-buyer premium)**: condo units actively marketed in English channels (Realestate.com.kh foreign-tab, IPS Cambodia) often list 5–10 % above Khmer-channel listings (Khmer24) for the same building.
-8. **Trap (Soft Title villa)**: a "$X-per-m²" villa listing at a deceptively low number is sometimes Soft Title only — material risk premium / discount of 15–30 % vs Hard Title equivalent.
+7. **Trap (foreign-buyer premium)**: condo units actively marketed in English channels (Realestate.com.kh foreign-tab, IPS Cambodia) can list above Khmer-channel listings (Khmer24) for the same building — compare both before offering (size of the gap: data not publicly available; no published study measures it).
+8. **Trap (Soft Title villa)**: a "$X-per-m²" villa listing at a deceptively low number is sometimes Soft Title only — price in a material risk discount vs a Hard Title equivalent (size: data not publicly available — confirm the title type at the provincial MLMUPC cadastral office, `https://www.mlmupc.gov.kh/`, before pricing).
 
 ### Confidence
 
-**MEDIUM** for Phnom Penh prime / mid-tier condo ranges (Knight Frank + CBRE + multiple listing platforms agree within ±15 %). **MEDIUM-LOW** for Sihanoukville (post-cycle data variance is high; many distressed units skew listing averages). **LOW** for tier-2/3 cities and rural land (effectively unreachable for foreign buyers anyway under Article 44, and listing data thin).
+**MEDIUM** for Phnom Penh prime / mid-tier condo ranges (Knight Frank H1 2026 launch prices and realestate.com.kh asking medians; both asking-side, no transaction-price index). **MEDIUM-LOW** for Sihanoukville (post-cycle data variance is high; many distressed units skew listing averages). **LOW** for tier-2/3 cities and rural land (effectively unreachable for foreign buyers anyway under Article 44, and listing data thin — realestate.com.kh publishes no per-m² median for Kep).
 
 ---
 
@@ -220,19 +220,19 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 ### Annual property tax — modest
 
-> **Headline**: Cambodia has **two annual immovable property taxes**: TOIP (0.1 % on residential property value > 100M KHR) and TROD (2 % on unused urban land market value, applied to undeveloped urban parcels above a size threshold). Both are administered by GDT under the Law on Taxation 2023.
+> **Headline**: Cambodia has **two annual immovable property taxes**: TOIP (0.1 % a year on land, houses, buildings and other construction, on the committee-set value above KHR 100 million) and TROD, the unused land tax (2 % a year on the committee-set value of land in towns and other specified areas left vacant or with an unused building, where TOIP does not apply — PwC Apr 2026; exemptions, including any minimum size, are set by MEF Prakas). Both are administered by GDT under the Law on Taxation 2023 (Arts. 150, 176, 178).
 
 **Tax on Immovable Property (TOIP, ពន្ធលើអចលនទ្រព្យ)** — annual:
 
 | Item | Rate / Threshold |
 |---|---|
 | **Tax rate** | **0.1 %** of taxable value |
-| **Tax base** | Official assessed value set by the Property Assessment Committee (typically 30–50 % of market value in Phnom Penh prime; older / more conservative in outer provinces) |
-| **Threshold** | Properties valued ≤ **100M KHR (~$25,000)** are exempt |
+| **Tax base** | **80 %** of the value set by the Immovable Property Evaluation Committee, **less KHR 100 million** (Andersen 2023–24; Beach and Houses 2026; GDT Revenue Mobilization Strategy 2019–2023 — rates/figures may have changed since); PwC's Apr 2026 summary gives the base as the committee value less KHR 100 million, without the 80 % step; LoT 2023 Art. 151 leaves the base to MEF Prakas. Committee value vs market: est. 30–50 % in Phnom Penh prime, lower in outer provinces (practitioner rule of thumb, no published ratio — Beach and Houses' 2026 example applies the formula to the full price, $100,000 condo ≈ $55 a year, which is the upper bound; calibrate on the seller's last TOIP notice) |
+| **Threshold** | Properties valued ≤ **100M KHR (~$25,000)** are exempt; above it the first KHR 100 million comes off the base (PwC Apr 2026; Andersen 2023–24) |
 | **Exemptions** | Agricultural land, government property, religious / charitable property |
 | **Filing** | Annual declaration at GDT; due by 30 September of each year |
 
-- **Practical absolute amount**: a $300,000 Phnom Penh BKK1 condo with assessed value ~$120,000 would owe ~$120 / yr (= 0.1 % × $120k). A $1M condo would owe ~$400–$500 / yr.
+- **Practical absolute amount** (computed on the 80 % base; the committee value is an est. at 30–50 % of price, see Tax base): a $300,000 Phnom Penh BKK1 condo with a committee value of ~$120,000 owes ~$71 / yr ($120,000 × 80 % − $25,000 = $71,000; $71,000 × 0.1 % = $71). A $1M condo valued by the committee at an est. $300,000–$500,000 owes ~$215–$375 / yr ($300,000 × 80 % − $25,000 = $215,000; $500,000 × 80 % − $25,000 = $375,000; each × 0.1 %). Without the 80 % step (PwC's description) the same cases give ~$95 and ~$275–$475 ($120,000 − $25,000 = $95,000; $300,000 − $25,000 = $275,000; $500,000 − $25,000 = $475,000; each × 0.1 %).
 - Source: Law on Taxation 2023 Articles on TOIP; original framework Law on Tax on Immovable Property (Sub-Decree introducing TOIP 2010). GDT `https://www.tax.gov.kh/`.
 
 **Tax on Unused Land (TROD, ពន្ធលើដីដែលគ្មានអ្នកប្រើប្រាស់)** — annual:
@@ -251,35 +251,35 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 | Tax | Rate | Base | Who pays |
 |---|---|---|---|
-| **Property Transfer Tax / "Stamp Duty" (ពន្ធលើការផ្ទេរកម្មសិទ្ធិ)** | **4 %** of transfer value (developer borey / condo reliefs to 31 Dec 2026 — see Active fiscal incentives) | Higher of declared sale price OR official assessed value (Property Assessment Committee) | Statutorily seller; **practically often shifted to buyer** in foreign-buyer purchases |
-| **Registration fees / cadastre fees** | small flat fees, typically $50–$300 (USD-equivalent in KHR) | Per certificate | Buyer |
-| **Notary / lawyer fees (foreign buyer)** | 1–2 % of price typical, or fixed $1,500–$5,000 | Negotiable | Buyer |
-| **Brokerage fee** | 2–4 % (foreign-facing brokers may charge 3–5 %) | Sale price | Negotiable; commonly seller for resale |
+| **Property Transfer Tax / "Stamp Duty" (ពន្ធលើការផ្ទេរកម្មសិទ្ធិ)** | **4 %** of transfer value (developer borey / condo reliefs to 31 Dec 2026 — see Active fiscal incentives) | Higher of the contract price and the MEF reference value (appendix to MEF Prakas No. 962); the law sets market value at transfer, which MEF may determine (LoT 2023 Art. 159) | **Buyer** — the transferee by statute (LoT 2023 Art. 160) |
+| **Registration fees / cadastre fees** | small official fees: MLMUPC transfer fee KHR 600,000 (~$150, computed at the KHR 4,000/USD rate Abode uses: 600,000 ÷ 4,000 = 150) and title verification KHR 50,000 (US$12.50, MLMUPC Prakas 995 of 28 Dec 2012) — broker-reported (Abode, Jun 2022 — rates/figures may have changed since); online title checks USD 1.25 each since March 2026 (PropertyHub 2026); official schedule: verify at `https://www.mlmupc.gov.kh/` | Per certificate | Buyer |
+| **Notary / lawyer fees (foreign buyer)** | est. $500–$5,000 (calibration: Beach and Houses 2026 budgets $500–$1,500 for legal and due diligence on a plain purchase; the 1–2 % of price / $1,500–$5,000 band for foreign-buyer structures is an unsourced rule of thumb — get 2–3 quotes) | Negotiable | Buyer |
+| **Brokerage fee** | est. 2–4 % (Beach and Houses 2026 gives 2–3 % as market practice; foreign-facing brokers charging 3–5 % is an unsourced rule of thumb) | Sale price | Negotiable; commonly seller for resale |
 | **VAT (new build)** | **10 %** | Sale price (commercial supply by registered developer) | Embedded in developer pricing — buyer ultimately bears |
 | **Capital gains tax (sellers)** | **20 %** on gain (**Prakas No. 1130 MEF.Prk.GDT, 31 Dec 2025**, status Valid — supersedes Prakas No. 496 of 18 Jul 2025, whose dates were suspended; Prakas 346/2020 is listed Abrogated); **immovable-property CGT applies to gains arising from 1 Jan 2027 onward** (Art. 18(2)); **Art. 18(1) categories live from 1 Jan 2026** (leases, investment assets, goodwill, IP, foreign currency); **indirect capital transfers left to separate regulation** (Art. 18(3) — status of that regulation not established; verify at GDT) | Gain computed either by **80 % standard deduction on proceeds** OR by actual costs | Seller |
 
-### Worked example — foreign buyer of a $200,000 Phnom Penh BKK1 strata-titled condo (2nd floor +)
+### Worked example — foreign buyer of a $200,000 Phnom Penh BKK1 strata-titled condo (first floor or above; illustrative price)
 
-- Property Transfer Tax (4 %): $200,000 × 4 % = **$8,000** — often shifted to buyer (a first purchase of a developer unit ≤ USD 210,000 is exempt through 31 Dec 2026 under Notification No. 020 as extended — foreign-buyer eligibility not established; see Active fiscal incentives)
-- Cadastre / strata-title transfer fee: ~$200 flat
-- Notary / lawyer fee: $2,000–$4,000
-- Brokerage (if buyer-facing): 2–3 %, often embedded in seller-side
+- Property Transfer Tax (4 %): $200,000 × 4 % = **$8,000** — paid by the buyer as transferee (LoT 2023 Art. 160), on the contract price or the MEF reference value if higher (a first purchase of a developer unit ≤ USD 210,000 is exempt through 31 Dec 2026 under Notification No. 020 as extended — foreign-buyer eligibility not established; see Active fiscal incentives)
+- Cadastre / strata-title transfer fee: est. ~$150–$200 (calibration: Abode reports a KHR 600,000 MLMUPC transfer fee, ~$150 at KHR 4,000/USD; no published strata-specific fee — verify at `https://www.mlmupc.gov.kh/`)
+- Notary / lawyer fee: est. $500–$4,000 (calibration: Beach and Houses 2026 budgets $500–$1,500 for legal and due diligence; the upper end allows for foreign-buyer document checks and is unsourced)
+- Brokerage (if buyer-facing): 2–3 % (market practice per Beach and Houses 2026, broker-reported), often embedded in seller-side
 - VAT (if new build): typically embedded in headline price; verify with developer
-- TOIP first-year: $200,000 × ~40 % assessed × 0.1 % = ~$80 / yr
-- **Total transaction cost (buyer all-in)**: typically ~5–7 % of headline price
+- TOIP first-year (computed; committee value est. at 40 % of price): $200,000 × 40 % × 80 % = $64,000; $64,000 − $25,000 = $39,000; $39,000 × 0.1 % = $39 / yr
+- **Total transaction cost (buyer all-in)**: ~4.3–6.1 % of headline price before any buyer-side brokerage (computed: $8,000 + $150 + $500 = $8,650 and $8,000 + $150 + $4,000 = $12,150; $8,650 ÷ $200,000 ≈ 4.3 %; $12,150 ÷ $200,000 ≈ 6.1 %); add 2–3 % if the buyer pays brokerage, and take off the $8,000 if the Notification No. 020 relief applies
 
 ### Rental income tax (for owners letting)
 
 - **Tax on rental income (resident foreign owner of a Cambodian-situs property is treated as having Cambodian-source income)**:
-  - **Resident** (foreign owner with > 182 days/yr in Cambodia OR principal place of business): progressive PIT (Tax on Salary or Tax on Income depending on classification); rental can also be filed as Tax on Rental Income at flat **10 %** of gross rent (post-2017 simplified).
-  - **Non-resident** foreign owner: **withholding tax 14 %** on gross Cambodian-source rental income; tenant (or property manager) is the withholding agent. Source: Law on Taxation 2023; Prakas on Withholding Tax.
-- VAT: rental of residential property by individuals is exempt; commercial / hotel-style rental can attract 10 % VAT if registered.
+  - **Resident** (individual with residence or principal abode in Cambodia, or present > 182 days in any 12-month period — LoT 2023 Art. 5): an owner outside the self-assessment regime pays the **immovable property rental tax at 10 %** of gross rent (LoT 2023 Arts. 140, 142); where the tenant is a business under the self-assessment regime it withholds **10 %** instead (Art. 25) and that rent is exempt from the rental tax (Art. 143).
+  - **Non-resident** foreign owner: **withholding tax 14 %** on gross rent where the tenant is a resident taxpayer carrying on business (LoT 2023 Art. 26), and that rent is then exempt from the 10 % rental tax (Art. 143); with an individual tenant there is no withholding, and the 10 % immovable property rental tax applies to owners outside the self-assessment regime (Art. 140). Source: Law on Taxation 2023.
+- VAT: an individual landlord outside the self-assessment regime is not a VAT taxable person (LoT 2023 Art. 58), so the 10 % rental tax applies instead; a lessor under the self-assessment regime charges **10 %** VAT (Art. 65) — residential rental is not among the Art. 63 non-taxable supplies.
 
 ### Future risk
 
 - **Capital gains tax (CGT) — regime now FIXED, not pending**: **Prakas No. 1130 MEF.Prk.GDT dated 31 December 2025 (status: Valid on the GDT register)** superseded Prakas No. 496 MEF.PrK of 18 July 2025 (whose start dates were suspended); Prakas 346 MEF.PrK (2020) is listed Abrogated; the Law on Taxation 2023 basis is unchanged. **Art. 18(2): 20 % CGT on gains from the sale or transfer of immovable property arising from 1 January 2027 onward** — after repeated deferrals since 2020 this is the operative date, not another rolling postponement. **Art. 18(1) is already live from 1 January 2026** (leases, investment assets, goodwill, IP, foreign currency). **Art. 18(3) leaves indirect capital transfers to separate regulation** — the status of that separate regulation is not established here, so treat company-structure / indirect exits as an open item and confirm the current position with GDT and tax counsel before committing. **Foreign sellers must price a 20 % exit tax into any disposal with gains arising from 1 Jan 2027**; gain is computed either by 80 % standard deduction on proceeds or by actual costs. (2026-08-07 verified, source GDT `https://www.tax.gov.kh/`.)
 - **Real Estate Business Law**: drafts since 2018; if enacted, would create a regulator under MEF and impose developer-disclosure standards (escrow, completion guarantees). Not enacted as of 2026-05.
-- **TOIP threshold and rate review** — periodic; rate has held at 0.1 % since 2011 introduction but threshold may move.
+- **TOIP threshold and rate review** — the 0.1 % rate is written into LoT 2023 (Art. 150), while the base, and with it the KHR 100 million threshold, is set by MEF Prakas (Art. 151); GDT's Revenue Mobilization Strategy 2019–2023 planned to update property values and the threshold every 5 years (2019 data — rates/figures may have changed since).
 
 ⚠️ Verification: request seller's last TOIP assessment letter from GDT; verify capital gains exposure with tax counsel; confirm VAT treatment with developer (new build) or with seller's tax counsel (resale).
 
@@ -290,8 +290,8 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 ### Long-term rental (residential lease)
 
 - Long-term residential leases in Phnom Penh / Sihanoukville / Siem Reap are typically **6–24 month USD-denominated**. Tenant deposit is 1–2 months; first-month rent paid up front.
-- **Furnished vs unfurnished**: most foreign-targeted condo lets are furnished; unfurnished is more common for local Cambodian tenants. Furnished commands ~10–25 % premium.
-- **Yields**: gross rental yields in Phnom Penh prime condos are typically **5–7 %** as of 2026 (Knight Frank Q4 2025; verify); **6–8 %** in mid-tier; **3–5 %** in luxury BKK1 due to high purchase prices. Sihanoukville yields are highly variable post-2019 (some buildings dark, others fully let).
+- **Furnished vs unfurnished**: most foreign-targeted condo lets are furnished; unfurnished is more common for local Cambodian tenants. Furnished units let at a premium (size: data not publicly available — compare furnished and unfurnished listings in the same building).
+- **Yields**: realestate.com.kh's area guides put gross yields (median asking rent × 12 over median asking price, all home types) at **6.0 %** for Phnom Penh, **7.9 %** in BKK 1, **7.2 %** in Tonle Bassac, **5.5 %** in Toul Kork, **5.0 %** in Sen Sok and **3.8 %** in Daun Penh (Dec 2026 data, listing tier — asking-side figures, before vacancy, management and tax). Knight Frank puts Siem Reap condo gross yields at **6–7 %** (H1 2026). Sihanoukville yields are highly variable post-2019 (some buildings dark, others fully let).
 
 ### Short-term rental (Airbnb / vacation rental)
 
@@ -299,23 +299,23 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 - **Hotel licensing**: under the **Law on Tourism (NS/RKM/0609/006, June 2009)**, businesses providing accommodation services for compensation must obtain a licence from the **Ministry of Tourism** (`https://www.tourismcambodia.org/`) and the provincial Department of Tourism. STR units operating regularly without a licence are technically non-compliant; enforcement varies by province.
 - **Building bylaws**: many co-owned strata buildings in Phnom Penh and Siem Reap have moved to forbid STR via the co-ownership association rules. Verify with the building's borivenh ruom (co-ownership association) BEFORE assuming Airbnb is permitted.
 - **Sihanoukville STR**: was a major segment 2017–2019 but collapsed with the gambling ban + COVID. Partial recovery 2023–2025; foreign-buyer caution still warranted.
-- **Tax treatment of STR**: same withholding (14 % non-resident) or 10 % resident-rental tax as long-term, plus 10 % VAT if hotel-licensed. Multi-unit professional operators register as enterprise.
+- **Tax treatment of STR**: the same rental-income tax rules apply as for long-term letting (see `--tax` › Rental income tax), plus VAT if the unit is registered and licensed as a hotel / guesthouse business. Multi-unit professional operators register as enterprise.
 
 ### Existing competition
 
 | Place | STR competition | Long-term rental yield band |
 |---|---|---|
-| Phnom Penh BKK1 | High Airbnb density (premium expat segment), but many buildings forbid STR | 3–5 % gross |
-| Phnom Penh Daun Penh / Tonle Bassac | High STR; tourist + business-traveller mix | 4–6 % gross |
-| Phnom Penh mid-tier | Moderate STR; long-let dominant | 6–8 % gross |
-| Siem Reap (Old Market / Pub Street area) | High STR, tourist-driven, seasonal | 5–8 % gross |
-| Sihanoukville | Variable — pre-2019 high; post-2019 partial recovery | 4–8 % gross (high variance) |
-| Kampot, Kep, Battambang | Low STR; small markets | 4–6 % gross long-let |
+| Phnom Penh BKK1 | High Airbnb density (premium expat segment), but many buildings forbid STR | 7.9 % gross, asking-based (realestate.com.kh, Dec 2026) |
+| Phnom Penh Daun Penh / Tonle Bassac | High STR; tourist + business-traveller mix | 3.8 % (Daun Penh) to 7.2 % (Tonle Bassac) gross, asking-based (realestate.com.kh, Dec 2026) |
+| Phnom Penh mid-tier | Moderate STR; long-let dominant | 2.8 % (Toul Tum Poung 1, Russian Market) to 5.5 % (Toul Kork) gross, asking-based (realestate.com.kh, Dec 2026) |
+| Siem Reap (Old Market / Pub Street area) | High STR, tourist-driven, seasonal | 6–7 % gross for condos (Knight Frank H1 2026); 4.1 % across all home types, asking-based (realestate.com.kh, Dec 2026) |
+| Sihanoukville | Variable — pre-2019 high; post-2019 partial recovery | 4.4 % gross across all home types, asking-based (realestate.com.kh, Dec 2026) — high variance by building |
+| Kampot, Kep, Battambang | Low STR; small markets | data not publicly available — realestate.com.kh publishes no rent median for these towns (fewer than 30 priced rentals); verify at `https://www.realestate.com.kh/kampot/` |
 
 ### Sihanoukville cycle volatility (regional override)
 
-- **2017–2019 peak** — Chinese-driven online-gambling sector + Belt-and-Road infrastructure investment drove prices and rents to multiples of 2015 levels. Some Sihanoukville condo offerings advertised 8–15 % "guaranteed yields" pre-2019; many failed.
-- **2019 (18 Aug) online-gambling ban** — sub-decree banned online gambling activities; Chinese investors withdrew rapidly. Rents reportedly collapsed ~50–80 % in some buildings within months (magnitude anecdotal — verify).
+- **2017–2019 peak** — Chinese-driven online-gambling sector + Belt-and-Road infrastructure investment drove a sharp rise in prices and rents (no official series measures it; Knight Frank's Sihanoukville condo asking-price index stood about 28 % below its H1 2020 level in H1 2026). Some Sihanoukville condo offerings advertised "guaranteed yields" pre-2019; many failed — treat any guaranteed yield as a developer promise, not a market rate.
+- **2019 (18 Aug) online-gambling ban** — a directive signed by the Prime Minister stopped the issuance of online-gambling licences inside and outside Cambodia; Chinese investors withdrew rapidly. Rents reportedly collapsed in some buildings within months (size of the fall: data not publicly available — no official rent series covers it).
 - **2020–2022 COVID** — border closures + tourism collapse compounded the crisis. Multiple developers defaulted; estimated 300+ unfinished shell buildings remain (per municipal authorities and World Bank reporting 2022).
 - **2023–2025 recovery** — partial; some ASEAN tourism + domestic investment; legitimate hotel and resort recovery; speculative-condo segment slow.
 - **Foreign-buyer guidance**: Sihanoukville off-plan should be treated as **HIGH-RISK** unless the developer is well-established (e.g., long-track-record local groups), the project is at advanced construction (visible above-ground structure), and all approvals (construction permit + master strata-title plan filed at MLMUPC) are documented.
@@ -325,7 +325,7 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 - **Phnom Penh BKK1 / Daun Penh prime condos** have stable yields; STR explicitly forbidden in many buildings — assume long-let unless verified.
 - **Siem Reap STR** — dependent on Angkor tourism volume; new airport (16 Oct 2023) reshaped logistics — verify post-2023 STR data, not pre-2020.
 - **Pool / view / WiFi** matter for STR pricing in tropical-tourist segments (Sihanoukville coast, Siem Reap, Kampot).
-- **Property management**: foreign owner letting a Cambodian property typically uses a property manager (commonly 8–12 % of rent); verify the manager is acting as withholding agent for the 14 % non-resident WHT.
+- **Property management**: foreign owner letting a Cambodian property typically uses a property manager (est. 8–12 % of rent — the band one agency's 2026 guide quotes; fees are negotiated); verify the manager is acting as withholding agent for the 14 % non-resident WHT.
 
 ### Confidence
 
@@ -347,11 +347,11 @@ Foreigners **cannot own land in Cambodia in their own name** under any direct st
 
 ### Work permit & visa
 
-**Foreign nationals working in Cambodia require a Work Permit (CWP, Cambodian Work Permit)** and an Employment Card (កាតការងារ) issued by the Ministry of Labour and Vocational Training (MLVT). Governed by the **Labour Law (NS/RKM/0397/01, March 1997, amended 2007)** and Prakas on Work Permit.
+**Foreign nationals working in Cambodia require a Work Permit (CWP, Cambodian Work Permit)** and an Employment Card (កាតការងារ) issued by the Ministry of Labour and Vocational Training (MLVT). Governed by the **Labour Law (NS/RKM/0397/01, 13 March 1997; amended 2007, 2018 and 2021)** and MLVT Prakas No. 196 (20 Aug 2014) on the use of foreign workers.
 
 Key requirements:
 1. Sponsoring Cambodian employer (registered enterprise) — for sponsored employment work permit
-2. Annual quota: under Prakas, employers may have foreign workers up to 10 % of total workforce (with exemptions for senior management); exceeding requires special approval
+2. Annual quota: under MLVT Prakas No. 196 (20 Aug 2014), foreign staff are in general capped at 10 % of the Cambodian workforce (office 3 %, specialised 6 %, non-specialised 1 %), requested by the end of November for the following year; exceeding the cap requires special MLVT approval (Prakas No. 277/20 of 14 Aug 2020)
 3. Annual fee for the work permit + employment card
 4. Validity: 1 year, renewable
 
@@ -364,7 +364,7 @@ Key requirements:
 | **EB (Business)** | 12 months extension | Tied to business / employment in Cambodia | Common for working foreigners |
 | **ER (Retirement)** | 12 months extension | For retirees, age 55+ | Common for retired foreign property owners — minimal proof requirements (informal) |
 | **EG (General — looking for work)** | 6 months extension | Job-seeking | Limited use |
-| **Cambodia My Second Home (CM2H)** | 10-year renewable visa; citizenship eligibility after 5 yrs residency | USD 100,000 minimum real-estate investment in approved projects (some pathways from USD 50,000); processing 4–6 months | OPERATIONAL since **July 2022** under Ministry of Interior / General Department of Immigration via Khmer Home Charity Association (KHCA). (2026-05-27 verified, source Harvey Law Group + IMI Daily + cm2h.com — take-up volumes not government-published; verify scale at GDI before relying.) |
+| **Cambodia My Second Home (CM2H)** | 10-year renewable visa; citizenship eligibility after 5 yrs residency | USD 100,000 minimum real-estate investment in approved projects; processing 4–6 months | Run under Ministry of Interior / General Department of Immigration via Khmer Home Charity Association (KHCA); the Ministry of Interior's letter to KHCA was handed over at the General Department of Immigration on **16 June 2022**. IMI Daily notes that Cambodia's amended Nationality Law (effective December 2025) may change the residency-to-citizenship pathway — verify current criteria with the authorities. (2026 data, source Harvey Law Group + IMI Daily + cm2h.com — adviser and promoter pages; take-up volumes not government-published; verify scale at GDI before relying.) |
 
 - **Visa application**: Cambodia eVisa portal `https://www.evisa.gov.kh/` (T-class only). Ordinary (E) on-arrival or convert in-country at General Department of Immigration, Ministry of Interior `https://www.immigration.gov.kh/`.
 - **Foreign Property Owner visa**: there is **no automatic property-linked residency visa** in Cambodia (contrast Greece, Portugal pre-2024). Foreign condo ownership is independent of immigration status — foreign owners typically maintain ER (retirement) or EB (business) extensions for long-term presence.
@@ -379,18 +379,18 @@ Key requirements:
 
 | Role | Median monthly gross USD |
 |---|---:|
-| Software engineer (mid-senior) | $1,500–$3,500 |
-| English teacher (degree, certified, international school) | $1,200–$2,800 |
-| NGO programme officer (international) | $1,500–$3,500 |
-| Hospitality manager (mid) | $800–$2,000 |
-| Phnom Penh median (all sectors, 2024 NIS) | ~$300–$500 |
-| **Minimum wage 2026** (textile / garment / footwear / travel-products / bags sector) | **$210/mo regular** / **$208/mo probationary** (effective 1 Jan 2026 per PM Hun Manet announcement 17 Sept 2025) + $10/mo attendance + $7/mo transport-rent + $2–11/mo seniority bonuses. Other sectors largely market-determined. (2026-05-27 verified, source DFDL + Khmer Times.) | — |
+| Software engineer (mid-senior) | est. $1,500–$3,500 (expat / senior hire; MLVT's Job Outlook Survey puts the average for software and system developers in the ICT sub-sector at $1,339 a month, 2024 data — rates/figures may have changed since) |
+| English teacher (degree, certified, international school) | est. $1,200–$2,800 (international-school hire; MLVT's Job Outlook Survey averages are $453 for secondary teachers and $770 for university teachers, 2024 data — rates/figures may have changed since) |
+| NGO programme officer (international) | data not publicly available — MLVT's Job Outlook Survey does not report NGO roles; check current postings on CCC's job board `https://www.ccc-cambodia.org/en/announcements/jobs` |
+| Hospitality manager (mid) | est. $800–$2,000 (MLVT's Job Outlook Survey averages: hotel managers $1,887 plus $241 benefits, restaurant managers $863 plus $187, 2024 data — rates/figures may have changed since) |
+| Urban median wage, employees (all sectors, NIS Labour Force Survey 2019) | ≈ $250 (computed: KR 1,000,000 ÷ KR 4,000 per US$, the rate the survey applies when it converts KR 910,000 to $227.50 — rates/figures may have changed since) |
+| **Minimum wage 2026** (textile / garment / footwear / travel-products / bags sector) | **$210/mo regular** / **$208/mo probationary** (effective 1 Jan 2026, MLVT Prakas No. 214/25 of 17 Sept 2025) + $10/mo attendance + $7/mo transport-rent + $2–11/mo seniority bonuses. **2027**: $212/mo regular / $210/mo probationary from 1 Jan 2027 (MLVT Prakas No. 226/26 of 30 Sept 2026). Other sectors largely market-determined. (2026 data, source MLVT Prakas 214/25 + KPMG Cambodia + Xinhua.) | — |
 
 Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR salary reports.
 
 ### Confidence
 
-**MEDIUM** — visa categories are HIGH-confidence (Immigration Department + Labour Law primary). Work-permit quota intensity is MEDIUM (enforcement varies). **LOW** for digital-nomad / CM2H pathway (announced but not formalized as of 2026-05; verify). Salary benchmarks MEDIUM (large MNC vs domestic SME variance + USD/KHR translation).
+**MEDIUM** — visa categories are HIGH-confidence (Immigration Department + Labour Law primary). Work-permit quota intensity is MEDIUM (enforcement varies). **LOW** for the CM2H pathway (adviser and promoter sources only; take-up not government-published) and for digital-nomad status (no dedicated visa as of 2026-05; verify). Salary benchmarks MEDIUM (large MNC vs domestic SME variance + USD/KHR translation).
 
 ---
 
@@ -417,7 +417,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 - **Mekong / Tonle Sap rural areas**: extensive seasonal floodplain land. Land prices reflect flood exposure.
 - **Verdict bands** (parcel-level requires provincial cadastre + MOWRAM flood-zone confirmation):
   - 🔴 Lower Mekong / Tonle Sap floodplain villages (Kandal, Prey Veng, Takeo low-lying); Phnom Penh riverside low spots (parts of Chroy Changvar peninsula, Tonle Bassac riverside)
-  - 🟠 Phnom Penh inner low-elevation districts; Sihanoukville coastal-low; Siem Reap province north of NR6 in monsoon-flood-prone areas
+  - 🟠 Phnom Penh inner low-elevation districts; Sihanoukville coastal-low; Siem Reap province north of NR6 in monsoon-flood-prone areas (est. — this guide's band, not an official zoning. Calibration: the World Bank GFDRR ThinkHazard! screening tool, modelled per province / municipality and not a Cambodian government map, rates river and urban flood hazard high for Phnom Penh, coastal flood high for Krong Preah Sihanouk and river flood high for Siem Reap province (read 2026-12-01, `https://thinkhazard.org/en/report/806-cambodia-phnom-penh/UF`) — verify the parcel at MOWRAM `https://mowram.gov.kh/`)
   - 🟡 Phnom Penh BKK1 / BKK2 / Daun Penh higher ground; Siem Reap town higher ground
   - 🟢 Hilly upcountry (Mondulkiri, Ratanakiri, Kep highlands); Phnom Penh elevated districts
 
@@ -468,7 +468,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 | **Cadastre encumbrance search** | Mortgages, leases, court orders, family claims | Provincial / municipal cadastral office |
 | **Construction permit (លិខិតអនុញ្ញាតសាងសង់)** | Verify the building was permitted | Municipal Department of Urbanism (under MLMUPC at municipal level) |
 | **Strata title issuance status** (condo) | Confirm building's master-strata plan filed; unit certificate issuance timeline | Developer + MLMUPC |
-| **Foreign-Quota Confirmation** (condo) | Confirm unit is within building's 70 % foreign cap and is NOT on ground floor | Co-ownership association (borivenh ruom) + developer |
+| **Foreign-Quota Confirmation** (condo) | Confirm unit is within building's 70 % foreign cap — counted on the total floor area of all private units, not the number of units (Sub-decree No. 82 ANK.BK of 29 Jul 2010, Art. 2) — and is NOT on the ground floor or underground (Law NS/RKM/0510/006 of 24 May 2010, Art. 6; law text checked 2026-12-01 at `https://cdc.gov.kh/wp-content/uploads/2022/05/LAW-ON-PROVIDING-FOREIGNERS-WITH-OWNERSHIP-RIGHTS-IN-PRIVATE-UNITS-OF-CO-OWNED-BUILDINGS_100524-.pdf`) | Co-ownership association (borivenh ruom) + developer |
 | **Building bylaws (ច្បាប់របស់សហកម្មសិទ្ធិ)** | Verify STR allowed/forbidden, common fees, sinking fund management | Co-ownership association |
 | **TOIP receipt history** | Confirm seller has been paying property tax (recommended due-diligence) | GDT, in seller's records |
 | **Bank wire / source-of-funds documentation** (foreign buyer) | AML / KYC at the receiving Cambodian bank; useful for repatriation evidence | Foreign + Cambodian bank |
@@ -514,12 +514,12 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 
 | Scenario | Cost (USD) |
 |---|---:|
-| Standard condo connection / monthly fee (Phnom Penh, water+wastewater) | $0.30–$1.00/m²/mo common-area incl. |
-| Building WWTP retrofit (existing condo) | $20,000–$80,000 (large building proportional) |
-| Septic install (3-stage, modern, villa) | $3,000–$8,000 |
-| Septic upgrade / soakaway redo | $1,500–$4,500 |
-| Mains water connection (PPWSA new account) | $50–$150 + meter |
-| Mains sewer connection (where available) | $200–$600 + monthly fee |
+| Standard condo connection / monthly fee (Phnom Penh, water+wastewater) | ~$0.30–$1.00/m²/mo common-area incl. est. (not from a published price source; calibration: PPWSA's domestic tariff, 2020 to present, runs 400–2,200 riels/m³ by monthly volume band (`https://www.ppwsa.com.kh/en/index.php?page=house-connection`), and Phnom Penh's wastewater fee is collected with the water bill at about 10 % of it (2024 data, source GGGI, Current Sewerage Situation in Cambodia — rates/figures may have changed since) — check the building's fee schedule) |
+| Building WWTP retrofit (existing condo) | ~$20,000–$80,000 est. (large building proportional; contractor range, not from a published price source — get engineering quotes sized to the building's occupancy) |
+| Septic install (3-stage, modern, villa) | ~$3,000–$8,000 est. (contractor range, not from a published price source — get ≥3 local quotes) |
+| Septic upgrade / soakaway redo | ~$1,500–$4,500 est. (contractor range, not from a published price source — get ≥3 local quotes) |
+| Mains water connection (PPWSA new account) | ~$50–$150 + meter est. (PPWSA's house-connection page lists no connection fee; calibration: its 2023 annual report books KHR 11,314,526,000 of water-connection revenue for 30,113 new house connections, ≈ $91 each (computed: 11,314,526,000 ÷ 30,113 = 375,736 KHR; 375,736 ÷ 4,120 = $91, at the rate implied in the same report, 6,157,800,000 ÷ 1,494,624 = 4,120 KHR/USD) — an average over household, commercial and subsidised low-income connections, not a price (2023 data, source PPWSA Annual Report 2023 `https://ppwsa.com.kh/Administration/downloads/stock/4-12th%20GMS%20Document_EN.pdf` — rates/figures may have changed since) |
+| Mains sewer connection (where available) | ~$200–$600 est. + monthly fee (contractor range, not from a published price source: the sewer connection fee was still a proposed Prakas of MPWT and MEF in GGGI's 2024 review; Phnom Penh's monthly wastewater fee is collected with the water bill at about 10 % of it (2024 data, source GGGI, Current Sewerage Situation in Cambodia, `https://gggi.org/wp-content/uploads/2025/03/current-sewerage-situation-report_approved_V2.pdf` — rates/figures may have changed since) — verify at Phnom Penh Capital Hall `https://phnompenh.gov.kh/`) |
 
 ### Confidence
 
@@ -531,24 +531,24 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 
 | Item | Cost (USD) |
 |---|---:|
-| **Lawyer fees (foreign buyer condo)** | $1,500–$5,000 (or 1–2 % of price) |
-| **Lawyer fees (foreign buyer villa, lease structure)** | $3,000–$10,000+ (more complex structure) |
-| **Cadastre title verification (Hard Title search)** | $200–$800 |
-| **Building inspector (condo)** | $200–$800 |
-| **Building inspector (villa)** | $400–$2,000 |
-| **Land surveyor (private licensed)** | $300–$1,500 |
-| **Property Transfer Tax** | 4 % of declared value (often shifted to buyer; developer borey / condo reliefs to 31 Dec 2026) |
-| **Registration / cadastre fees** | $50–$300 flat |
+| **Lawyer fees (foreign buyer condo)** | est. $500–$5,000 (calibration: Beach and Houses 2026 budgets $500–$1,500 for legal and due diligence; 1–2 % of price or $1,500–$5,000 is an unsourced upper band) |
+| **Lawyer fees (foreign buyer villa, lease structure)** | est. $3,000–$10,000+ (unsourced rule of thumb, no published fee scale; Beach and Houses 2026 budgets $500–$1,500 for a plain purchase, and lease or company structures add drafting) |
+| **Cadastre title verification (Hard Title search)** | official fee KHR 50,000 (US$12.50; MLMUPC Prakas 995 of 28 Dec 2012 as reported by Abode, Jun 2022 — rates/figures may have changed since) or USD 1.25 per online check since March 2026 (PropertyHub 2026); est. $200–$800 when a lawyer runs the search (unsourced — get quotes) |
+| **Building inspector (condo)** | est. $200–$800 (no published Cambodian fee scale — data not publicly available; calibrate with 2–3 inspector quotes) |
+| **Building inspector (villa)** | est. $400–$2,000 (no published Cambodian fee scale — data not publicly available; calibrate with 2–3 inspector quotes) |
+| **Land surveyor (private licensed)** | est. $300–$1,500 (calibration: PropertyHub 2026 budgets $300–800 for a cadastral survey by parcel size and location; the upper end allows for large parcels and is unsourced) |
+| **Property Transfer Tax** | 4 % of the contract price or the MEF reference value if higher (paid by the buyer as transferee, LoT 2023 Art. 160; developer borey / condo reliefs to 31 Dec 2026) |
+| **Registration / cadastre fees** | ~$150 MLMUPC transfer fee (KHR 600,000) + US$12.50 title verification (KHR 50,000) — broker-reported, Abode Jun 2022 — rates/figures may have changed since; verify at `https://www.mlmupc.gov.kh/` |
 | **VAT (new build, embedded)** | 10 % on commercial supply |
-| **Brokerage fee (resale)** | 2–5 % of sale price |
-| **Common-area fees (condo, mid-range)** | $0.50–$1.50/m²/mo |
-| **Common-area fees (luxury condo, BKK1)** | $1.00–$2.50/m²/mo |
+| **Brokerage fee (resale)** | est. 2–5 % of sale price (Beach and Houses 2026 gives 2–3 % as market practice; up to 5 % is unsourced) |
+| **Common-area fees (condo, mid-range)** | $0.50–$1.50/m²/mo, ~$1.00 typical (broker-reported, cambodiaproperty.asia, read 2026-12-01) |
+| **Common-area fees (luxury condo, BKK1)** | est. $1.00–$2.50/m²/mo (calibration: brokers put most developments at $0.50–$1.50, averaging ~$1.00 — cambodiaproperty.asia; the luxury premium is unsourced) |
 | **Sinking fund / co-ownership reserve** | varies by building bylaws |
-| **Typical condo refurb (60 m² full)** | $15,000–$45,000 |
-| **Villa pool maintenance (incl. chemicals)** | $80–$200/mo |
-| **Annual TOIP (residential, $300k Phnom Penh condo)** | ~$80–$150/yr |
-| **Annual property tax — mid-tier condo** | typically $50–$200/yr |
-| **Total transaction cost (foreign buyer, all-in)** | ~5–7 % of price |
+| **Typical condo refurb (60 m² full)** | est. $15,000–$45,000 (≈ $250–$750/m²; no published fit-out cost index — data not publicly available; calibrate with 2–3 contractor quotes) |
+| **Villa pool maintenance (incl. chemicals)** | est. $80–$200/mo (no published price survey — data not publicly available; calibrate with local pool-service quotes) |
+| **Annual TOIP (residential, $300k Phnom Penh condo)** | ~$47–$95/yr (computed with the committee value est. at 30–50 % of price: $300,000 × 30 % × 80 % − $25,000 = $47,000; $300,000 × 50 % × 80 % − $25,000 = $95,000; each × 0.1 %) |
+| **Annual property tax — mid-tier condo** | ~$11–$95/yr for a $150,000–$300,000 condo (computed with the committee value est. at 30–50 % of price: $150,000 × 30 % × 80 % − $25,000 = $11,000; $300,000 × 50 % × 80 % − $25,000 = $95,000; each × 0.1 %) |
+| **Total transaction cost (foreign buyer, all-in)** | ~4.3–6.1 % of price before buyer-side brokerage (computed in the `--tax` worked example: 4 % transfer tax, ~$150 fees, est. $500–$4,000 legal on $200,000); add 2–3 % if the buyer pays brokerage |
 
 ---
 
@@ -557,7 +557,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 - **CDC Qualified Investment Project (QIP) status**: under LCI 2021, large-scale development projects (real-estate-development sector qualifying in some categories) can obtain corporate tax holidays (3–9 years), customs incentives, and import-duty exemptions. **Residential angle**: limited — incentives are corporate-developer-side, not for individual residential property buyers. Source: CDC `https://www.cdc.gov.kh/`.
 - **Special Economic Zones (SEZ)**: ~50 SEZs across Cambodia (Sihanoukville SEZ, Phnom Penh SEZ, Manhattan SEZ, etc.) — corporate / industrial focus, limited direct residential property incentive.
 - **Sihanoukville Economic Special Status**: post-2019, Cambodia announced various recovery initiatives and special incentives for Sihanoukville to attract new investment; verify current measures at MEF / Preah Sihanouk Provincial Hall.
-- **Cambodia My Second Home (CM2H)**: **operational since July 2022** (Ministry of Interior + KHCA). 10-year renewable visa; USD 100k minimum real-estate investment in approved projects; processing 4–6 months; citizenship eligibility after 5 yrs residency. (2026-05-27 verified, source Harvey Law Group + cm2h.com + IMI Daily.)
+- **Cambodia My Second Home (CM2H)**: run by the Ministry of Interior via KHCA; the Ministry's letter to KHCA was handed over on **16 June 2022**. 10-year renewable visa; USD 100k minimum real-estate investment in approved projects; processing 4–6 months; citizenship eligibility after 5 yrs residency; IMI Daily notes that Cambodia's amended Nationality Law (effective December 2025) may change this pathway — verify current criteria with the authorities. (2026 data, source Harvey Law Group + cm2h.com + IMI Daily — adviser and promoter pages.)
 - **Cambodia CBI** (NOT real-estate-based): discretionary CBI exists via Sub-Decree 24 ANK.BK (1996) — est. ~USD 245k donation OR est. ~USD 305k investment (practitioner-reported current thresholds, not fixed by the 1996 sub-decree itself — verify current amounts with the Ministry of Interior / a Cambodian immigration lawyer before relying on them); real-estate purchase is NOT a CBI route. CM2H is the property-linked residency programme.
 - **Stamp-duty reliefs on developer borey / condo units (to 31 Dec 2026)**: MEF Notification No. 001 MEF.SNN.GDT of 16 Jan 2026 (status Valid on the GDT register) extends two reliefs on borey houses and condominium units bought from housing developers to **31 December 2026**: (1) Notification No. 020 (31 Dec 2024) — a first-time buyer or first transfer of a unit **≤ USD 210,000** pays no 4 % stamp duty, and above that value USD 210,000 is deducted from the base; (2) Notification No. 014 (9 Oct 2024) point 1 — a second or subsequent borey / condo purchase gets a **USD 70,000** base deduction. Practitioner summaries say the developer must be registered with the Real Estate Business and Pawnshop Regulator or a Provincial Department of Economy and Finance. Not retroactive. No extension into 2027 on the GDT register as of 2026-10-21 — absent one, qualifying transfers from 1 Jan 2027 pay the full 4 %. Foreign-buyer eligibility: data not publicly available — verify with GDT. (2026-10-21 verified, source GDT notice register `https://www.tax.gov.kh/` + Andersen / DFDL / Kreston practitioner summaries 2026.)
 
@@ -582,9 +582,9 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 ## Caveats unique to KH
 
 - **Foreign land ownership prohibition is constitutional** — Article 44 of the 1993 Constitution; reinforced by Article 8 Land Law 2001. Foreigners cannot own land directly under any structure.
-- **Strata title is the only clean foreign-ownership path** — under the May 2010 Foreign Ownership Law, capped at 70 % per single co-owned building, ground floor / 1st floor and below excluded.
+- **Strata title is the only clean foreign-ownership path** — under the May 2010 Foreign Ownership Law, capped at 70 % per single co-owned building, ground-floor and underground units excluded (first floor up allowed).
 - **Hard Title vs Soft Title vs Strata Title** — three distinct title forms with materially different provenance. Reject Soft Title for any foreigner-relevant transaction; insist on Hard Title or Strata Title.
-- **30-km border buffer** — Article 4 Foreign Ownership Law 2010 excludes foreign-condo ownership in buildings within 30 km of any land border (with limited SEZ exceptions). Verify before deposit.
+- **30-km border buffer** — Article 6 Foreign Ownership Law 2010 excludes foreign-condo ownership in buildings within 30 km of any land border (except in Special Economic Zones, important urban areas and other areas the Royal Government designates). Verify before deposit.
 - **50 + 50 long-term lease** — registered lease is a real right; renewal must be re-registered to be enforceable against successor landowners. "100-year lease" marketing is technically inaccurate — only the registered term is enforceable.
 - **Cambodian-majority company nominee structures** — legal as a structure, but any shareholder side-agreement contrary to the 51 % rule is void under Land Law 2001 Art. 9 — the foreign funder's protection is unenforceable.
 - **Sihanoukville cycle volatility** — 2019 gambling ban + COVID created a wave of unfinished construction; foreign buyers should treat off-plan Sihanoukville with extreme caution.
@@ -644,7 +644,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 - **Hard Title is the only safe national-registry title for foreigner-relevant transactions** — Soft Title (commune ledger) carries materially weaker provenance and should be hard-rejected by foreign buyers (or by their local proxy in spouse / company structures). Many older / rural / non-LMAP-surveyed parcels are Soft Title; conversion ("hardening") to Hard Title via systematic registration is bureaucratic and slow.
 - **Strata title issuance lag** — get a written timeline from the developer with penalty clauses; do not assume "imminent" issuance; many Phnom Penh and Sihanoukville projects have multi-year delays in master-strata-plan filings at MLMUPC.
 - **Foreign-Quota Confirmation** for strata: get it in writing from the co-ownership association BEFORE deposit; without it, MLMUPC will not register a foreign transfer.
-- **30-km border buffer** for foreign condo: Article 4 Foreign Ownership Law 2010; verify before evaluating any project in border provinces (Banteay Meanchey, Battambang west, Kampong Cham, Svay Rieng east, Koh Kong, Stung Treng, Ratanakiri, Mondulkiri).
+- **30-km border buffer** for foreign condo: Article 6 Foreign Ownership Law 2010; verify before evaluating any project in a border province (for example Banteay Meanchey, Battambang west, Tbong Khmum, Svay Rieng east, Koh Kong, Stung Treng, Ratanakiri, Mondulkiri).
 - **Khmer-only legal documents** — all cadastral records and notarial deeds are in Khmer. Sworn translation + Cambodian-licensed lawyer mandatory for foreign buyers.
 - **Notarization** — for transfers of titled land, the deed of transfer is signed before a public notary OR (for some parcel types) before the commune chief / village authority who certifies signatures; verify which is required for the specific parcel type.
 - **USD vs KHR pricing** — most contracts USD; small-purchase + tax payments KHR. Round-trip currency risk is small (NBC defends a soft peg via FX intervention) but bank spread on conversion is meaningful (est. ~0.5–1.5 % each way — calibrate against current published USD–KHR rate cards from major Cambodian banks such as ABA / ACLEDA before budgeting).
@@ -699,7 +699,7 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 ## Status
 
 **Status**: ✅ fully populated as of 2026-05-07
-**Confidence**: HIGH — foreign-ownership rules (Article 44 Constitution 1993, Land Law 2001 NS/RKM/0801/14, Foreign Ownership Law NS/RKM/0510/015 May 2010, Sub-Decree 126 ANK.BK 12 Aug 2009), tax framework (Law on Taxation 2023 NS/RKM/0523/004 + Prakas No. 1130 MEF.Prk.GDT of 31 Dec 2025 on CGT, superseding Prakas No. 496 MEF.PrK of 18 Jul 2025, with Prakas 346 MEF.PrK 2020 abrogated), Trust Law 2019 (NS/RKM/0119/002), Investment Law (LCI) 2021 (NS/RKM/1021/014), Labour Law 1997, Tourism Law 2009 are all primary statutes published by the Royal Government / National Assembly. MEDIUM for Sihanoukville post-2019 cycle (mixed primary + practitioner reporting; ~300+ shell-buildings figure cited from municipal authorities and World Bank reporting 2022 but parcel-level verification varies). MEDIUM for parcel-level flood mapping outside Phnom Penh (provincial maps variable). MEDIUM for anti-nominee enforcement intensity (no published prosecution statistics). MEDIUM for CM2H residency program (announced but not operational at scale 2026-05). HIGH for the capital-gains-tax instrument and its effective dates (Prakas No. 1130 MEF.Prk.GDT of 31 Dec 2025 carries status Valid on the GDT register and supersedes Prakas No. 496 of 18 Jul 2025, with Prakas 346/2020 listed Abrogated; Art. 18(2) applies 20 % CGT to immovable-property gains arising from 1 Jan 2027 onward); MEDIUM for GDT's practical enforcement of it, which register status alone does not evidence, and for indirect capital transfers — Art. 18(3) leaves those to separate regulation whose status is not established here (verify at GDT). LOW for parcel-level air quality (limited public Cambodian-government dashboards).
+**Confidence**: HIGH — foreign-ownership rules (Article 44 Constitution 1993, Land Law 2001 NS/RKM/0801/14, Foreign Ownership Law NS/RKM/0510/006 May 2010, Sub-Decree 126 ANK.BK 12 Aug 2009), tax framework (Law on Taxation 2023 NS/RKM/0523/004 + Prakas No. 1130 MEF.Prk.GDT of 31 Dec 2025 on CGT, superseding Prakas No. 496 MEF.PrK of 18 Jul 2025, with Prakas 346 MEF.PrK 2020 abrogated), Trust Law 2019 (NS/RKM/0119/002), Investment Law (LCI) 2021 (NS/RKM/1021/014), Labour Law 1997, Tourism Law 2009 are all primary statutes published by the Royal Government / National Assembly. MEDIUM for Sihanoukville post-2019 cycle (mixed primary + practitioner reporting; ~300+ shell-buildings figure cited from municipal authorities and World Bank reporting 2022 but parcel-level verification varies). MEDIUM for parcel-level flood mapping outside Phnom Penh (provincial maps variable). MEDIUM for anti-nominee enforcement intensity (no published prosecution statistics). MEDIUM for CM2H residency program (announced but not operational at scale 2026-05). HIGH for the capital-gains-tax instrument and its effective dates (Prakas No. 1130 MEF.Prk.GDT of 31 Dec 2025 carries status Valid on the GDT register and supersedes Prakas No. 496 of 18 Jul 2025, with Prakas 346/2020 listed Abrogated; Art. 18(2) applies 20 % CGT to immovable-property gains arising from 1 Jan 2027 onward); MEDIUM for GDT's practical enforcement of it, which register status alone does not evidence, and for indirect capital transfers — Art. 18(3) leaves those to separate regulation whose status is not established here (verify at GDT). LOW for parcel-level air quality (limited public Cambodian-government dashboards).
 **Last verified**: 2026-08-07 (CGT regime re-verified — Prakas No. 1130 MEF.Prk.GDT of 31 Dec 2025 in force, Prakas 346/2020 abrogated; lineage corrected 2026-10-21: 1130 supersedes Prakas No. 496 of 18 Jul 2025; balance of the 2026-05-27 pass unchanged). Foreign-buyer / tax tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Currency / foreign-buyer tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). Stamp-duty reliefs (Active fiscal incentives) corrected 2026-10-21 per the GDT notice register.
 
 **Reform watch items** (track in `shared/regulatory-watch.md`):
@@ -711,3 +711,17 @@ Sources: NIS `https://www.nis.gov.kh/`, MLVT `https://www.mlvt.gov.kh/`, CamHR s
 6. **Bakong (KHR + USD payment system) adoption / riel promotion** — long-term NBC objective; near-term USD remains dominant in real-estate.
 7. **Border-buffer SEZ exemptions** (30-km foreign-condo restriction) — Prakas updates periodic; verify list at MLMUPC before purchasing in border provinces.
 8. **Stamp-duty reliefs expire 31 Dec 2026** — Notification No. 001 MEF.SNN.GDT (16 Jan 2026) runs the USD 210,000 first-purchase exemption and the USD 70,000 borey / condo deduction to 31 Dec 2026; no 2027 extension on the GDT register as of 2026-10-21 — check for a late-December MEF notification.
+
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--tax` | 2026-12-01 | 2026-12-01 maintenance run | TOIP (0.1 %), the unused land tax (2 %), the 4 % transfer tax (payable by the buyer as transferee), VAT at 10 %, the 10 % rental tax and the 10 % / 14 % rental withholding were checked against the Law on Taxation 2023 (unofficial English translation), the CDC tax table and PwC's Cambodia summary (Apr 2026). TOIP amounts are recomputed on the 80 % base less KHR 100 million reported by Andersen, Beach and Houses and GDT's 2019–2023 revenue strategy; legal, brokerage and cadastre fees are broker-reported or labelled estimates. |
+| `--work=<profession>` | 2026-12-01 | 2026-12-01 maintenance run | The garment-sector minimum wage is confirmed against MLVT Prakas 214/25, and the 2027 rate is added from Prakas 226/26: $212 regular and $210 probationary from 1 Jan 2027. The foreign-worker quota now cites Prakas 196/2014 and 277/20, and the Labour Law's 2018 and 2021 amendments are added. Salary rows are calibrated against MLVT's Job Outlook Survey 2024 and NIS's Labour Force Survey 2019. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | The 70 % foreign cap (counted on private-unit floor area) and the ground-floor bar were checked against the Law of 24 May 2010 (Art. 6) and Sub-decree No. 82 (Art. 2). The amber flood band is this guide's estimate, calibrated against the World Bank GFDRR ThinkHazard! province-level ratings. |
+| `--mains` | 2026-12-01 | 2026-12-01 maintenance run | No Cambodian authority publishes connection, septic or WWTP prices, so those rows are labelled estimates. The PPWSA row is calibrated on PPWSA's 2023 annual report and its 2020-to-present tariff, and the wastewater fee on GGGI's 2024 sewerage review (about 10 % of the water bill in Phnom Penh). |
+| Cost benchmarks (KH 2026, USD) | 2026-12-01 | 2026-12-01 maintenance run | Transfer tax and VAT rows match the Law on Taxation 2023 and PwC (Apr 2026); cadastre and common-area fees are broker-reported (Abode, PropertyHub, cambodiaproperty.asia), and TOIP rows are recomputed on the 80 % base. Lawyer, inspector, refurb and pool rows are labelled estimates, as no published fee scale exists. |
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--tax`, `--work=<profession>`, `--risks`, `--mains`, Cost benchmarks (KH 2026, USD); still open `--price`, `--rental`.

@@ -52,6 +52,10 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 ## [Unreleased]
 
+### Fixed
+
+- **Tier-B refresh of BS CN CV HK HU IL JP KH KR MU NZ SG TW UZ: 1,069 refuted changes; no playbook re-dated.** All 14 were past the 180-day cadence. Hungary's 5 % VAT on new homes no longer ends on 31 Dec 2026 (Act LXXX of 2026 § 122), the Bank of Korea raised its base rate to 3.25 % on 26 Nov 2026, and an individual letting a home in mainland China pays 10 % IIT and 4 % house property tax on the rent, not 20 % and 12 %. Each playbook keeps its date: at least one fast section stays open in each.
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed

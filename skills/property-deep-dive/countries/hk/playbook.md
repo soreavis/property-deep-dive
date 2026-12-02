@@ -17,10 +17,10 @@ ISO2: `hk`. Status: ✅ Fully populated (researched 2026-05).
 - **Title concept**: All land in Hong Kong is technically **leasehold from the Government** (legacy of Crown Lease) — there is NO freehold in HK except St John's Cathedral on Garden Road (granted in fee simple 1847)
   - Most pre-1997 leases were 50 / 75 / 99 / 999 years; after 1985 Sino-British Joint Declaration, new grants and renewals capped at 30 June 2047
   - **Resolved 2024**: [Extension of Government Leases Bill](https://www.devb.gov.hk/en/legco_matters/replies_to_legco_questions/index_id_9304.html) enacted; eligible commercial / residential / industrial leases auto-extend **50 years from 30 June 2047** without new premium (annual government rent at 3% rateable value continues post-renewal)
-- **Foreign-buyer rule**: **NO restriction** on foreigners buying residential property; **NO BSD/SSD/NRSD since 28 Feb 2024** ([Government press release](https://www.info.gov.hk/gia/general/202402/28/P2024022800551.htm)); only Ad Valorem Duty Scale 2 applies. NT village houses (丁屋) under Small House Policy carry restrictions for indigenous male villagers only
+- **Foreign-buyer rule**: **NO restriction** on foreigners buying residential property; **NO BSD/SSD/NRSD since 28 Feb 2024** ([Government press release](https://www.info.gov.hk/gia/general/202402/28/P2024022800551.htm)); only Ad Valorem Duty applies, at Scale 2 rates (buyers other than an HKPR who owns no other Hong Kong home pay Part 1 of Scale 1, which charges the same rates). NT village houses (丁屋) under Small House Policy carry restrictions for indigenous male villagers only
 - **Visa**: Top Talent Pass Scheme (TTPS) / Quality Migrant Admission Scheme (QMAS) / Immigration Arrangements for Non-local Graduates (IANG) / **New Capital Investment Entrant Scheme (CIES)** reactivated 1 Mar 2024 — HK$30M+ in permissible assets (residential property up to HK$10M counts as ancillary, NOT primary investment) ([New CIES Scheme Rules](https://www.newcies.gov.hk/media/jvkfl4uq/scheme-rule-en.pdf))
 - **Recent reforms (2024–2026 watershed)**:
-  - **28 Feb 2024**: BSD (Buyer's Stamp Duty 15%), SSD (Special Stamp Duty up to 20%), NRSD (New Residential Stamp Duty 7.5%) **all abolished**; mortgage stress test suspended ([HKMA 2024-02-28 circular](https://brdr.hkma.gov.hk/chi/doc-ldg/docId/getPdf/20240228-3-EN/20240228-3-EN.pdf))
+  - **28 Feb 2024**: BSD (Buyer's Stamp Duty, 7.5% from 25 Oct 2023, 15% before), SSD (Special Stamp Duty up to 20%), NRSD (New Residential Stamp Duty 7.5%) **all abolished**; mortgage stress test suspended ([HKMA 2024-02-28 circular](https://brdr.hkma.gov.hk/chi/doc-ldg/docId/getPdf/20240228-3-EN/20240228-3-EN.pdf))
   - **1 Mar 2024**: New CIES launched
   - **23 Mar 2024**: Safeguarding National Security Ordinance (Article 23 / SNSO) effective ([news.gov.hk 2024-03-19](https://www.news.gov.hk/eng/2024/03/20240319/20240319_191521_516.html)) — material to foreign-capital sentiment / cross-border data; not directly to property law
   - **16 Oct 2024**: HKMA unified the maximum LTV for all residential properties at a flat 70% regardless of value (the earlier tiered schedule no longer applies — see `--finance`) ([HKMA 2024-10-16](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2024/10/20241016-4/))
@@ -61,7 +61,7 @@ ISO2: `hk`. Status: ✅ Fully populated (researched 2026-05).
 | **Tuen Mun / Yuen Long / Tin Shui Wai (NT)** | apt | 8,000–13,000 | ≈ 9,400–15,000 |
 | **NT village house (丁屋)** | 700 sqft 3-storey | HK$5–12M total typical | ≈ €590k–1.4M |
 
-⚠️ Hong Kong quotes **saleable area (實用面積)** post-2013 mandatory disclosure under [Residential Properties (First-hand Sales) Ordinance Cap. 621](https://www.elegislation.gov.hk/hk/cap621). Pre-2013 listings often quoted **gross area (建築面積)** which includes ~20–30% common areas — direct €/m² conversion misleading on legacy stock. Always confirm 實用面積.
+⚠️ Hong Kong quotes **saleable area (實用面積)** post-2013 mandatory disclosure under [Residential Properties (First-hand Sales) Ordinance Cap. 621](https://www.elegislation.gov.hk/hk/cap621). Cap. 621 covers first-hand sales and has applied since end-April 2013 ([LegCo reply, 23 Jan 2013](https://www.info.gov.hk/gia/general/201301/23/P201301230295.htm); [SRPA FAQ](https://www.srpa.gov.hk/en/faq-purchasers-part3.html)). Pre-2013 listings often quoted **gross area (建築面積)**, in which common-area shares make up est. 15–30% (1 − 0.85 = 15% to 1 − 0.70 = 30%, from the 70–85% efficiency ratios in Compute step 6) — direct €/m² conversion misleading on legacy stock. Always confirm 實用面積.
 
 ### Compute
 
@@ -70,16 +70,16 @@ ISO2: `hk`. Status: ✅ Fully populated (researched 2026-05).
 3. Compare to Centa-City Index (weekly) for the building's sub-index (CCL Mass / CCL Large unit)
 4. Compare to last 6–12 months IRIS recorded transactions same building (search by lot number)
 5. Compare to RVD HKPPI for the area (Class A–E by saleable area — A ≤ 40m², B 40–69.9m², C 70–99.9m², D 100–159.9m², E ≥ 160m²)
-6. **Trap**: gross-area listings inflate area by 15–30% vs saleable; **Trap**: "efficiency ratio" of older buildings 70–80%, newer towers 75–85%
+6. **Trap**: gross-area listings overstate usable space — with an "efficiency ratio" (saleable ÷ gross) of 70–85%, gross runs about 18–43% above saleable (computed: 1 ÷ 0.85 − 1 = 17.6%; 1 ÷ 0.70 − 1 = 42.9%). The ratios are est. from an agency guide, not an official series: old tenement buildings (唐樓) 85–90%, mid-size estates 75–80%, clubhouse-heavy luxury projects 70–75% ([AforAgent guide](https://aforagent.com/property-knowledge/hong-kong-saleable-area-guide/), lower tier, read 1 Dec 2026) — so old tenements run higher, not lower; confirm the flat's own saleable area
 7. **Trap**: club-house, balcony, A/C platform, bay window historically counted into gross area but NOT saleable
 8. **Trap**: free-of-management-fee period vs ongoing management fee + sinking fund — not in listing price
 
-### Trend Q1 2022 → Q1 2026
+### Trend 2021 → Oct 2026
 
-- **Sustained decline**: HKPPI fell continuously **Feb 2022 → Aug 2025** (-~28% peak-to-trough cumulative; [BIS residential property price statistics Q2 2025](https://www.bis.org/statistics/pp_residential_2511.htm)); -8% YoY in real terms Q2 2025
-- **Stabilizing late 2025 → 2026**: Oct 2025 HKPPI **+1.13% YoY** — second consecutive month of YoY increase after 42-month decline (RVD via [news.gov.hk archive](https://www.rvd.gov.hk/en/press_releases/press_release_318.html))
+- **Sustained decline**: HKPPI (all classes, 1999 = 100) peaked at 398.1 in Sep 2021 and bottomed at 284.9 in Mar 2025 (computed: 284.9 ÷ 398.1 − 1 = −28.4% peak-to-trough), with 43 straight months of year-on-year decline **Feb 2022 → Aug 2025** ([RVD price indices by class](https://www.rvd.gov.hk/doc/en/statistics/his_data_4.xls)); −8% YoY in real terms Q2 2025 ([BIS residential property price statistics Q2 2025](https://www.bis.org/statistics/pp_residential_2511.htm))
+- **Recovery late 2025 → 2026**: HKPPI rose year-on-year in Sep 2025 (293.4 vs 287.9; computed: 293.4 ÷ 287.9 − 1 = +1.9%) and Oct 2025 (294.9 vs 291.0; computed: 294.9 ÷ 291.0 − 1 = +1.34%), the first gains after the 43-month decline; it reached 323.4 in Jun 2026 and stood at 319.0 in Oct 2026 (provisional): computed 319.0 ÷ 294.9 − 1 = +8.2% YoY and 319.0 ÷ 284.9 − 1 = +12.0% above the Mar 2025 trough ([RVD price indices by class](https://www.rvd.gov.hk/doc/en/statistics/his_data_4.xls); [RVD Monthly Supplement, Nov 2026](https://www.rvd.gov.hk/doc/en/statistics/full.pdf))
 - **Drivers**: stamp-duty abolition Feb 2024 + LTV easing Oct 2024 + TTPS/CIES inbound migration + US Fed rate cut cycle (HKD interest rates track USD via peg)
-- **Q1–Oct 2025 transaction volume**: 51,361 units (+20.3% YoY), HK$416.94B aggregate (+14.4% YoY) — momentum in volume preceded price recovery
+- **Transaction volume** (sale and purchase agreements for domestic units, Land Registry data compiled by RVD — [monthly series](https://www.rvd.gov.hk/doc/en/statistics/his_data_16.xls), [Monthly Supplement, Nov 2026](https://www.rvd.gov.hk/doc/en/statistics/full.pdf)): Jan–Oct 2025 51,361 units, HK$416.94B aggregate, summed from the monthly series — +20.3% YoY by count (computed: 51,361 ÷ 42,698 − 1 = 20.3%, Jan–Oct 2024 = 42,698) and +14.4% by value (computed: 416,937 ÷ 364,531 − 1 = 14.4%, HK$ million) — momentum in volume preceded price recovery; full-year 2025 62,832 agreements, HK$519.83B; Jan–Sep 2026 54,052 agreements, HK$491.78B, already 86.0% of the 2025 count (computed: 54,052 ÷ 62,832 = 86.0%)
 
 ---
 
@@ -125,9 +125,9 @@ ISO2: `hk`. Status: ✅ Fully populated (researched 2026-05).
 |---|---|---|---|
 | **Rates (差餉)** | **5%** of rateable value (domestic ≤ HK$550,000 RV; progressive scale above — see below) | RV = annual rental value if let on open market on 1 Oct designated date | [Rating Ordinance Cap. 116](https://www.rvd.gov.hk/en/our_services/rates.html) |
 | **Government Rent (地租)** | **3%** of rateable value | RV (same base) | [Government Rent (Assessment & Collection) Ordinance Cap. 515](https://www.rvd.gov.hk/en/our_services/government_rent.html) |
-| **Property Tax (物業稅)** | **15%** flat × (rental income − 20% standard deduction) | Actual rental income | [Inland Revenue Ordinance Cap. 112](https://www.ird.gov.hk/eng/tax/ind_ppt.htm) — applies only if property is let; not for owner-occupied |
+| **Property Tax (物業稅)** | **15%** standard rate × net assessable value = (rental income − rates paid by owner) × 80% (20% statutory allowance for repairs and outgoings) | Actual rental income | [Inland Revenue Ordinance Cap. 112](https://www.ird.gov.hk/eng/tax/ind_ppt.htm) — applies only if property is let; not for owner-occupied (2026 data, source [GovHK How Property Tax is Computed](https://www.gov.hk/en/residents/taxes/property/propertycompute.htm)) |
 
-⚠️ **Government Rent applies to leases granted/extended after 27 May 1985** (per Joint Declaration) — most NT land + post-1985 HK Island/Kowloon grants. Some pre-1985 HK Island leases carry only nominal annual rent (HK$1,000 or under) and may be exempt — confirm via [Lands Department lease search](https://www.landsd.gov.hk/en/gov_rent/index.htm).
+⚠️ **Government Rent at 3% of RV (Cap. 515) applies to leases in the New Territories and New Kowloon north of Boundary Street, leases granted (or surrendered and regranted) since 27 May 1985, and non-renewable leases extended since then** (per Joint Declaration; 2026 data, source [RVD Government Rent](https://www.rvd.gov.hk/en/our_services/government_rent.html)). Other leases, mostly older HK Island and Kowloon grants, instead pay the rent set under the lease to the Lands Department, which bills it half-yearly in urban areas (yearly in the New Territories) and once every 5 years or less often when it is HK$100 a year or less — confirm which applies via [Lands Department Government Rent](https://www.landsd.gov.hk/en/gov_rent/index.htm).
 
 ### Progressive Rates (domestic tenements, 2024-25 onwards per [RVD progressive rating system](https://www.rvd.gov.hk/en/progressive_rating_system.html))
 
@@ -141,7 +141,7 @@ Non-domestic tenements: flat 5% (no progression).
 
 ### Transaction taxes (one-time, post-28 Feb 2024 abolition)
 
-**Only Ad Valorem Stamp Duty (AVD) at Scale 2 applies** ([IRD AVD FAQ](https://www.ird.gov.hk/eng/faq/avd.htm)):
+**Only Ad Valorem Stamp Duty (AVD) applies, at Scale 2 rates (Part 1 of Scale 1 now charges the same rates)** ([IRD AVD FAQ](https://www.ird.gov.hk/eng/faq/avd.htm)):
 
 | Consideration band (consideration or value, whichever is higher) | Scale 2 rate |
 |---|---:|
@@ -161,23 +161,23 @@ Non-domestic tenements: flat 5% (no progression).
 
 (Residential table effective 26 Feb 2026 — 2026 data, source [IRD AVD FAQ](https://www.ird.gov.hk/eng/faq/avd.htm) + [GovHK Stamp Duty Rates IRSD123(E)](https://www.gov.hk/en/residents/taxes/docs/IRSD123(E).pdf) (5/2026 edition)). The flat-HK$100 band up to HK$4,000,000 applies to instruments executed on or after 26 Feb 2025 (2025-26 Budget). The 6.5% band above HK$100M applies to residential instruments executed on or after 26 Feb 2026 under the Stamp Duty (Amendment) Ordinance 2026 (passed by LegCo 20 May 2026, gazetted 29 May 2026, retrospective to 26 Feb 2026). From 26 Feb 2026 non-residential instruments use a new Scale 3: same bands to HK$21,739,120, then 4.25% flat.
 
-⚠️ Same Scale 2 applies regardless of buyer status — HKPR, non-HKPR individual, corporate buyer all charged identically since 28 Feb 2024. Pre-28-Feb-2024 BSD 15% + AVD 7.5% + NRSD 15% layering is **historical only**; do not apply to any current transaction.
+⚠️ Same rates apply regardless of buyer status — an HKPR acting on their own behalf who owns no other residential property in Hong Kong pays Scale 2, most other buyers (other HKPRs, non-HKPR individuals, companies) pay Part 1 of Scale 1, and the two scales have charged identical rates since 28 Feb 2024 (2026 data, source [IRD AVD FAQ](https://www.ird.gov.hk/eng/faq/avd.htm) + [IRD Annual Report 2024-25](https://www.ird.gov.hk/dar/2024-25/table/en/legislative.pdf)). Pre-28-Feb-2024 layering of BSD (15%, 7.5% from 25 Oct 2023), SSD and the flat Part 1 of Scale 1 rate ("NRSD", 7.5% when abolished) is **historical only**; do not apply to any current transaction ([IRD BSD FAQ](https://www.ird.gov.hk/eng/faq/bsd.htm)).
 
 ### Other transaction-side costs
 
 | Item | Cost (HKD) |
 |---|---:|
-| Solicitor / law firm conveyancing | HK$7,000–HK$15,000 typical residential ([CLIC scale guidance](https://www.clic.org.hk/en/topics/saleAndPurchaseOfProperty/formal_sale_and_purchase_agreement/q9)) |
-| Land Registry registration fee | sliding scale ~HK$210–HK$1,030 by consideration band |
-| Estate agent commission | typically **1% of price from buyer side + 1% from seller side** (negotiable; cap not statutory but Estate Agents Authority [EAA Practice Direction](https://www.eaa.org.hk/) treats >2% combined as discloseable) |
-| Mortgage stamp duty (Mortgage Deed) | HK$5 flat per HK$1,000 of mortgage amount, capped HK$500 typical |
-| Building survey (optional pre-purchase) | HK$5,000–HK$25,000 depending on scope |
+| Solicitor / law firm conveyancing | HK$7,000–HK$15,000 typical residential (est., not an official figure: there is no fixed scale fee and fees are negotiable, per [CLIC](https://www.clic.org.hk/en/topics/saleAndPurchaseOfProperty/formal_sale_and_purchase_agreement/q9) — get several quotes) |
+| Land Registry registration fee | HK$375 per agreement for sale and purchase; HK$605 per assignment or mortgage above HK$750,000 (HK$305 at or below) — typical mortgaged purchase HK$375 + HK$605 + HK$605 = HK$1,585 (computed; 2026 data, source [Land Registry registration fees](https://www.landreg.gov.hk/en/services/reg_fee.htm)) |
+| Estate agent commission | typically **1% of price from buyer side + 1% from seller side** (est., market custom; no statutory rate — the amount or rate is negotiable and set in the prescribed estate agency agreement, Form 3 seller / Form 4 buyer, per [EAA Form 4](https://www.eaa.org.hk/practice/documents/form4.pdf)) |
+| Mortgage stamp duty (Mortgage Deed) | no mortgage rate in the IRD [Stamp Duty Rates Table](https://www.gov.hk/en/residents/taxes/docs/IRSD123(E).pdf) (5/2026 edition), which lists leases, sale or transfer of immovable property and Hong Kong stock — confirm with your solicitor |
+| Building survey (optional pre-purchase) | HK$5,000–HK$25,000 depending on scope (est., not an official figure: no published fee scale — surveyor quotes vary with flat size and scope) |
 
 ### Capital gains
 
 - **NO Capital Gains Tax** in Hong Kong ([PwC HK Other Taxes](https://taxsummaries.pwc.com/hong-kong-sar/individual/other-taxes))
-- **EXCEPTION**: if disposals are deemed **trading** (frequency, holding period, intent test under IRD's six badges of trade), gains may be assessed as **profits tax** (15% individual / 16.5% corporate)
-- Pre-Feb-2024 SSD (Special Stamp Duty up to 20% if held <3 yrs) **abolished** — short-flip penalty no longer applies via stamp-duty channel; profits-tax trading recharacterization remains the operative deterrent
+- **EXCEPTION**: if disposals are deemed **trading** (frequency, holding period, intent: the IRD's "badges of trade" analysis), gains may be assessed as **profits tax** (normal rates 15% unincorporated / 16.5% corporate; two-tiered rates 7.5% / 8.25% on the first HK$2M of assessable profits — 2026 data, source [IRD Profits Tax](https://www.ird.gov.hk/eng/tax/bus_pft.htm), [IRD badges of trade](https://www.ird.gov.hk/eng/tax/bus_taxcertainty.htm))
+- Pre-Feb-2024 SSD (Special Stamp Duty up to 20% on resale within 24 months; 36 months for disposals before 25 Oct 2023) **abolished** for instruments executed on or after 28 Feb 2024 ([IRD SSD FAQ](https://www.ird.gov.hk/eng/faq/ssd.htm)) — short-flip penalty no longer applies via stamp-duty channel; profits-tax trading recharacterization remains the operative deterrent
 
 ### Inheritance / Estate Duty
 
@@ -186,9 +186,9 @@ Non-domestic tenements: flat 5% (no progression).
 
 ### Future risk
 
-- Periodic discussion of CGT introduction tied to budget deficit (Feb 2025 budget speech ruled out short-term); monitor annual February budget speeches
+- Hong Kong "does not tax capital gains" ([IRD](https://www.ird.gov.hk/eng/tax/bus_taxcertainty.htm)); a CGT would need new legislation, and talk of one resurfaces with budget deficits (qualitative assessment) — monitor annual February budget speeches
 - Rates concession (one-off rebate) is a near-annual budget feature — 2025/26 budget concession of HK$500 per quarter for Q1 + Q2 ([info.gov.hk 2025-03 budget](https://www.info.gov.hk/gia/general/202503/14/P2025031300515.htm))
-- Article 23 SNSO does not amend tax law but tightens cross-border data + financial-disclosure environment; offshore-structuring complexity rising
+- Article 23 SNSO (Safeguarding National Security Ordinance, in force on gazettal 23 Mar 2024, [Security Bureau](https://www.sb.gov.hk/eng/bl23/faq.html)) does not amend tax law but tightens cross-border data + financial-disclosure environment; offshore-structuring complexity rising (qualitative assessment, not an official finding)
 
 ---
 
@@ -196,24 +196,24 @@ Non-domestic tenements: flat 5% (no progression).
 
 ### Long-term residential
 
-- **Tenancy law**: [Landlord and Tenant (Consolidation) Ordinance Cap. 7](https://www.elegislation.gov.hk/hk/cap7) — tenant protection materially weaker than UK/JP; minimal statutory rent control on private market since Part IV repeal 1998
+- **Tenancy law**: [Landlord and Tenant (Consolidation) Ordinance Cap. 7](https://www.elegislation.gov.hk/hk/cap7) — tenant protection materially weaker than UK/JP; rent control was removed in 1998 and security of tenure in 2004 ([LegCo reply, 8 Dec 2010](https://www.info.gov.hk/gia/general/201012/08/P201012080168.htm)); the exception is subdivided units (SDUs) — Part IVA tenancy control since 22 Jan 2022 gives SDU tenants 2 + 2 years' security of tenure ([RVD Part IVA](https://www.rvd.gov.hk/en/our_services/part_iva.html))
 - **Standard tenancy structure**: 2-year fixed term with "**1+1 break clause**" (1 yr no break / 2nd yr either party 2-month notice); **2-month security deposit + 1-month advance** standard; **rates + government rent** typically borne by **landlord** in private agreements (negotiable but customary)
 - **Property Tax** at flat 15% on net rent (after 20% standard deduction, no further itemized deductions except rates if landlord pays + irrecoverable rent) — file via IRD BIR57 / BIR60
 - **Salary Tax / Profits Tax** alternative election: if owner has other HK income, may elect Personal Assessment to set rental losses against other income
 
-### Yields (Q2 2025, [GlobalPropertyGuide via RVD HKPPI](https://www.globalpropertyguide.com/asia/hong-kong/rental-yields))
+### Yields (Q3 2026: [RVD property market yields](https://www.rvd.gov.hk/doc/en/statistics/full.pdf) by flat size + [GlobalPropertyGuide](https://www.globalpropertyguide.com/asia/hong-kong/rental-yields) listing survey)
 
-| Area | Gross yield (Q2 2025) |
+| Area | Gross yield (Q3 2026 unless stated) |
 |---|---:|
-| Hong Kong (national avg) | 3.90% |
-| Hong Kong Island | 3.61–4.35% (avg 3.9%) |
-| Kowloon | 2.49–4.89% (avg 4.13%) |
-| New Territories | 3.5–5.5% (varies widely) |
-| Tai Koo / Quarry Bay (premium expat) | 3.0–3.6% |
-| Sha Tin / Ma On Shan (mid-tier NT family) | 4.0–4.8% |
-| Tuen Mun / Tin Shui Wai | 4.5–5.5% |
+| Hong Kong (national) | RVD official, Jul–Sep 2026 (provisional): 3.5% (< 40 m²) · 3.1% (40–69.9 m²) · 2.8% (70–99.9 m²) · 2.6% (100–159.9 m²) · 2.3% (≥ 160 m²); GlobalPropertyGuide listing average 3.46% (Q1 2026: 3.55%) |
+| Hong Kong Island | est. 2.3–3.5% — no official district split, so RVD's class range applies (GlobalPropertyGuide's island average is paywalled) |
+| Kowloon | est. 2.3–3.5% — same basis as Hong Kong Island; read the flat's size class |
+| New Territories | est. 2.3–3.8% — RVD class range plus GlobalPropertyGuide's Sha Tin listings (up to 3.75%) |
+| Tai Koo / Quarry Bay (premium expat) | est. 2.8–3.1% — typical 40–99.9 m² flats sit in RVD classes B–C |
+| Sha Tin / Ma On Shan (mid-tier NT family) | 3.18–3.75% (GlobalPropertyGuide Sha Tin listings, 1- to 4+-bedroom; lower tier; Ma On Shan not shown) |
+| Tuen Mun / Tin Shui Wai | est. 2.8–3.5% — mostly flats under 100 m² (RVD classes A–C); no district series |
 
-⚠️ Rental yields hit ~12.5-yr high mid-2024 due to talent-scheme inbound demand vs falling capital values ([SCMP 2024-09](https://www.scmp.com/business/article/3287897/hong-kong-rental-yields-hit-125-year-high-talent-scheme-influx-lower-rates)). 2025-26 stabilization expected.
+⚠️ Rental yields hit ~12.5-yr high mid-2024 due to talent-scheme inbound demand vs falling capital values ([SCMP 2024-09](https://www.scmp.com/business/article/3287897/hong-kong-rental-yields-hit-125-year-high-talent-scheme-influx-lower-rates)). RVD's class A yield then rose to 3.7% in 2025 (2024: 3.5%) and eased to 3.5% by Jul–Sep 2026 (provisional) as prices recovered ([RVD Monthly Supplement, Nov 2026](https://www.rvd.gov.hk/doc/en/statistics/full.pdf)).
 
 ### Short-term rentals (民宿 / serviced apartments / Airbnb)
 
@@ -222,11 +222,11 @@ Non-domestic tenements: flat 5% (no progression).
 | Stay duration | Regulation | Practical reality |
 |---|---|---|
 | **≥ 28 consecutive days** | Outside HAGAO scope — ordinary tenancy regime applies | Serviced-apartment market (e.g., Tai Koo Shing, Sky Tower, Citybase) operates legally |
-| **< 28 consecutive days, unlicensed** | **ILLEGAL** — Cap. 349 § 5 offence; max fine HK$500,000 + 3 yrs imprisonment (plus HK$20,000 for each day the offence continues; maximum raised by the 2020 amendment, in force 1 Dec 2020) | Most Airbnb listings in HK private residential operate in violation; OLA (Office of Licensing Authority) sweeps regularly |
+| **< 28 consecutive days, unlicensed** | **ILLEGAL** — Cap. 349 § 5 offence; max fine HK$500,000 + 3 yrs imprisonment (plus HK$20,000 for each day the offence continues; maximum raised by the 2020 amendment, in force 1 Dec 2020) | Many Airbnb-style listings in HK private residential operate unlicensed (no official count); OLA (Office of Licensing Authority) runs regular enforcement sweeps ([Dec 2025 operation](https://www.info.gov.hk/gia/general/202512/24/P2025122400288.htm)) |
 | **< 28 consecutive days, licensed** | Hotel Licence or Guesthouse Licence required from **Office of the Licensing Authority (HADLA)** under Home Affairs Department | Most residential buildings prohibit guesthouse use via DMC; licence application typically requires fire-safety + building-modification works and DMC consent |
 
 - **Authority**: [HADLA — Hotel & Guesthouse Licensing Authority](https://www.hadla.gov.hk/en/hotels/index.html)
-- **DMC restriction**: even if you obtain a Cap. 349 licence, the Deed of Mutual Covenant for most Hong Kong private residential buildings explicitly prohibits "hotel / guesthouse / boarding-house" use — Owners' Corporation can seek injunction
+- **DMC restriction**: since the 2020 amendment the Authority takes restrictive provisions in land documents (Government lease, Deed of Mutual Covenant) into account when licensing ([HAB, 30 Nov 2020](https://www.info.gov.hk/gia/general/202011/30/P2020112700267.htm)); many residential DMCs bar "hotel / guesthouse / boarding-house" use (no official count — read the building's DMC, available from the Land Registry) — Owners' Corporation can seek injunction
 - **Airbnb host responsibility**: platform makes hosts solely responsible; HK has no platform-data-sharing arrangement comparable to EU 2024/1028 ([Airbnb HK responsible hosting](https://www.airbnb.com/help/article/1395))
 - **Practical strategic conclusion**: a credible HK short-let strategy is **monthly+ serviced apartment** (≥ 28 days), NOT Airbnb-style nightly. Pursuing nightly without licence is enforcement-exposure that can compound into DMC injunction + criminal record.
 
@@ -273,14 +273,14 @@ Non-domestic tenements: flat 5% (no progression).
 
 PR after 7 years' continuous ordinary residence (immigration test + intent to stay test).
 
-### Salaried benchmarks (median monthly gross 2024 [Census & Statistics Department Quarterly Report on General Household Survey](https://www.censtatd.gov.hk/))
+### Salaried benchmarks (median monthly wage, May–June 2025, [C&SD 2025 Annual Earnings and Hours Survey](https://www.info.gov.hk/gia/general/202603/23/P2026032300370.htm), [tables](https://gia.info.gov.hk/general/202603/23/P2026032300370_536894_1_1774250264080.pdf))
 
-- Hong Kong median monthly employment earnings 2024 Q4: **~HK$20,500** (all employed)
-- Finance & insurance: median ~HK$36,000–HK$45,000
-- Information & communications (IT): ~HK$32,000–HK$42,000
-- Professional services (legal / accounting): senior ~HK$60,000–HK$120,000+
-- Construction / hospitality / retail: HK$15,000–HK$22,000
-- **Statutory minimum wage**: HK$42.10/hr (effective 1 May 2025 per [Labour Department](https://www.labour.gov.hk/eng/news/mwo.htm))
+- Hong Kong median monthly wage May–June 2025: **HK$21,200** (all employees; +3.5% on HK$20,500 a year earlier); 75th percentile HK$33,000, 90th HK$51,300
+- Financing & insurance: median HK$34,000
+- Information & communications (IT): median HK$28,600
+- Professional, scientific & technical activities (legal / accounting): median HK$28,900; senior pay is not published officially — data not publicly available, verify at https://www.censtatd.gov.hk/ or recruiter salary guides (all-employee 90th percentile: HK$51,300)
+- Construction HK$26,300 · accommodation services HK$18,800 · food & beverage services HK$15,800 · retail trade HK$15,000
+- **Statutory minimum wage**: HK$43.1/hr from 1 May 2026; the rate is now reviewed annually by formula ([Labour Department](https://www.labour.gov.hk/eng/news/mwo.htm))
 
 ### Catchment heuristics
 
@@ -310,7 +310,7 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
 - **Typhoons (颱風)**: 4–6 tropical cyclones/year affecting HK; T8 issued ~3–6× per season Jun–Oct; **T10** (hurricane signal) historically rare (~1 every 2–4 yrs) but rising frequency — Super Typhoon Mangkhut 2018, Super Typhoon Saola 2023, Super Typhoon Ragasa 2025 (T10 sustained), Typhoon Wipha 2025 (T10 then T8); HKO maintains [historical T10 list](https://www.hko.gov.hk/en/informtc/historical_tc/metinfo_wind.htm)
 - **Landslides**: post-1972 Po Shan Road tragedy → systematic Slope Safety System; ~60,000 registered man-made slopes; **GEO Landslip Warning** issues alongside T8 + Amber/Red/Black rainstorm; high-risk neighbourhoods: Mid-Levels, Pok Fu Lam, Tai Hang, Wong Chuk Hang, Mid-Levels East slope corridor
 - **Storm-surge / coastal flooding**: 2018 Mangkhut surge breached low-lying Heng Fa Chuen, Lei Yue Mun; CEDD Coastal Hazard Study identifies ~20 vulnerable shorelines
-- **Fluvial / pluvial flooding**: Black rainstorm cumulative >70mm/hr; Sept 2023 record >158mm/hr Wong Tai Sin → MTR station inundation; DSD Flood-prone Area Map
+- **Fluvial / pluvial flooding**: Black Rainstorm signal = rain exceeding 70 mm in an hour ([HKO](https://www.hko.gov.hk/en/wservice/warning/rainstor.htm)); the 7 Sep 2023 rainstorm set the HKO Headquarters hourly record of 158.1 mm (highest since records began in 1884) and rainwater poured into Wong Tai Sin MTR station ([HKO Severe Typhoon Haikui report](https://www.hko.gov.hk/en/publica/tc/tc2023/section3_4rpt.html)); DSD's [flood-prone areas list](https://www.dsd.gov.hk/EN/Flood_Prevention/Our_Flooding_Situation/Flood_Prone_Areas/index.html), which replaced its flooding blackspots list, groups locations prone to blockage, locations with drainage improvement works in progress, and coastal low-lying or windy residential areas
 - **Earthquake**: HK is on the **passive margin** of South China Block — historical earthquake risk LOW (no major historical event >M6 within 100km); modern code design level **MMI VII / PGA ~0.07g** ([HKO seismicity](https://www.hko.gov.hk/en/gts/equake/seismic_mon.htm)); not a primary structural-design driver
 - **Subsidence**: limited; some legacy reclamation areas (West Kowloon, Tseung Kwan O, parts of Tung Chung) — confirm via Lands Department reclamation history layer
 - **Subdivided units (劏房)**: not a hazard for buyers but ENV illegal alteration / fire-escape risk in older walk-up buildings — common in Sham Shui Po, To Kwa Wan, Yau Ma Tei
@@ -336,7 +336,7 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
 | **Building search (BD)** | Standard | Occupation Permit, UBW register, Order to Repair status, MBIS notices |
 | **Lands Department Government Rent + Lease conditions** | Crown Lease compliance | annual rent obligation + breach status |
 | **Deed of Mutual Covenant (DMC)** | For multi-unit buildings | usage restrictions (e.g., no guesthouse), undivided share basis |
-| **Sales brochure** (first-hand only) | [Residential Properties (First-hand Sales) Ordinance Cap. 621](https://www.elegislation.gov.hk/hk/cap621) | mandatory disclosure incl. saleable area, fittings, lease term, AVD scenarios |
+| **Sales brochure** (first-hand only) | [Residential Properties (First-hand Sales) Ordinance Cap. 621](https://www.elegislation.gov.hk/hk/cap621) | mandatory disclosure incl. saleable area (the only basis for quoting area and price), a summary of the land grant with lease conditions onerous to a purchaser, interior and exterior fittings, finishes and appliances, a cross-section plan, and the basis for sharing management fees ([SRPA Guidelines on Sales Brochure](https://www.srpa.gov.hk/files/pdf/guidelines/Guidelines_on_Sales_Brochure_Eng.pdf)) |
 
 ### Climate change projections (HKO + IPCC AR6)
 
@@ -345,10 +345,10 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
   - Hot nights (Tmin ≥ 28°C): currently ~50/yr → 100–150/yr by 2100 SSP5-8.5
   - Very hot days (Tmax ≥ 33°C): ~30/yr → 80–120/yr SSP5-8.5
   - **Sea-level rise**: **+0.37–0.82m by 2100 SSP2-4.5; +0.57–1.08m SSP5-8.5** ([HKO sea-level projections via gov.hk Climate Change page](https://www.gov.hk/en/residents/environment/global/climate.htm))
-  - Extreme rainfall hourly: +20–50% intensity by 2100
+  - Extreme rainfall: annual maximum daily rainfall **+16.0% (SSP2-4.5) / +28.1% (SSP5-8.5)** in 2081–2100 vs the 1995–2014 average of 203 mm ([HKO](https://www.hko.gov.hk/en/climate_change/proj_hk_rainfall_rx1day.htm)); days with ≥ 100 mm of rain (4.3/yr in 1995–2014) are expected to increase ([HKO](https://www.hko.gov.hk/en/climate_change/proj_hk_rainfall_ext.htm)); HKO projects rainfall intensity as a daily average (annual rainfall ÷ rain days, 23.8 mm/day in 1995–2014), also expected to increase ([HKO](https://www.hko.gov.hk/en/climate_change/proj_hk_rainfall_int.htm))
   - Tropical cyclone frequency: stable count; intensity (Cat 4-5 super-typhoons) increasing
 - Coastal vulnerability: Heng Fa Chuen, Lei Yue Mun, low-lying Tai O, Sai Kung waterfronts, parts of Tung Chung — flag for any property < 5m elevation
-- Climate Action Plan 2050: 50% emission reduction by 2035 vs 2005, carbon neutrality before 2050 ([CAP2050 leaflet](https://cnsd.gov.hk/wp-content/uploads/pdf/CAP2050_leaflet_en.pdf))
+- Climate Action Plan 2050: 50% cut in carbon emissions before 2035 vs the 2005 level, carbon neutrality before 2050 ([CNSD climate targets](https://cnsd.gov.hk/en/climate-ready/climate-targets-of-hk/); [CAP2050 leaflet](https://cnsd.gov.hk/wp-content/uploads/pdf/CAP2050_leaflet_en.pdf))
 
 ---
 
@@ -358,16 +358,16 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
 
 - **Water Supplies Department (WSD 水務署)**: `https://www.wsd.gov.hk/` — sole licensed water utility for the entire SAR
 - **Drainage Services Department (DSD 渠務署)**: `https://www.dsd.gov.hk/` — sewerage + stormwater
-- Coverage: **>99.9%** of HK population on mains water + sewer; Hong Kong is **fully reticulated** outside a handful of rural NT villages and outlying islands (e.g., parts of Lantau hinterland, Tap Mun, Po Toi)
+- Coverage: **over 99.99%** of the population is served with fresh water (June 2025 data, [WSD Key Facts](https://www.wsd.gov.hk/filemanager/en/content_1462/Key_Facts_2025_v2.pdf)); the public sewerage network covers **94.2%** (2024-25 data, [DSD ESG Report 2024-25](https://www.dsd.gov.hk/EN/Files/publication/DSD-ESG-Report-2024-25_Full_Report.pdf), counted from domestic water accounts paying sewage charges), so about 5.8% is off the public sewers (computed: 100% − 94.2% = 5.8%) — check water and sewage arrangements in rural NT villages and outlying islands (e.g., parts of Lantau hinterland, Tap Mun, Po Toi)
 
 ### Operators
 
-- 100% public: WSD (water) + DSD (sewer) — no private operators
+- Public utilities: WSD supplies piped fresh water and DSD runs the public sewerage network; homes off the public sewers rely on their own systems such as septic tanks — the Ombudsman found that more than 40% of villages are not yet in the village sewerage programme and will have to keep relying on septic tanks for the foreseeable future (2023 data, [Ombudsman via info.gov.hk](https://www.info.gov.hk/gia/general/202308/17/P2023081700214.htm) — rates/figures may have changed since)
 - WSD imports about 70–80% of fresh water from Dongjiang (Guangdong) under [Dongjiang Water Supply Agreement](https://www.wsd.gov.hk/en/core-businesses/water-resources/dongjiang-water/index.html) ([WSD facts](https://www.wsd.gov.hk/en/publications-and-statistics/pr-publications/the-facts/index.html)); the rest is mostly local catchment — in 2024 local catchments, Dongjiang, desalination and seawater for flushing gave 17%, 60%, 1% and 22% of total water consumption ([WSD](https://www.wsd.gov.hk/en/core-businesses/water-resources/index.html)), about 22% of fresh water from local catchments (computed); Tseung Kwan O desalination since Dec 2023 (WSD facts)
 
 ### Verification
 
-1. Request **Form WWO46** (WSD water account confirmation) from seller
+1. Agree the change-of-consumership date with the seller and complete WSD **Form WWO 1145** together, checking the service address and meter number; the new domestic account takes a HK$400 deposit (see Costs) ([WSD change of consumership](https://www.wsd.gov.hk/en/customer-services/manage-account-and-water-bills/taking-up-or-closure-of-accounts/change-of-consumership/index.html)). **Form WWO 46** is WSD's application to start plumbing works, used when plumbing is installed or altered ([WSD Guide to Application for Water Supply, Oct 2026](https://www.wsd.gov.hk/filemanager/en/content_1805/Guide%20to%20Application%20for%20Water%20Supply%20-%202026%20Oct_final.pdf))
 2. Confirm **DSD sewer connection** via Buildings Dept records or DSD enquiry hotline (2877 0418)
 3. For NT village house / unauthorised structures — verify septic tank installation + EPD discharge licence (rural NT pre-1980s villages may discharge to nullah/stream pre-mains-extension)
 
@@ -375,11 +375,11 @@ PR after 7 years' continuous ordinary residence (immigration test + intent to st
 
 | Scenario | Cost (HKD) |
 |---|---:|
-| WSD water account opening (existing connection) | HK$0 admin (deposit HK$1,000–HK$3,000) |
-| Water connection + meter installation (new build / new account) | HK$2,000–HK$10,000 |
-| Sewer connection (where mains available, NT village) | HK$15,000–HK$80,000 |
-| Septic tank installation (rural NT, where no mains) | HK$50,000–HK$200,000 + EPD discharge licence |
-| Quarterly water + sewer charges (typical 2-bed apt) | HK$300–HK$700/quarter |
+| WSD water account opening (existing connection) | HK$400 domestic water deposit, plus a HK$420 re-connection fee if the supply was disconnected and the meter removed (2026 data, [WSD deposit](https://www.wsd.gov.hk/en/customer-services/manage-account-and-water-bills/taking-up-or-closure-of-accounts/closure-of-accounts-and-refund-of-water-deposit/index.html), [WSD change of consumership](https://www.wsd.gov.hk/en/customer-services/manage-account-and-water-bills/taking-up-or-closure-of-accounts/change-of-consumership/index.html)) |
+| Water connection + meter installation (new build / new account) | est. HK$2,000–HK$10,000 (unverified range, a rough guide only; data not publicly available — WSD charges the deposit, the connection works and the provision of water meters on a demand note, and a licensed plumber does the plumbing after WSD approval on Form WWO 46 ([WSD Guide to Application for Water Supply, Oct 2026](https://www.wsd.gov.hk/filemanager/en/content_1805/Guide%20to%20Application%20for%20Water%20Supply%20-%202026%20Oct_final.pdf)); get quotes and verify at https://www.wsd.gov.hk/) |
+| Sewer connection (where mains available, NT village) | est. HK$15,000–HK$80,000 (unverified range, a rough guide only; data not publicly available — the owner builds and pays for the terminal manhole and the pipes from the house to it, the government pays for the public sewer and the link from the terminal manhole, and EPD can require the connection by notice ([EPD guide](https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/guide_ref/files/guide_wpc_csuw.pdf)); get drainage-contractor quotes) |
+| Septic tank installation (rural NT, where no mains) | est. HK$50,000–HK$200,000 (unverified range, a rough guide only; data not publicly available — get contractor quotes) + a certificate of exemption for drainage works from the Director of Lands before an NT Exempted House is built ([Ombudsman, 2023](https://www.info.gov.hk/gia/general/202308/17/P2023081700214.htm) — rates/figures may have changed since); the owner may apply to EPD for a licence for the septic tank system under the Water Pollution Control Ordinance ([Audit Commission, 2016](https://www.aud.gov.hk/pdf_e/e67ch08.pdf) — rates/figures may have changed since) |
+| Water + sewage charges (domestic, billed every 4 months) | computed from the [WSD tariff](https://www.wsd.gov.hk/en/customer-services/manage-account-and-water-bills/water-sewage-tariff/index.html) (first 12 m³ free of both; water HK$4.16/m³ for the next 31 m³ and HK$6.45/m³ for the next 19 m³, unchanged since 16 Feb 1995; sewage HK$2.92/m³ since 1 Apr 2017): 43 m³ (12 + 31) → 31 × 4.16 + (43 − 12) × 2.92 = HK$219.48; 62 m³ → 31 × 4.16 + 19 × 6.45 + (62 − 12) × 2.92 = HK$397.51 per 4 months |
 
 ---
 
@@ -447,7 +447,7 @@ Universal logic per `shared/climate-projections.md`. HK-specific overrides:
   - Annual mean temperature +1.7 → +3.4°C by 2100
   - Sea-level rise +0.37 → +1.08m by 2100 (range across SSPs)
   - Hot nights frequency triples
-  - Heavy-rain hourly intensity +20–50%
+  - Annual maximum daily rainfall +16.0% (SSP2-4.5) / +28.1% (SSP5-8.5) by 2081–2100 vs 1995–2014 ([HKO](https://www.hko.gov.hk/en/climate_change/proj_hk_rainfall_rx1day.htm))
   - Tropical-cyclone Cat 4-5 frequency rising
 - **Acute-event flags**:
   - 🔴 Coastal property < 5m elevation (Heng Fa Chuen, Lei Yue Mun, Tai O, parts of Sai Kung waterfront, low Tung Chung) under SSP5-8.5 → 🔴 verdict
@@ -607,13 +607,13 @@ Hong Kong does NOT have a civil-law notary; **solicitors qualified under [Legal 
 
 | Item | Typical |
 |---|---|
-| **Solicitor fee** (buyer side) | HK$7,000–HK$15,000 + disbursements (Land Registry fees, search fees, courier ~HK$2,000–HK$3,000) ([Hong Kong Lawyer Magazine — Conveyancing fees](https://www.hk-lawyer.org/content/conveyancing-fees-and-other-issues)) |
+| **Solicitor fee** (buyer side) | HK$7,000–HK$15,000 (est.; no fixed scale, fees negotiable) + disbursements (Land Registry fees, search fees, courier ~HK$2,000–HK$3,000) ([Hong Kong Lawyer Magazine — Conveyancing fees](https://www.hk-lawyer.org/content/conveyancing-fees-and-other-issues)) |
 | **Solicitor fee (seller side)** | HK$5,000–HK$10,000 |
 | **AVD Stamp Duty** | per Scale 2 (see `--tax`) |
-| **Mortgage instrument stamp duty** | HK$5/HK$1,000 capped ~HK$500 |
-| **Land Registry registration fee** | sliding HK$210–HK$1,030 |
-| **Memorial filing fee** | HK$220 |
-| **Total transaction cost (buyer side)** | **~3–6% of price** typical (much lower than UK 8–18% post-Oct-2024 reform) |
+| **Mortgage instrument stamp duty** | no mortgage rate in IRD Stamp Duty Rates Table (IRSD123, 5/2026) — see `--tax` |
+| **Land Registry registration fee** | HK$305–HK$605 per instrument; ~HK$1,585 typical mortgaged purchase (computed, see `--tax`) |
+| **Memorial filing fee** | no separate item in the [Land Registry registration fee schedule](https://www.landreg.gov.hk/en/services/reg_fee.htm) — confirm any extra charge with your solicitor |
+| **Total transaction cost (buyer side)** | **~1.3% (HK$4M) to ~5.3% (HK$50M) of price** (computed, see Cost benchmarks) (much lower than UK 8–18% post-Oct-2024 reform) |
 
 ### Solicitor selection
 
@@ -633,7 +633,7 @@ Source: [Law Society of Hong Kong directory](https://www.hklawsoc.org.hk/) (~12,
 
 | Country | Foreign-buyer rule | Acquisition cost (typical) | Annual recurring | Yield (Q2 2025) | Currency risk |
 |---|---|---:|---:|---:|---|
-| **🇭🇰 Hong Kong** | Open since Feb 2024 (no BSD/SSD/NRSD); AVD Scale 2 only | 3–6% | Rates 5% RV + Gov Rent 3% RV + mgmt fee | **3.9%** | HKD pegged USD |
+| **🇭🇰 Hong Kong** | Open since Feb 2024 (no BSD/SSD/NRSD); AVD Scale 2 only | ~1–5% (HK$4M–HK$50M, computed) | Rates 5% RV + Gov Rent 3% RV + mgmt fee | **3.46%** (Q3 2026, GlobalPropertyGuide; RVD 2.3–3.5% by flat size) | HKD pegged USD |
 | **🇸🇬 Singapore** | ABSD 60% for foreigners (post Apr 2023) | 60–65%+ | Property tax progressive 0–32% | ~3.2% | SGD managed-float |
 | **🇯🇵 Japan** | Open; no foreign-buyer surcharge | 6–10% | 固定資産税 1.4% + 都市計画税 0.3% | ~4.0% Tokyo central | JPY free-float |
 | **🇰🇷 South Korea** | Open outside the permit zones; foreigner 토지거래허가구역 (all of Seoul, 23 Gyeonggi 시·군, 9 Incheon 자치구; to 25 Aug 2027) needs prior permission + 2-yr residence duty (MOLIT, 2026-10-21 verified — see `countries/kr/playbook.md`) | 5–10% | Acquisition + property taxes | ~3.5% | KRW free-float |
@@ -642,10 +642,10 @@ Source: [Law Society of Hong Kong directory](https://www.hklawsoc.org.hk/) (~12,
 
 ### Hong Kong's distinctive position
 
-- **Lowest transaction cost of major APAC** (3–6% all-in) post-Feb-2024 abolition — significantly below UK 8–18%, Singapore 60%+ for foreigners, Japan 6–10%
+- **Lowest transaction cost of major APAC** (~1–5% all-in for HK$4M–HK$50M, computed) post-Feb-2024 abolition — significantly below UK 8–18%, Singapore 60%+ for foreigners, Japan 6–10%
 - **No CGT, no inheritance tax, no GST/VAT** — simpler ongoing tax footprint than UK / EU / JP
 - **Currency stability**: HKD-USD peg removes most FX risk for USD asset holders
-- **Cyclically attractive entry 2024–2026**: 28% peak-to-trough decline Feb 2022–Aug 2025 + transaction-cost reform → entry-price discount + low all-in friction
+- **Cyclically attractive entry 2024–2026**: 28% peak-to-trough decline (HKPPI Sep 2021 → Mar 2025) + transaction-cost reform → entry-price discount + low all-in friction
 - **Counter-balance risks**: post-2020 political environment; Article 23 SNSO; demographic stagnation (population net-flat 2025); ageing high-rise stock + MBIS levy exposure
 
 ### Comparative reference
@@ -755,7 +755,7 @@ Hong Kong has **NO formal "digital nomad visa"** comparable to Portugal D8 / Spa
 - **23 Mar 2024**: Article 23 SNSO effective
 - **2024**: Extension of Government Leases Bill resolves 2047 question
 - **16 Oct 2024**: HKMA LTV expanded
-- **2025 Q4**: HKPPI YoY positive after 42-month decline
+- **Sep 2025**: HKPPI YoY positive after 43 months of year-on-year decline (Feb 2022–Aug 2025)
 
 ### IMF Article IV (latest)
 
@@ -860,7 +860,7 @@ If IRD assesses sale as "trading" rather than capital disposal:
 - **Modifications / improvements**: substantial reno → resale
 - **Stated intent at acquisition**: documented investment-vs-flip intent
 
-→ Profits Tax assessment 15% individual / 16.5% corporate on entire gain. Substantially worse outcome than the no-CGT default. Document genuine investment intent at purchase (lease-out track record, primary residence affidavit).
+→ Profits Tax assessment on the entire gain at 15% unincorporated / 16.5% corporate (7.5% / 8.25% on the first HK$2M of assessable profits under the two-tiered rates, [IRD](https://www.ird.gov.hk/eng/tax/bus_pft.htm)). Substantially worse outcome than the no-CGT default. Document genuine investment intent at purchase (lease-out track record, primary residence affidavit).
 
 ### Liquidity by sub-segment (qualitative, 2026)
 
@@ -883,22 +883,22 @@ If IRD assesses sale as "trading" rather than capital disposal:
 
 | Item | Cost (HKD) |
 |---|---:|
-| Solicitor (residential conveyancing, buyer side) | HK$7,000–HK$15,000 |
-| Solicitor (residential conveyancing, seller side) | HK$5,000–HK$10,000 |
-| Land Registry registration fee | HK$210–HK$1,030 (sliding) |
-| Estate agent commission (each side) | ~1% of price |
+| Solicitor (residential conveyancing, buyer side) | HK$7,000–HK$15,000 (est.; no fixed scale, fees negotiable per CLIC) |
+| Solicitor (residential conveyancing, seller side) | HK$5,000–HK$10,000 (est.; no fixed scale, fees negotiable per CLIC) |
+| Land Registry registration fee | HK$305–HK$605 per instrument; ~HK$1,585 for a typical mortgaged purchase (computed: HK$375 + HK$605 + HK$605; 2026 data, source Land Registry) |
+| Estate agent commission (each side) | ~1% of price (est., market custom; negotiable under EAA Form 3/4) |
 | AVD Stamp Duty (Scale 2) | HK$100–6.5% per band (6.5% only above HK$109,574,470) |
-| Mortgage instrument stamp | HK$5/HK$1,000 (cap ~HK$500) |
-| Pre-purchase building survey | HK$5,000–HK$25,000 |
-| Annual Rates (5% RV, typical 2-bed apt RV HK$300k) | ~HK$15,000/yr |
-| Annual Government Rent (3% RV, same RV) | ~HK$9,000/yr |
-| Management fee (2-bed apt mass private) | HK$2,500–HK$4,500/month |
-| Sinking fund contribution | HK$200–HK$800/month |
-| Fire insurance (HK$5M sum insured) | HK$1,500–HK$7,500/yr |
-| Home contents (700 sqft 2-bed) | HK$700–HK$3,000/yr |
-| Renovation (basic refresh, 2-bed apt) | HK$200,000–HK$500,000 |
-| Renovation (full redo, 2-bed apt) | HK$600,000–HK$1,500,000 |
-| **Total transaction cost (buyer side, residential)** | **~3–6% of price** |
+| Mortgage instrument stamp | no mortgage rate in IRD Stamp Duty Rates Table (IRSD123, 5/2026) — confirm with solicitor |
+| Pre-purchase building survey | HK$5,000–HK$25,000 (est.; no published fee scale) |
+| Annual Rates (5% RV, typical 2-bed apt RV HK$300k est., i.e. open-market rent of HK$300,000 / 12 = HK$25,000/month; upper end of the range — at Q2 2026 average Class B (40–69.9 m²) rents of HK$436/m²/month on HK Island and HK$391 in Kowloon, a 55 m² flat lets for 436 × 55 = HK$23,980 and 391 × 55 = HK$21,505 a month (computed; 2026 data, source [RVD Monthly Supplement](https://www.rvd.gov.hk/doc/en/statistics/full.pdf) Table 1.1); New Territories rents are lower — check the flat's own RV on its rates demand note) | ~HK$15,000/yr (computed: 5% × HK$300,000) |
+| Annual Government Rent (3% RV, same RV; Cap. 515 leases only) | ~HK$9,000/yr (computed: 3% × HK$300,000) |
+| Management fee (2-bed apt mass private) | HK$2,500–HK$4,500/month (est.; no official series — set per building under its deed of mutual covenant, check the flat's latest demand note) |
+| Sinking fund contribution | HK$200–HK$800/month (est.; no official series — set per building, check the owners' corporation accounts) |
+| Fire insurance (HK$5M sum insured) | HK$1,500–HK$7,500/yr (computed: 0.03%–0.15% × HK$5,000,000, 2024 premium range per `--insurance` — rates/figures may have changed since) |
+| Home contents (700 sqft 2-bed) | HK$700–HK$3,000/yr (est.; no official series — insurer quotes vary with cover) |
+| Renovation (basic refresh, 2-bed apt) | HK$200,000–HK$500,000 (est.; no official cost series — get several contractor quotes) |
+| Renovation (full redo, 2-bed apt) | HK$600,000–HK$1,500,000 (est.; no official cost series — get several contractor quotes) |
+| **Total transaction cost (buyer side, residential)** | **~1.3% (HK$4M) to ~5.3% (HK$50M) of price** (computed: AVD + ~1% agent est. + ~HK$10,000 solicitor est. + HK$1,585 Land Registry; HK$4M: (100 + 40,000 + 10,000 + 1,585) / 4,000,000 = 1.3%; HK$6M: (135,000 + 60,000 + 10,000 + 1,585) / 6,000,000 = 3.4%; HK$50M: (2,125,000 + 500,000 + 10,000 + 1,585) / 50,000,000 = 5.3%) |
 
 ## Active fiscal incentives (2025–26)
 
@@ -924,7 +924,7 @@ If IRD assesses sale as "trading" rather than capital disposal:
 ## Caveats unique to HK
 
 - **All land is leasehold from Government** — no freehold; 2047 question resolved 2024 by [Extension of Government Leases Bill](https://www.devb.gov.hk/en/legco_matters/replies_to_legco_questions/index_id_9304.html) (auto 50-yr extension) but verify exact lease conditions of target lot via Lands Department lease search
-- **Saleable area (實用面積) post-2013 mandatory** — pre-2013 listings may quote gross area inflating space 15–30%; always confirm 實用面積
+- **Saleable area (實用面積) post-2013 mandatory** — pre-2013 listings may quote gross area, est. 18–43% above saleable (efficiency ratio 70–85%); always confirm 實用面積
 - **Cap. 349 short-let prohibition < 28 consecutive days** — kills standard Airbnb-style short-let model; pivot to monthly+ serviced apartment
 - **No CGT, no estate duty, no GST/VAT** — HK is structurally low-tax compared to UK/EU/JP; trading-recharacterization the main downside
 - **Stamp duty Scale 2 only since 28 Feb 2024** — historical BSD/SSD/NRSD analyses are obsolete; verify current state in any 2024+ analysis
@@ -1013,6 +1013,15 @@ If IRD assesses sale as "trading" rather than capital disposal:
 
 **Notes**: Locked-in via primary government sources: stamp-duty regime (IRD + 28 Feb 2024 government press release), HKMA LTV (Oct 2024 circular), Rates + Government Rent (RVD + Cap. 116 / Cap. 515), CIES rules (newcies.gov.hk), TTPS thresholds (ImmD), property crime (HKPF + Security Bureau), HKO climate projections, RVD HKPPI quarterly trend, Cap. 349 STR prohibition, Land Registry / IRIS fee schedule. **Re-verify each annual February budget speech** for Rates concession, any AVD adjustment, any CIES tweak, MIP threshold; **2047 lease question** materially resolved by 2024 Extension of Government Leases Bill (auto 50-yr, no premium) but individual lots' lease conditions vary — confirm via Lands Department lease search per parcel. **Watch list 2026**: the newborn-family stamp-duty concession bill (announced 16 Sep 2026, none gazetted as at 21 Oct 2026 — see Active fiscal incentives); any reintroduction of CGT (recurring budget topic; ruled out Feb 2025 but cyclical revisit); HKMA LTV further easing/tightening with property-cycle turn; SNSO downstream effects on cross-border buyer KYC; first-hand sales pipeline 2026–2030 (RVD HKPR2026 forecasts ~107k units) absorption test.
 
+### Per-section verification (overrides playbook-level date)
+
+| Section | Last verified | Verifier | Notes |
+|---|---|---|---|
+| `--tax` | 2026-12-01 | 2026-12-01 maintenance run | Rates bands, the Property Tax rate and every AVD band were confirmed against the RVD, GovHK and IRD pages as of 1 Dec 2026. The Government Rent scope, the Land Registry fees, the profits-tax rates and the SSD holding period were corrected from the RVD, Land Registry and IRD pages. The mortgage stamp-duty rate was removed because the IRD rate table lists none, and the solicitor, agent and survey figures are now marked as estimates. |
+| `--rental` | 2026-12-01 | 2026-12-01 maintenance run | Yields now use RVD's official yields by flat size (Jul–Sep 2026, provisional, 2.3–3.5%) and GlobalPropertyGuide's 3.46% listing average; district rows are labelled estimates. Tenancy-law history (LegCo reply, RVD Part IVA), Property Tax rules (GovHK) and Cap. 349 licensing and penalties (government press releases) were checked against their sources. |
+| `--risks` | 2026-12-01 | 2026-12-01 maintenance run | The Black Rainstorm threshold, the September 2023 hourly record (158.1 mm at the HKO Headquarters) and the Wong Tai Sin MTR flooding were checked against HKO, and DSD now publishes a flood-prone areas list in place of its blackspots list. The extreme-rainfall projection now uses HKO's annual-maximum-daily-rainfall figures, the sales-brochure row follows the SRPA guidelines, and the CAP2050 targets are confirmed on the CNSD site. |
+| Cost benchmarks (HK 2026) | 2026-12-01 | 2026-12-01 maintenance run | Land Registry fees and the buyer-side total were recomputed from the Land Registry fee schedule and the IRD AVD table: about 1.3% of price at HK$4M rising to 5.3% at HK$50M. Running costs and service fees that have no official series are marked as estimates. |
+
 ## Extension TODOs (deepen on first real run)
 
 - [ ] Per-district HKPPI sub-index extraction tooling (RVD publishes by Class A–E saleable-area band)
@@ -1025,3 +1034,7 @@ If IRD assesses sale as "trading" rather than capital disposal:
 - [ ] CCFISD coastal-flood inundation polygon for sub-5m elevation flag automation
 - [ ] HOS resale-restriction lookup automation (Form A vs Form B status)
 - [ ] NT village house (丁屋) Small House Policy carve-out detector
+
+## Update history
+
+- **2026-12-01** — Maintenance run: closed `--tax`, `--rental`, `--risks`, Cost benchmarks (HK 2026); still open `--price`, `--work=<profession>`, `--mains`.
