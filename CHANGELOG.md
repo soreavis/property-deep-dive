@@ -80,6 +80,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(maintenance): 79 of 93 queued requests settled, 93 edits ([#633](https://github.com/soreavis/property-deep-dive/pull/633)) — by @soreavis
 
+- fix(provenance): hold a quote unless it stands on the page as one run ([#634](https://github.com/soreavis/property-deep-dive/pull/634)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
