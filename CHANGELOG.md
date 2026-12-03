@@ -84,6 +84,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(ci): drop the ratchet's shallow fetch of the base branch ([#635](https://github.com/soreavis/property-deep-dive/pull/635)) — by @soreavis
 
+- fix(regwatch): no outcome yet for Budapest XIII's short-let decree ([#636](https://github.com/soreavis/property-deep-dive/pull/636)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
