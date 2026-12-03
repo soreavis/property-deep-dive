@@ -86,6 +86,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): no outcome yet for Budapest XIII's short-let decree ([#636](https://github.com/soreavis/property-deep-dive/pull/636)) — by @soreavis
 
+- fix(provenance): ask for one unbroken quote and pin three gate rules ([#637](https://github.com/soreavis/property-deep-dive/pull/637)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
