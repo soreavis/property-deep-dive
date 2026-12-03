@@ -134,7 +134,7 @@ jobs:
           # workflow_dispatch — `os.environ.get(..., 'main')` returns '' in
           # that case, so guard with `or 'main'`.
           base_ref = os.environ.get('GITHUB_BASE_REF') or 'main'
-          subprocess.run(['git', 'fetch', '--depth=1', 'origin', base_ref], check=False)
+          # origin/<base> comes from the checkout step's fetch-depth: 0.
           base_sha = subprocess.run(
               ['git', 'rev-parse', f'origin/{base_ref}'],
               capture_output=True, text=True, check=True,
