@@ -154,6 +154,9 @@ class Quotes(unittest.TestCase):
         self.assertFalse(self.held("Iznosi Dva i po", self.SR))
         self.assertFalse(self.held("third quarter of 2026 up 4.2 %", self.EN.replace(" of 2026,", " of\n2026 ,")))
         self.assertFalse(self.held("Total | 7.7% | 18% of wages", "Total 7.7% 18% of wages"))  # agents quote table rows with |
+        for p in ".,/~-":  # punctuation after a number is no part of it
+            self.assertFalse(self.held("third quarter of 2026", self.EN.replace(" of 2026,", f" of 2026{p}")), p)
+            self.assertFalse(self.held(f"third quarter of 2026{p}", self.EN.replace(" of 2026, ", f" of 2026{p}\n")), p)
 
     def test_a_quote_stopping_at_an_accent_is_held(self):
         # NFC keeps foncière one word; decomposed, its accent would split it and "foncie" would pass.
@@ -213,6 +216,8 @@ class Quotes(unittest.TestCase):
             self.assertFalse(self.held(quote, text), quote)
         self.assertTrue(self.held("ภาษีธุรกิจเฉพาะในอัตราร้อยละ 3.5 ของรายรับ", th))
         self.assertTrue(self.held("ภาษีธุรกิจในอัตราร้อยละ 3.3 ของรายรับ", th))  # เฉพาะ (specific) dropped
+        for p in "၌၍၎၏":  # particles (at, and, it, of), not punctuation: a dropped one is held
+            self.assertTrue(self.held("ရန်ကုန်မြို့ နေထိုင်သော", f"ရန်ကုန်မြို့{p} နေထိုင်သော နိုင်ငံခြားသားများ"), p)
         self.assertTrue(self.held("ရန်ကုန်မြို့၏ နေထိုင်သော", "ရန်ကုန်မြို့၌ နေထိုင်သော နိုင်ငံခြားသားများ"))  # ၏ (of) for ၌ (at)
 
     def test_a_changed_digit_is_held_wherever_it_sits(self):
@@ -246,6 +251,7 @@ class Quotes(unittest.TestCase):
                 self.assertFalse(self.held(quote, f"全 国 {sign} 0.4 0.3 1.0"), quote)
             self.assertTrue(self.held("全国 0.4 0.3", f"全 国 {sign} 0.4 0.3 1.0"), sign)
         self.assertTrue(self.held("全国 0.4 0.3", "全 国 ▲\u30000.4 0.3 1.0"))  # an ideographic space joins too
+        self.assertTrue(self.held("全国 0.4 0.3", "全 国 ▲\t\u2009   0.4 0.3 1.0"))  # so does a run of tabs and other spaces
         for dash in "\u2013\uff0d":  # a spaced dash or hyphen-minus is no sign
             self.assertFalse(self.held("€85,000.00 - 5% from", f"to €85,000.00 {dash} 5% from €85,000.01"), dash)
         self.assertFalse(self.held("2024 1.5 0.3", "2023 1.2 \u2212\n2024 1.5 0.3"))  # a nil cell ends the row above
