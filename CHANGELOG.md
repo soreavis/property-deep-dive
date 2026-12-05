@@ -88,6 +88,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(provenance): ask for one unbroken quote and pin three gate rules ([#637](https://github.com/soreavis/property-deep-dive/pull/637)) — by @soreavis
 
+- fix(regwatch): BiH's clearance deadline extended, Kazakhstan's rate held ([#638](https://github.com/soreavis/property-deep-dive/pull/638)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
