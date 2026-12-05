@@ -246,7 +246,7 @@ Basic personal allowances differ significantly across entities — FBiH **3,600 
 
 - **Legacy from Yugoslav Wars 1992-1995**
 - **Republika Srpska + Federation** rural areas affected — suspected hazardous area **774.69 km²** (FBiH 624.51 km², RS 150.18 km²) *(January 2026 data, source BHMAC — Plan deminiranja u BiH za 2026. godinu, prijedlog)*, down from 822.87 km² in January 2025; an estimated **170,062 mines** remaining and 1,398 affected communities in 118 municipalities *(January 2025 data, source BHMAC — Minska situacija — rates/figures may have changed since)*
-- BiH will not meet its March 2027 Ottawa-Convention clearance deadline; BHMAC's 2026 plan states a new extension request will be filed in 2026 — treat contamination as long-term
+- BiH's Ottawa-Convention clearance deadline was extended from 1 Mar 2027 to 1 Mar 2032: the 23rd Meeting of the States Parties (Geneva, 30 Nov–4 Dec 2026) granted the extension request BiH filed in 2026 *(2026-12-05 verified, 23MSP draft decision and draft final report + BHMAC 4 Dec 2026)* — treat contamination as long-term
 - **BHMAC check mandatory (due-diligence step)** for rural/peri-urban properties: BHMAC sends mine-situation records to municipalities, so ask the općina/opština **Služba za civilnu zaštitu** (demining coordinator); BHMAC's mobile app shows the distance to the nearest suspected area *(2026-10-23 verified, BHMAC Pitanja i odgovori)*
 - Insurance + mortgage may require demining certificate *(unconfirmed — no lender or insurer rule located)*
 
