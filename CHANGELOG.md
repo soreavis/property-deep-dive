@@ -93,6 +93,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): BiH's clearance deadline extended, Kazakhstan's rate held ([#638](https://github.com/soreavis/property-deep-dive/pull/638)) — by @soreavis
 
+- docs(changelog): restore the #626 entry ([#698](https://github.com/soreavis/property-deep-dive/pull/698)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
