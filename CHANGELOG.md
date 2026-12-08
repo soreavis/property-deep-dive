@@ -66,6 +66,30 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 - **Tier-B refresh of BS CN CV HK HU IL JP KH KR MU NZ SG TW UZ: 1,069 refuted changes; no playbook re-dated.** All 14 were past the 180-day cadence. Hungary's 5 % VAT on new homes no longer ends on 31 Dec 2026 (Act LXXX of 2026 § 122), the Bank of Korea raised its base rate to 3.25 % on 26 Nov 2026, and an individual letting a home in mainland China pays 10 % IIT and 4 % house property tax on the rent, not 20 % and 12 %. Each playbook keeps its date: at least one fast section stays open in each.
 - **Tier-B follow-ups: China's luxury management fees, Cambodia's market sources, Hungary's flood record.** CN's luxury band is now est. ¥8–20 /m² a month, with named top projects at ¥28–37.94. KH: Knight Frank's report is half-yearly with no price per district, CBRE Cambodia has been APS Cambodia since January 2026, and the National Bank of Cambodia publishes a price index. HU: Szolnok's 2000 flood peak was 19 Apr 2000 (KÖTIVIZIG). Plus 14 single-line fixes (HK stamp-duty scales, KR buyer costs, SG commission), and 69 site-access notes in 27 playbooks no longer say how a page was fetched.
 
+### Changed
+
+- fix(playbooks): Tier-B refresh of 14 playbooks, 1,069 refuted changes; none re-dated ([#627](https://github.com/soreavis/property-deep-dive/pull/627)) — by @soreavis
+
+- fix(ci): let the monthly maintenance plan finish ([#629](https://github.com/soreavis/property-deep-dive/pull/629)) — by @soreavis
+
+- fix(playbooks): settle the follow-ups left by the Tier-B refresh ([#630](https://github.com/soreavis/property-deep-dive/pull/630)) — by @soreavis
+
+- fix(regwatch): Korea's tax bills passed and Ireland's register opened ([#631](https://github.com/soreavis/property-deep-dive/pull/631)) — by @soreavis
+
+- fix(source-audit): Kazakhstan's patent regime ended, and other fixes ([#632](https://github.com/soreavis/property-deep-dive/pull/632)) — by @soreavis
+
+- fix(maintenance): 79 of 93 queued requests settled, 93 edits ([#633](https://github.com/soreavis/property-deep-dive/pull/633)) — by @soreavis
+
+- fix(provenance): hold a quote unless it stands on the page as one run ([#634](https://github.com/soreavis/property-deep-dive/pull/634)) — by @soreavis
+
+- fix(ci): drop the ratchet's shallow fetch of the base branch ([#635](https://github.com/soreavis/property-deep-dive/pull/635)) — by @soreavis
+
+- fix(regwatch): no outcome yet for Budapest XIII's short-let decree ([#636](https://github.com/soreavis/property-deep-dive/pull/636)) — by @soreavis
+
+- fix(provenance): ask for one unbroken quote and pin three gate rules ([#637](https://github.com/soreavis/property-deep-dive/pull/637)) — by @soreavis
+
+- fix(regwatch): BiH's clearance deadline extended, Kazakhstan's rate held ([#638](https://github.com/soreavis/property-deep-dive/pull/638)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
