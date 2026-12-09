@@ -168,7 +168,7 @@ MX free float (Banxico), deep market. BR free float with **IOF tax** on incoming
 
 | ISO | Currency | Peg/regime | FX vol 2024–26 | Capital controls | Hedging | Reforms / notes |
 |---|---|---|---|---|---|---|
-| **US** | USD | floating, Federal Reserve — **global reserve currency** | low (vs DXY basket) | **none** (FinCEN AML/BSA reporting only; FBAR for US persons' foreign accounts ≥ USD 10k); **OFAC sanctions** are the binding constraint, not capital controls | deepest in the world | Fed funds target **range 3.75–4.00%** after a 25 bp hike on 16 Sep 2026 (FOMC statement, federalreserve.gov) — verify after the 27-28 Oct 2026 FOMC; FATCA + CRS-equivalent reporting for non-resident buyers via FIRPTA withholding (15% of gross sale price) on disposition (IRS Form 8288) |
+| **US** | USD | floating, Federal Reserve — **global reserve currency** | low (vs DXY basket) | **none** (FinCEN AML/BSA reporting only; FBAR for US persons' foreign accounts ≥ USD 10k); **OFAC sanctions** are the binding constraint, not capital controls | deepest in the world | Fed funds target **range 4.00–4.25%** after 25 bp hikes on 16 Sep and 9 Dec 2026 (FOMC statement, federalreserve.gov) — verify after the 26-27 Jan 2027 FOMC; FATCA + CRS-equivalent reporting for non-resident buyers via FIRPTA withholding (15% of gross sale price) on disposition (IRS Form 8288) |
 | **CA** | CAD | floating, Bank of Canada | moderate | none | deep | Commodity (oil) sensitivity |
 | **AU** | AUD | floating, RBA | moderate | none | deep | China + commodity sensitivity |
 | **NZ** | NZD | floating, RBNZ | moderate | none | deep | Trade-weighted basket of 17 partners |
