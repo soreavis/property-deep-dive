@@ -95,6 +95,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - docs(changelog): restore the #626 entry ([#698](https://github.com/soreavis/property-deep-dive/pull/698)) — by @soreavis
 
+- fix(regwatch): Slovenia's ZIURS rejected, Croatia's new act published ([#701](https://github.com/soreavis/property-deep-dive/pull/701)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
