@@ -162,7 +162,7 @@ These are computed from the per-country playbooks and refreshed on `--update`. T
 8. CH (Lex Koller cantonal permit)
 9. DK (non-EU + 5y residence requirement)
 10. AE (foreign ownership restricted to designated freehold zones)
-11. EG (max 2 properties × 4,000 m² total; Sinai/Suez excluded)
+11. EG (max 2 properties, 4,000 m² each; Sinai usufruct only)
 12. SG (foreign Restricted Residential Property Act — foreigners barred from landed homes; condo-style strata only without SLA approval; ABSD 60% non-resident)
 13. HK (open; BSD / SSD / NRSD abolished 28 Feb 2024 — every buyer pays the same AVD Scale 2, top band 6.5% above HK$109,574,470 for residential instruments executed on or after 26 Feb 2026 — IRD AVD FAQ)
 14. MO (open but post-2007 Investment Residence suspended — no residence pathway via property; foreign buyer pool thin)
@@ -233,7 +233,7 @@ These are computed from the per-country playbooks and refreshed on `--update`. T
 6. GE (income-gated annual tax — 1% only above GEL 40k household income threshold)
 7. IE (LPT modest, 0.0906% base rate)
 8. LT (NTM from 2026: main dwelling exempt up to a municipal threshold of at least €450k / other non-commercial property 0% up to €50k total value, then 0.2–1% marginal bands — 2026 data, source VMI)
-9. DO (1% IPI only on portion above DOP 9.86M, ~USD 165k)
+9. DO (1% IPI only on portion above [DOP 10.70M](https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/impuestoPatrimonioInmobiliario.aspx) (2026), ~USD 182k)
 10. MC (no annual property tax for owner-occupiers; small registration fees only)
 11. MO (no annual property tax for residential; rental income subject to Property Tax 6-10% on rental net only)
 12. SG (Property Tax 0-32% progressive on Annual Value, owner-occupied 0-23% — modest effective % vs price for owner-occupiers; non-residential and investment higher)
@@ -345,8 +345,8 @@ These are computed from the per-country playbooks and refreshed on `--update`. T
 
 ### Cleanest 2026 tax reforms (helpful for buyers)
 1. CY (Comprehensive Tax Reform 1 Jan 2026 — CGT exemptions raised, SDC abolished)
-2. LU (Bëllegen Akt €40k credit per person made permanent; raise to €45k for deeds from 16 Jul 2026 pending in bill n°8806, not voted as of 21 Oct 2026)
-3. MT (UCA / vacant 0% on first €750k Jan 2025–Dec 2026)
+2. LU (Bëllegen Akt permanent credit per person, €45k for deeds from 16 Jul 2026, €40k before)
+3. MT (UCA / vacant 0% on first €750k for transfers to 31 Dec 2027)
 4. PT (IFICI replaced NHR — narrower but operational)
 5. LT (NTM 2026 progressive on non-main with main-dwelling threshold ≥€450k)
 
@@ -354,7 +354,7 @@ These are computed from the per-country playbooks and refreshed on `--update`. T
 1. RO (VAT 19→21% Aug 2025; local property tax baseline +79% Jan 2026)
 2. NL (Box 3 forfait 6% 2026)
 3. UK (SDLT thresholds reverted 1 Apr 2025)
-4. CH (Eigenmietwert abolition 2028 — net depending on profile)
+4. CH (Eigenmietwert abolition 2029 — net depending on profile)
 
 ## Cross-cutting red-flag flags
 
@@ -380,7 +380,7 @@ When comparing, surface country-level structural flags:
 - 🚩 TR: reciprocity list — buyer's nationality determines eligibility (some nationalities barred)
 - 🚩 AE: foreign ownership only in designated freehold zones (Dubai/Abu Dhabi-specific lists); leaseholds elsewhere
 - 🚩 AE: no annual property tax but 5% Dubai housing fee on rental value via DEWA bills
-- 🚩 EG: Sinai + Suez Canal zones excluded for foreigners; max 2 properties × 4,000 m² total nationally
+- 🚩 EG: Sinai usufruct only for foreigners; Suez Canal zone limit not verified to a primary source — 2026-12-22; max 2 properties nationally, 4,000 m² each
 - 🚩 EG: Form 4 (or successor regulation) — currency-repatriation evidence at time of sale, retain bank import certificate
 - 🚩 MA: only `titré` (registered) properties safely transferable to foreigners; `melkia`/`habous` titles risk-prone; agricultural land barred without permit
 - 🚩 ZA: 50% LTV typical cap for non-resident mortgage; SARB approval may be required for capital introduction
@@ -760,7 +760,7 @@ These illustrate how the matrix is used. Numbers are from individual playbooks a
 
 | Metric | TN | MA | EG |
 |---|---|---|---|
-| Foreign-buyer access | Open via Investor Residence Permit ≥TND 1M; Office des Changes documentation | Only `titré` (registered) properties safely transferable to foreigners; agricultural barred | Max 2 properties × 4,000 m² total; Sinai/Suez excluded |
+| Foreign-buyer access | Open via Investor Residence Permit ≥TND 1M; Office des Changes documentation | Only `titré` (registered) properties safely transferable to foreigners; agricultural barred | Max 2 properties, 4,000 m² each; Sinai usufruct only |
 | Total acquisition cost | ~10-15% (5% droits + 1% conservation foncière + agent) | ~5-8% (cleaner stack) | ~5-7% formal but most properties unregistered |
 | Pension tax | Worldwide resident progressive 0-35%; **80% abatement on foreign pension transferred permanently in TND** (Art. 36 Code IRPP — verify) | Foreign pensions: **80% abatement if transferred permanently in DH** (Art. 76 CGI) | Foreign-source pension generally not taxed by EG (territorial application varies) |
 | Visa pathway | Investor Residence Permit ≥TND 1M (~USD 320k); **Tunisia Investor Visa drafted 2024 NOT gazetted** | Carte de Séjour (long-stay) standard residence permit | **PM Decree 3099/2019** USD 250k non-refundable Treasury contribution — outcome unreconciled (GAFI: citizenship / US State Dept 2025 ICS: permanent residency) |
@@ -774,7 +774,7 @@ These illustrate how the matrix is used. Numbers are from individual playbooks a
 
 🥇 **MA** for cleanest acquisition stack + 80% abatement on foreign pension + established FR/UK/DE retiree communities (Marrakech / Essaouira / Tangier / Agadir); accept agricultural-land bar + `titré`-only-safely-transferable rule
 🥈 **TN** for **medical-tourism healthcare quality + French-system standards** + 80% abatement on foreign pension under Art. 36 Code IRPP (verify); accept IMF EFF Mar 2024 suspension overhang + post-2021 constitutional revision political-economy risk
-🥉 **EG** only with **Form 4 documented at purchase** for clean USD repatriation — without it, EGP-only exit during devaluation = catastrophic; **Sinai/Suez excluded** for foreigners; max 2 properties × 4,000 m² total
+🥉 **EG** only with **Form 4 documented at purchase** for clean USD repatriation — without it, EGP-only exit during devaluation = catastrophic; **Sinai usufruct only** for foreigners; max 2 properties, 4,000 m² each
 
 **Confidence**: MEDIUM — TN Code IRPP Art. 36 80% abatement structure parallels MA Art. 76 CGI but verify with Direction Générale des Impôts; TN IMF EFF Mar 2024 suspension is structural FX overhang; MA Art. 76 CGI verified; EG Decree-3099/2019 thresholds unreconciled between GAFI form and US State Dept 2025 ICS but Form 4 + currency-control risks remain material.
 

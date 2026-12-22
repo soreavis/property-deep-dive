@@ -14,9 +14,9 @@ ISO2: `sm`. Status: ✅ Fully populated (researched 2026-05).
 - **Cadastre**: **Ufficio Tecnico del Catasto e Cartografia (UTCC)** within Dipartimento Territorio e Ambiente — `https://www.gov.sm/pub1/GovSM/Dipartimenti/Dipartimento-Territorio-e-Ambiente/Ufficio-Tecnico-del-Catasto-e-Cartografia.html`. Public counter (Sportello Visure) at Via Piana 42, 47890 San Marino
 - **Land registry**: **Ufficio del Registro e Conservatoria** within Segreteria di Stato per le Finanze e il Bilancio — `https://gov.sm/pub2/GovSM/Dipartimenti/Dipartimento-Economia-e-Finanze/Ufficio-del-Registro-e-Conservatoria.html`
 - **Identifier**: Foglio + Mappale (sheet + parcel) per Castello — Italian-pattern but separate UTCC register
-- **Key documents**: *atto pubblico di compravendita* (notarial deed), *visura catastale* (UTCC extract), *certificato del Registro* (Conservatoria extract), *certificato penale generale* (clean criminal record — required for foreign buyers under Legge 173/2018)
+- **Key documents**: *atto pubblico di compravendita* (notarial deed), *visura catastale* (UTCC extract), *certificato del Registro* (Conservatoria extract), *certificato penale generale* (clean criminal record — required for foreign buyers on deeds signed by 31 Dec 2026, [Art. 24 Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf); that article is repealed from 1 Jan 2027, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
 - **EU/Schengen status (CRITICAL)**: **EU customs union** since 1991 (extended to agricultural goods 2002 — Decisione 2/2002 Comitato di Cooperazione); **NOT in Schengen** — but de facto open border with Italy because the entire perimeter is Italian Schengen territory and there are no internal customs/immigration controls. Not Schengen association: the Council's 30 May 2024 mandate (Decision (EU) 2024/1733) is for an **EU–San Marino Agreement on several aspects in the field of border management** — legal basis for the check-free border with Italy, Schengen-wide 90/180-day travel for holders of San Marino residence permits (EES/ETIAS exempt), an Italian security check before any third-country permit, police cooperation; San Marino takes on no EU visa policy. Negotiations concluded 26 Jan 2026, initialled 21 Apr 2026; Commission proposed signature and provisional application 7 Sep 2026 (COM(2026) 442); not signed or applied as of 2026-10-28 — residence-permit conditions under `--visa`. **EU Association Agreement** (EU/Andorra/SM): negotiations concluded Dec 2023; Council of the EU authorised signature and provisional application 16 Jul 2026; signed 19 Oct 2026 in Brussels (Commission IP/26/2182); not in force and not provisionally applied — the Council requests European Parliament consent before conclusion, member states ratify (mixed agreement), and provisional application waits for San Marino's and Andorra's ratification procedures (verify at `https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2182` + `https://andorraue.ad/ca/acord-d-associacio`; the esteri.sm Accordo page `https://www.esteri.sm/pub2/EsteriSM/en/UE/Accordo.html` did not record the signature when checked 2026-10-23)
-- **Foreign-buyer regime (CRITICAL)**: residential acquisition by non-citizens governed by **Legge 24 dicembre 2018 n.173** + **Decreto Delegato 105/2019** + confirming **Legge 3 ottobre 2019 n.154**. Pre-2018 regime required prior authorisation of the *Consiglio dei XII* (parliamentary commission); the 2018 reform abolished the prior-authorisation requirement and replaced it with notary-verified eligibility checks + a **2-property cap per foreign individual**. See Foreign-buyer rules section below
+- **Foreign-buyer regime (CRITICAL)**: **from 1 Jan 2027 a foreign buyer needs prior authorisation of the *Consiglio dei XII* again**: the 2027 budget law repeals Art. 51 Legge 173/2018 and Arts 22–27 Legge 154/2019, which stay in force only for deeds signed by 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); final vote 22 Dec 2026 per [San Marino RTV](https://www.sanmarinortv.sm/news/politica-c2/approvato-il-bilancio-2027-e-l-ordine-del-giorno-di-maggioranza-a300151), secondary; not verified to a primary source — 2026-12-22; promulgated text not seen). For deeds signed by 31 Dec 2026: residential acquisition by non-citizens governed by **Legge 24 dicembre 2018 n.173** + **Legge 3 ottobre 2019 n.154** Arts 22–27 ([text](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf)). Pre-2018 regime required prior authorisation of the *Consiglio dei XII* (parliamentary commission); the 2018 reform abolished the prior-authorisation requirement and replaced it with notary-verified eligibility checks + a **2-property cap per foreign individual**. See Foreign-buyer rules section below
 
 ## Section: `--price`
 
@@ -111,7 +111,7 @@ San Marino's transaction-tax stack on residential resale to a **private buyer (n
 
 - **Imposta di Registro** (registration tax): **5% ordinary** proportional rate on onerous transfers of immovables; **€70 fixed nominal** for qualifying **prima casa** purchase (surface ≤200 m², buyer holds no other residential property); **3%** for **permute** (exchanges) between contiguous rural parcels. Verify deal-specific application at Ufficio del Registro (`https://www.finanze.sm/`) and via *notaio*. (2026-05-27 verified, source Emme Property notarial summary.)
 - **Imposta Ipotecaria + Catastale** (mortgage + cadastre transfer tax): minor, typically **~0.5–1.5%** combined
-- **Tassa di Concessione Governativa** (foreign-buyer fee): **€1,000 fixed administrative fee** under **Article 51 Legge 173/2018** — *NOT* an ad-valorem component. The non-resident buyer separately pays the ordinary Imposta di Registro (5%) without prima-casa benefits. (2026-05-27 verified, source Toccaceli Bronzetti studio on Article 51 Legge 173/2018.)
+- **Tassa di Concessione Governativa** (foreign-buyer fee): **€1,000 fixed administrative fee** under **Article 51 Legge 173/2018** and [Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), both repealed for deeds after 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); the authorisation that returns has a €200 application fee per operation of up to 5 units in one building, [Ordinanza 2/2026, Annex E 5.1](https://www.gov.sm/pub2/GovSM/dam/jcr:1137963e-7940-4bb3-bb6e-e5a61f6ddce3/Ordinanza%20CdS-2-2026.pdf)) — *NOT* an ad-valorem component. The non-resident buyer separately pays the ordinary Imposta di Registro (5%) without prima-casa benefits. (2026-05-27 verified, source Toccaceli Bronzetti studio on Article 51 Legge 173/2018.)
 - **Notary fee**: regulated; typically **1–2% of price** all-in for standard residential — Sammarinese notarial profession is small (handful of practising *notai*); arancel similar to Italian notarial scale
 - **Estate agent commission** (where engaged): typically **3% buyer + 3% seller** practice; verify per *mandato*
 
@@ -168,19 +168,19 @@ Foundational law: **Legge 16 dicembre 2013 n.166** as amended (most recent mater
 - **Tourist-accommodation regulation** under Sammarinese *Legge sul turismo* + Decreto Delegato attuativi via **Segreteria di Stato per il Turismo** (`https://www.turismo.sm/`) — *strutture ricettive extralberghiere* (B&B, affittacamere, case e appartamenti vacanze) require communication / autorizzazione
 - **Airbnb / short-term private letting**: small market; cross-border ITA rules (Rimini-province *codice CIR*) DO NOT apply but operators serving cross-border tourist flow follow ITA-side practice. Verify SM-specific licensing with Ufficio del Turismo before assuming legal short-let
 - **Tassa di soggiorno** (tourist tax per overnight): small per-night levy where applicable — verify at `https://www.turismo.sm/`
-- **Constraint reality**: the foreign-buyer 2-property cap (Legge 173/2018) + 2-property maximum makes large-portfolio short-let strategies effectively closed to non-residents
+- **Constraint reality**: prior Consiglio dei XII authorisation for every foreign purchase from 1 Jan 2027 (2-property cap without authorisation for deeds up to 31 Dec 2026; [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) makes large-portfolio short-let strategies effectively closed to non-residents
 
 ### Tax treatment
 
 - Rental income → IGR (residents progressive 9–35%); non-residents on SM-source rental — verify rate band + DTA coordination with home country
 - **No cedolare-secca-equivalent flat regime** comparable to Italy's 21%/26% — full progressive IGR applies
 - Deductibles: maintenance, mortgage interest, agency fees — per IGR rules; ISI cannot be deducted from income (DD 44/2018 as ratified by DD 71/2018, art. 8(2) — `https://www.consigliograndeegenerale.sm/on-line/home/documento17101870.html`; circular to DD 8/2020 — `https://gov.sm/pub2/GovSM/dam/jcr:99fdb91e-ec67-410f-9776-714ec1587e9b/24118571CIRCOLAREPATRIMO.pdf`)
-- **Tenant-side relief (Legge 141/2025)**: a fiscally-resident tenant using the dwelling as their *dimora effettiva* claims an IGR *detrazione* of **15% on 50% of the annual canone, up to a €6,000 canone ceiling** — renter relief, not a landlord deduction. (2026-07-02 verified, source HLB San Marino digest of Legge 141/2025.)
+- **Tenant-side relief (Legge 141/2025)**: a fiscally-resident tenant using the dwelling as their *dimora effettiva* claims an IGR *detrazione* of **15% on 50% of the annual canone, up to a €6,000 canone ceiling** (80% instead of 50% if the tenant is under 35) — renter relief, not a landlord deduction. (2026-12-22 verified, source [Legge 141/2025](https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17155359.html).)
 
 ### Yields (est.)
 
 - Long-term gross yield mid-tier apt 2026 ≈ **3–5%** (in line with Italian Adriatic-coast Rimini comparables; thin transaction sample → wide CI)
-- Short-let gross yield (compliant, well-located): higher seasonal peaks (San Marino tourism: ~2M+ visitors/year; concentrated Apr–Oct + Christmas markets); but constrained by 2-property cap + small market
+- Short-let gross yield (compliant, well-located): higher seasonal peaks (San Marino tourism: ~2M+ visitors/year; concentrated Apr–Oct + Christmas markets); but constrained by prior authorisation for foreign buyers (from 1 Jan 2027; 2-property cap before; [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) + small market
 
 ---
 
@@ -264,7 +264,7 @@ Foundational law: **Legge 16 dicembre 2013 n.166** as amended (most recent mater
 | **Certificato di abitabilità / agibilità** | Required for habitation + utility connection | Castello bauamt-equivalent |
 | **APE — Attestato di Prestazione Energetica** | Required at sale — Sammarinese energy-cert regime aligned with EU EPBD via Decreto Delegato implementing Legge ambientale | A–G classification |
 | **Stato dei pagamenti ISI** | Verify no ISI arrears | Ufficio Tributario |
-| **Certificato penale generale** (foreign buyer) | Required pre-deed under Legge 173/2018 + DD 105/2019 | Apostilled from buyer's home jurisdiction |
+| **Certificato penale generale** (foreign buyer) | Required pre-deed under [Art. 24 Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf) for deeds signed by 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)); the application for the Consiglio dei XII authorisation needed from 1 Jan 2027 also takes criminal record certificates (San Marino and last place of residence) and a pending-charges certificate ([document list](https://www.consigliograndeegenerale.sm/on-line/home/organismi-istituzionali-e-commissioni-consiliari/consiglio-dei-xii/competenze.html)) | Apostilled from buyer's home jurisdiction |
 | **Regolamento condominiale + verbali assemblea** (if condo) | Verify community fees + delibere + special levies | Condo administrator |
 
 ### Climate change projections
@@ -401,7 +401,7 @@ MEDIUM — projection envelopes inherit from CMCC / ISPRA Italian models (HIGH f
 - **Rate structure (Q1 2026 indicative)**: variable (Euribor + spread 1.5–2.5%) and fixed available; **BSM "Casa Dolce Casa" fixed rate ~4.50%** for typical residential profile (verify currency at `https://www.bsm.sm/`); mixed-rate products (5/10y fixed then variable) common
 - **State Guarantee (Legge 64/2025 "Emergenza Casa")**: convention signed between San Marino State + Carisp + BSM + other banks → favourable conditions for first-home buyers, max applicable rate **Euribor + 2%** with fixed spread, direct State guarantee on the mortgage — **resident-buyer programme**, NOT applicable to non-resident foreign buyers
 - **Foreign-buyer mortgages**: available but tighter — most banks require:
-  - Proof of foreign-buyer eligibility under Legge 173/2018 (clean criminal record, 2-property cap)
+  - Proof of foreign-buyer eligibility under Legge 173/2018 (clean criminal record, 2-property cap) for deeds up to 31 Dec 2026; Consiglio dei XII authorisation from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
   - Sammarinese bank account opened in advance
   - 50–60% LTV ceiling
   - Income evidence + 2 years' tax returns from home country
@@ -474,7 +474,7 @@ Universal logic per `shared/visa-programs.md`. San Marino-specific:
 
 ### Confidence
 
-HIGH for Legge 94/2017 + 173/2018 + 154/2019 framework (multi-year consolidated); MEDIUM-HIGH for current quantum (€500k property / €600k bond) and annual quota (decreto delegato adjusts) — *verify exact current quantum at* `https://www.esteri.sm/` *+ Decreto Delegato schedule before any application*.
+HIGH for Legge 94/2017 + 173/2018 + 154/2019 framework (multi-year consolidated; the foreign-buyer articles of 173/2018 and 154/2019 are repealed from 1 Jan 2027, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)); MEDIUM-HIGH for current quantum (€500k property / €600k bond) and annual quota (decreto delegato adjusts) — *verify exact current quantum at* `https://www.esteri.sm/` *+ Decreto Delegato schedule before any application*.
 
 ---
 
@@ -522,13 +522,13 @@ MEDIUM — Sammarinese insurance market is small + Italian-distributed; figures 
 | Step | Day | What happens |
 |---|---|---|
 | 1. *Proposta d'acquisto* / *compromesso* | D0 | Buyer pays **deposit ~10%**; preliminary contract drawn |
-| 2. Foreign-buyer eligibility verification (Legge 173/2018) | D7–D30 | Notary collects + verifies clean criminal record + Legge 147/2005 list check |
+| 2. Foreign-buyer eligibility verification (Legge 173/2018) | D7–D30 | Notary collects + verifies clean criminal record + Legge 147/2005 list check (deeds signed by 31 Dec 2026); from 1 Jan 2027 prior Consiglio dei XII authorisation takes its place ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)), with [its own document list and residence as an essential element](https://www.consigliograndeegenerale.sm/on-line/home/organismi-istituzionali-e-commissioni-consiliari/consiglio-dei-xii/competenze.html); its duration not established |
 | 3. Mortgage approval (if applicable) | D14–D45 | Bank valuation + offer letter |
 | 4. UTCC visura + Conservatoria certificato | D30–D50 | Notary requests both pre-deed |
 | 5. *Rogito* (deed signing) at notaio | D45–D75 | Buyer pays balance; notaio withholds Registro + Ipotecaria + Catastale + foreign-buyer concession tax |
 | 6. Trascrizione at Ufficio del Registro | D75–D90 | Notaio files; title perfected |
 
-⚠️ **Foreign-buyer eligibility gating**: under **Legge 173/2018** + DD 105/2019 + Legge 154/2019, the notary must verify:
+⚠️ **Foreign-buyer eligibility gating**: from 1 Jan 2027 a foreign buyer needs prior *Consiglio dei XII* authorisation ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); see Foreign-buyer rules). For deeds signed by 31 Dec 2026, under **Legge 173/2018** + [Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), the notary must verify:
 1. **Clean criminal record (certificato penale generale)** from buyer's home jurisdiction — no convictions ≥2 years for non-cul­pable offences in last 15 years; no association/terrorism-financing convictions
 2. **Property is not on Legge 147/2005 restricted list** (heritage / strategic constraints)
 3. **2-property cap**: foreign individual can hold **max 2 residential units** SM-wide; non-commercial use only
@@ -543,7 +543,7 @@ If any check fails, the deed is **null and void** — the notary's verification 
 | **Notaio fee** | ~1–2% of price (regulated arancel) |
 | **Imposta di Registro** | ~3–6% (verify exact rate at Ufficio del Registro for the deal type) |
 | **Imposta Ipotecaria + Catastale** | ~0.5–1.5% combined |
-| **Tassa di Concessione Governativa** (foreign buyer) | €1,000 fixed admin fee (Art. 51 Legge 173/2018; 2026-05-27 verified) — NOT ad-valorem; verify current quantum at notary |
+| **Tassa di Concessione Governativa** (foreign buyer) | €1,000 fixed admin fee ([Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), repealed for deeds after 31 Dec 2026, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) — NOT ad-valorem; verify current quantum at notary |
 | **Imposta Monofase** (new build first sale by developer) | 17% in lieu of Registro |
 | **Total transaction cost (buyer side, resident, resale)** | **~5–9%** of price |
 | **Total transaction cost (buyer side, non-resident, resale)** | **~6–11%** of price |
@@ -563,7 +563,7 @@ If any check fails, the deed is **null and void** — the notary's verification 
 
 | Country | Foreign-buyer rule | Acquisition cost (typical, resident) | Annual recurring | Yield (mid-tier) | Currency |
 |---|---|---:|---:|---:|---|
-| **🇸🇲 San Marino** | Open post-2018 (Legge 173/2018), 2-property cap, clean record + concession tax | 5–9% (resident) / 6–11% (non-resident) | No annual ISI: extraordinary levy only (2012, 2018; companies 2020) — fixed quota + 10–30% of revalued rendita for dwellings; primary res. deduction, not exemption | 3–5% | EUR (Mon. Agreement 2012) |
+| **🇸🇲 San Marino** | Prior Consiglio dei XII authorisation again from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)); deeds up to 31 Dec 2026: 2-property cap, clean record + concession tax | 5–9% (resident) / 6–11% (non-resident) | No annual ISI: extraordinary levy only (2012, 2018; companies 2020) — fixed quota + 10–30% of revalued rendita for dwellings; primary res. deduction, not exemption | 3–5% | EUR (Mon. Agreement 2012) |
 | **🇮🇹 Italy** (adjacent Rimini province) | Open; *codice fiscale* required | 9–15% | IMU 0.4–1.06% catastral | 3–5% | EUR (Eurozone) |
 | **🇦🇩 Andorra** | Authorisation (Llei 5/2025) + foreign RE investment tax 6% on the first property / 10% beyond (Llei 3/2024 as amended by Llei 2/2026) | 5.5–7% (resident) / 11.5–17% (non-resident, computed) | Parish prop. tax low + Foc i Lloc + community fees | 3.5–5% | EUR (Mon. Agreement 2011) |
 | **🇲🇨 Monaco** | Open but supply-constrained; max-CoL | ~6.25% (4.75% droits + ~1.5% notaire) | minimal recurring; no income tax | 2–3% | EUR (Mon. Agreement 2002) |
@@ -571,8 +571,8 @@ If any check fails, the deed is **null and void** — the notary's verification 
 
 ### San Marino's distinctive position
 
-- **Lowest transaction-tax stack of the European microstate quartet** in resident-buyer terms; non-resident concession tax adds friction but is a flat €1,000 fee rather than Andorra's foreign RE investment tax of 6% on the first property / 10% beyond
-- **Counter-balanced by**: small + thin RE market (low-three-digit annual transactions), 2-property cap for foreign individuals, IGR personal income tax up to 35% (less competitive than Monaco 0% / Andorra 10% top), 30-year naturalisation, no Schengen membership (de facto open ITA border but separate immigration regime)
+- **Lowest transaction-tax stack of the European microstate quartet** in resident-buyer terms; non-resident concession tax adds friction but is a flat €1,000 fee ([Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), deeds signed by 31 Dec 2026; the authorisation needed from 1 Jan 2027, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html), has a €200 application fee, [Ordinanza 2/2026, Annex E 5.1](https://www.gov.sm/pub2/GovSM/dam/jcr:1137963e-7940-4bb3-bb6e-e5a61f6ddce3/Ordinanza%20CdS-2-2026.pdf)) rather than Andorra's foreign RE investment tax of 6% on the first property / 10% beyond
+- **Counter-balanced by**: small + thin RE market (low-three-digit annual transactions), prior authorisation for foreign buyers from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)), IGR personal income tax up to 35% (less competitive than Monaco 0% / Andorra 10% top), 30-year naturalisation, no Schengen membership (de facto open ITA border but separate immigration regime)
 - **Best fit**: tax-residency seekers wanting Italian-speaking environment with materially lower IGR than Italy's IRPEF (43% top); HNW retirees / remote-workers compatible with mountain-Adriatic-hinterland lifestyle; entrepreneurs setting up SM company under Residenza per Motivi Economici (51% + employees + €75k/€150k deposit)
 - **Worse fit**: pure non-resident investment-only buyers seeking >2 properties; CBI/passport-driven investors (no programme); buyers needing Schengen membership for visa-free non-EU travel from a passport
 
@@ -669,7 +669,7 @@ San Marino is a **viable retirement destination** for HNW retirees seeking Itali
 
 - Demand floor 2025–2030: foreign-buyer demand (post-2018 reform absorbed, typical buyer 55–64 yo €400k+ second home) + entrepreneur-route inflows support mid-tier ownership
 - Supply pipeline: limited new-build capacity in built-up Castelli (terrain + heritage protection at Città di San Marino); supply-side rigidity supports prices
-- Ageing risk: pre-1990 stock underperforms as elder owners age out — opportunity for retrofit-savvy resident buyers; foreign-buyer 2-property cap limits speculative aggregation
+- Ageing risk: pre-1990 stock underperforms as elder owners age out — opportunity for retrofit-savvy resident buyers; prior authorisation for foreign buyers (from 1 Jan 2027; 2-property cap before; [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) limits speculative aggregation
 
 ---
 
@@ -714,7 +714,7 @@ San Marino is a **viable retirement destination** for HNW retirees seeking Itali
 
 | Segment | Liquidity | Notes |
 |---|---|---|
-| Mid-tier €250–€500k Borgo Maggiore + Domagnano + Serravalle | 🟡 moderate | Foreign-resident + local family demand; 2-property cap moderates non-resident pool |
+| Mid-tier €250–€500k Borgo Maggiore + Domagnano + Serravalle | 🟡 moderate | Foreign-resident + local family demand; prior authorisation from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) narrows the foreign pool |
 | Premium €500k–€1.5M Città di San Marino + scenic Castelli | 🟠 selective | HNW relocation + Residenza Elettiva inflow |
 | Centro storico UNESCO Città di San Marino | 🟠 thin | <50 transactions/yr est.; restricted alteration rules |
 | Pre-1990 lowland Serravalle stock | 🟡 moderate | Retrofit-cost overhang |
@@ -723,7 +723,7 @@ San Marino is a **viable retirement destination** for HNW retirees seeking Itali
 
 ### Verdict for exit risk
 
-🟡 mid-tier well-located apt (resilient local + foreign-buyer pool); 🟠 premium / centro storico (resilient HNW pool but slow price discovery); 🟠 rural Castelli (thin). The 2-property foreign-buyer cap **structurally moderates speculation** — limits both upside aggregation and downside dump dynamics.
+🟡 mid-tier well-located apt (resilient local + foreign-buyer pool); 🟠 premium / centro storico (resilient HNW pool but slow price discovery); 🟠 rural Castelli (thin). Prior authorisation for foreign buyers (from 1 Jan 2027; 2-property cap before; [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) **structurally moderates speculation** — limits both upside aggregation and downside dump dynamics.
 
 ---
 
@@ -734,7 +734,7 @@ San Marino is a **viable retirement destination** for HNW retirees seeking Itali
 | Notaio fee (regulated arancel) | 1–2% of price |
 | Imposta di Registro (resale) | 3–6% (verify per deal type) |
 | Imposta Ipotecaria + Catastale | 0.5–1.5% combined |
-| Tassa di Concessione Governativa (foreign buyer) | €1,000 fixed (Art. 51 Legge 173/2018) — NOT ad-valorem; verify current |
+| Tassa di Concessione Governativa (foreign buyer) | €1,000 fixed ([Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), repealed for deeds after 31 Dec 2026, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) — NOT ad-valorem; verify current |
 | Imposta Monofase (new-build first sale) | 17% of price (in lieu of Registro) |
 | Estate agent commission (each side, where engaged) | 3% of price |
 | APE certificate | 200–500 |
@@ -760,24 +760,24 @@ San Marino is a **viable retirement destination** for HNW retirees seeking Itali
 
 Pre-2018, all non-citizen acquisitions required **prior authorisation of the Consiglio dei XII** (parliamentary commission) — slow, discretionary, restrictive.
 
-**Legge 24 dicembre 2018 n.173** abolished prior authorisation; replaced with **notary-verified eligibility + automatic right to acquire**. Implementing details in **Decreto Delegato 105/2019** + confirming **Legge 3 ottobre 2019 n.154**.
+**Legge 24 dicembre 2018 n.173** (Art. 51) abolished prior authorisation; replaced with **notary-verified eligibility + automatic right to acquire**. Implementing details in **Legge 3 ottobre 2019 n.154** Arts 22–27 ([text](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf), Art. 21 on the lapse), after Decreto Delegato 105/2019 lapsed on 19 Sep 2019. **This ends on 31 Dec 2026**: the 2027 budget law repeals those articles from 1 Jan 2027 and keeps them only for deeds signed by 31 Dec 2026, so every foreign purchase after that needs prior authorisation of the Consiglio dei XII again ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); final vote 22 Dec 2026 per [San Marino RTV](https://www.sanmarinortv.sm/news/politica-c2/approvato-il-bilancio-2027-e-l-ordine-del-giorno-di-maggioranza-a300151), secondary; not verified to a primary source — 2026-12-22; promulgated text not seen). Preliminary contracts without a deed by that date are not exempt, though the finance secretary said the Consiglio can treat them urgently; a proposal to extend the transition to 30 Apr 2027 failed
 
-### Eligibility framework (current, 2026)
+### Eligibility framework (deeds signed by 31 Dec 2026)
 
 | Buyer | Status |
 |---|---|
 | **Sammarinese citizens** | Free to acquire — no special procedure |
 | **Foreign individuals (any nationality)** | Eligible **IF**: (a) clean criminal record (no convictions ≥2y for non-cul­pable offences in last 15y; no organised-crime / terrorism-financing convictions); (b) property is not on Legge 147/2005 restricted list; (c) max 2 residential units; (d) non-commercial use only |
-| **Sammarinese-law legal persons (companies)** | Eligible — productive / business use; per DD 105/2019 schedule |
+| **Sammarinese-law legal persons (companies)** | Eligible — up to 10 main-function units without authorisation; companies dealing in real estate are outside this route ([Art. 25 Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf)) |
 
 ### Practical implication
 
-- **No quota, no preapproval** under the new regime — replaced by notary-verified checks
-- **2-property cap per foreign individual** is the binding structural constraint for foreign portfolio strategies
-- **Tassa di Concessione Governativa** is the explicit foreign-buyer fee replacing the old authorisation regime
-- **Verification path**: notary collects + verifies all eligibility documents pre-rogito; failure = deed null
+- **No preapproval only for deeds signed by 31 Dec 2026** (notary-verified checks); from 1 Jan 2027 plan for Consiglio dei XII authorisation before the deed ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)); the Consiglio's [own page](https://www.consigliograndeegenerale.sm/on-line/home/organismi-istituzionali-e-commissioni-consiliari/consiglio-dei-xii/competenze.html) names residence as an essential element for obtaining it
+- **2-property cap per foreign individual** applies to deeds signed by 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)); units above it already needed Consiglio dei XII authorisation ([Art. 25(1) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf))
+- **Tassa di Concessione Governativa** (€1,000, [Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf)) is the foreign-buyer fee of the outgoing regime; the authorisation needed from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) has a €200 application fee per operation of up to 5 units in one building ([Ordinanza 2/2026, Annex E 5.1](https://www.gov.sm/pub2/GovSM/dam/jcr:1137963e-7940-4bb3-bb6e-e5a61f6ddce3/Ordinanza%20CdS-2-2026.pdf))
+- **Verification path** (deeds signed by 31 Dec 2026, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)): notary collects + verifies all eligibility documents pre-rogito; failure = deed null
 
-⚠️ **Pre-existing pre-2018 acquisitions** (made under the old Consiglio dei XII regime) were preserved by **Legge 154/2019** (saved-acquisitions clause) — retroactive validity confirmed.
+⚠️ **Acquisitions made under Decreto Delegato 105/2019**, which lapsed on 19 Sep 2019, were preserved by **[Art. 21 Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf)**.
 
 ## Common listing platforms
 
@@ -789,8 +789,8 @@ Pre-2018, all non-citizen acquisitions required **prior authorisation of the Con
 
 ## Caveats unique to SM
 
-- **Foreign-buyer 2-property cap** under Legge 173/2018 — binding structural constraint
-- **Tassa di Concessione Governativa** for non-resident foreign buyers (replaces pre-2018 Consiglio dei XII authorisation)
+- **Prior Consiglio dei XII authorisation for foreign buyers from 1 Jan 2027** — the 2-property cap without authorisation (Legge 173/2018) covers only deeds signed by 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
+- **Tassa di Concessione Governativa** for non-resident foreign buyers on deeds signed by 31 Dec 2026 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
 - **17% Imposta Monofase on new-build first sale** — material uplift on first-hand sales
 - **Currency = EUR by Monetary Agreement (2012; replaced the 2000 agreement; amendments signed 19 Oct 2026, entry into force not established)**, NOT Eurozone member
 - **NOT in Schengen** (open ITA border de facto; the 2024 Council mandate is for a border-management agreement, not Schengen association — proposed for signature 7 Sep 2026, not signed as of 2026-10-28)
@@ -819,7 +819,7 @@ Pre-2018, all non-citizen acquisitions required **prior authorisation of the Con
 |---|---|
 | **UTCC (Ufficio Tecnico del Catasto e Cartografia)** | Cadastral extract, parcel ref, surface, rendita catastale, hazard zoning |
 | **Ufficio del Registro e Conservatoria** | Title verification, certificato Conservatoria, charges + servitù |
-| **Notaio** | Mandatory closing, Registro/Ipotecaria/Catastale withholding, Legge 173/2018 eligibility verification |
+| **Notaio** | Mandatory closing, Registro/Ipotecaria/Catastale withholding, foreign-buyer eligibility verification (Legge 173/2018, deeds signed by 31 Dec 2026, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html)) |
 | **Ufficio Tributario** | IGR/ISI/Monofase guidance, AML source-of-funds |
 | **BCSM (Banca Centrale)** | Banking + AML rules |
 | **Esteri / Servizio Permessi di Soggiorno** | Foreign-buyer eligibility, residency permits, naturalisation |
@@ -862,19 +862,19 @@ Pre-2018, all non-citizen acquisitions required **prior authorisation of the Con
 
 **Status**: ✅ fully populated as of 2026-05-07
 
-**Confidence**: MEDIUM — small market with thin publicly accessible price/transaction data. Primary-source confidence HIGH on legal framework (Legge 173/2018 + DD 105/2019 + Legge 154/2019 foreign-buyer regime; Legge 200/2011 + DD 44/2018 ISI; Legge 166/2013 + Legge 141/2025 IGR; Legge 94/2017 Residenza Elettiva; EU–San Marino Monetary Agreement 2012 (amendments signed 19 Oct 2026, entry into force not established); EU customs union since 1991), institutional URLs (gov.sm + statistica.sm + finanze.sm + bcsm.sm + esteri.sm + iss.sm + aass.sm), and population (~33,987 Sept 2024 per Ufficio Statistica). MEDIUM on transaction-tax exact rates (Imposta di Registro band varies by deal type — verify per deal at Ufficio del Registro), ISI (an extraordinary levy — 2012, 2018, companies 2020; no later decree found 2026-11-25 — check for a new one before budgeting), Tassa di Concessione Governativa current quantum (verify at notary). LOW on per-Castello €/m² granularity (no SM HPI; ranges synthesised from listing aggregators + Tecnocasa notes + cross-border ITA OMI Rimini context — verify any specific deal via UTCC visura + bank appraisal + multiple agency comps).
+**Confidence**: MEDIUM — small market with thin publicly accessible price/transaction data. Primary-source confidence HIGH on legal framework (Legge 173/2018 + Legge 154/2019 foreign-buyer regime for deeds signed by 31 Dec 2026, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); Legge 200/2011 + DD 44/2018 ISI; Legge 166/2013 + Legge 141/2025 IGR; Legge 94/2017 Residenza Elettiva; EU–San Marino Monetary Agreement 2012 (amendments signed 19 Oct 2026, entry into force not established); EU customs union since 1991), institutional URLs (gov.sm + statistica.sm + finanze.sm + bcsm.sm + esteri.sm + iss.sm + aass.sm), and population (~33,987 Sept 2024 per Ufficio Statistica). MEDIUM on transaction-tax exact rates (Imposta di Registro band varies by deal type — verify per deal at Ufficio del Registro), ISI (an extraordinary levy — 2012, 2018, companies 2020; no later decree found 2026-11-25 — check for a new one before budgeting), Tassa di Concessione Governativa current quantum (verify at notary). LOW on per-Castello €/m² granularity (no SM HPI; ranges synthesised from listing aggregators + Tecnocasa notes + cross-border ITA OMI Rimini context — verify any specific deal via UTCC visura + bank appraisal + multiple agency comps).
 
 **Last verified**: 2026-05-27 (chamber-of-commerce body name (ASE-CC) corrected 2026-09-18 per camcom.sm; EU Association Agreement status corrected 2026-09-24 per esteri.sm + Govern d'Andorra AA portal; 19 Oct 2026 signature recorded 2026-10-21 per Commission IP/26/2182 + Govern d'Andorra AA portal; amended EU–San Marino Monetary Agreement (signed 19 Oct 2026, entry into force not established) recorded in Currency status 2026-10-23 per Commission IP/26/2182, and Monetary Agreement CELEX corrected 2026-10-23 to 22012A0426(01) per EU Publications Office Cellar; provisional-application terms and San Marino ratification route added 2026-10-23 per Council doc ST 5290/25 (linked from esteri.sm) + strategic.sm; "Schengen-association negotiations" corrected 2026-10-28 to the EU–San Marino border-management agreement, with its pending residence-permit conditions added to `--visa` (cross-referenced from `--retirement` and `--digital-nomad` 2026-10-28), per OJ Council Decision (EU) 2024/1733 + COM(2026) 442 and annex, read via EU Publications Office Cellar). EU-association tracker entry re-checked 2026-10-23 (December regwatch wave, run early; see shared/regulatory-watch.md).
 
 **Researched by**: Opus 4.7 (microstate-batch, 2026-05)
 
-**Notes**: Watch list 2026 — (1) **EU Association Agreement** ratification (signed 19 Oct 2026; not in force or provisionally applied; the Consiglio Grande e Generale ratified it on 25 Nov 2026 (Decreto Consiliare 30 novembre 2026 n.193) — watch San Marino's deposit of its instrument, after which provisional application can start on the first day of the following month (Council decision Art 8), then EP consent and ratification by all parties — major regulatory-spillover event if ratified, single-market alignment scenarios); (2) **EU–San Marino border-management agreement** (Council mandate 30 May 2024, Decision (EU) 2024/1733; concluded 26 Jan 2026; Commission signing and provisional-application proposal COM(2026) 442 of 7 Sep 2026 — watch the Council signing decision and EP consent, procedure 2026/0246(NLE); once applied, third-country residence permits need a genuine connection and an Italian security check, which reaches Residenza Elettiva); (3) **Legge 141/2025 IGR reform** in force 2026 — top rate 35% individuals / 18% corporate (was 17%); (4) any new ISI levy (ISI is extraordinary, decreed for single years: 2012, 2018, companies 2020) + annual Legge di Bilancio adjustments to Imposta di Registro rates; (5) Legge 64/2025 "Emergenza Casa" State-Guarantee mortgage rollout via banks. **Re-verify each annual budget law** for any new ISI levy and Registro/Monofase adjustments, Residenza Elettiva quantum decreto delegato, and any updates to the Legge 173/2018 foreign-buyer schedule.
+**Notes**: Watch list 2026 — (1) **EU Association Agreement** ratification (signed 19 Oct 2026; not in force or provisionally applied; the Consiglio Grande e Generale ratified it on 25 Nov 2026 (Decreto Consiliare 30 novembre 2026 n.193) — watch San Marino's deposit of its instrument, after which provisional application can start on the first day of the following month (Council decision Art 8), then EP consent and ratification by all parties — major regulatory-spillover event if ratified, single-market alignment scenarios); (2) **EU–San Marino border-management agreement** (Council mandate 30 May 2024, Decision (EU) 2024/1733; concluded 26 Jan 2026; Commission signing and provisional-application proposal COM(2026) 442 of 7 Sep 2026 — watch the Council signing decision and EP consent, procedure 2026/0246(NLE); once applied, third-country residence permits need a genuine connection and an Italian security check, which reaches Residenza Elettiva); (3) **Legge 141/2025 IGR reform** in force 2026 — top rate 35% individuals / 18% corporate (was 17%); (4) any new ISI levy (ISI is extraordinary, decreed for single years: 2012, 2018, companies 2020) + annual Legge di Bilancio adjustments to Imposta di Registro rates; (5) Legge 64/2025 "Emergenza Casa" State-Guarantee mortgage rollout via banks. **Re-verify each annual budget law** for any new ISI levy and Registro/Monofase adjustments, Residenza Elettiva quantum decreto delegato, and the return of Consiglio dei XII authorisation for foreign buyers from 1 Jan 2027 ([sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html); promulgated text of the 2027 budget law not seen at 2026-12-22).
 
 ## Extension TODOs (deepen on first real run)
 
 - [ ] Per-Castello ISI cadastral-rate matrix (9 Castelli × residential category)
 - [ ] Imposta di Registro deal-type schedule (resale resident / non-resident / new-build / commercial breakdown)
-- [ ] Tassa di Concessione Governativa current quantum (confirm €1,000 fixed; whether any ad-valorem element exists)
+- [ ] Tassa di Concessione Governativa current quantum (confirm €1,000 fixed, [Art. 25(3) Legge 154/2019](https://hlbsanmarino.com/wp-content/uploads/2019/11/L-154.pdf); whether any ad-valorem element exists; the €200 application fee, [Ordinanza 2/2026, Annex E 5.1](https://www.gov.sm/pub2/GovSM/dam/jcr:1137963e-7940-4bb3-bb6e-e5a61f6ddce3/Ordinanza%20CdS-2-2026.pdf), for the Consiglio dei XII authorisation from 1 Jan 2027, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
 - [ ] Per-Castello €/m² benchmarking via UTCC visura (post-2018 transactions sample)
 - [ ] EU Association Agreement ratification monitoring + scenario impact on tax/visa
 - [ ] BCSM mortgage-stock series → bank-by-bank LTV product matrix

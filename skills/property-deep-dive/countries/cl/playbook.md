@@ -19,7 +19,7 @@ ISO2: `cl`. Status: ✅ Fully populated (researched 2026-04 / verified 2026-05-0
   - **Ley 21.210 (D.O. 24-Feb-2020)** — introduced the **sobretasa** (art. 7 bis Ley 17.235) on the sum of all the owner's avalúos fiscales > 670 UTA (marginal 0.075 % / 0.15 % / top 0.275 %); **Ley 21.420 (D.O. 4-Feb-2022)** raised the top tramo (> 1,510 UTA) to **0.425 %** from 1-Ene-2023 (2022 data, source SII Circular N°22/2022) — rates/figures may have changed since.
   - **Ley 21.442 (D.O. 13-Abr-2022; Reglamento DS N°7 MINVU D.O. 9-Ene-2025)** — new Copropiedad Inmobiliaria, replaced Ley 19.537.
   - **Ley 21.435 (2022)** + **Ley 21.841 (D.O. 9-Oct-2026, plazos DAA → 6-Abr-2032; pequeños productores agrícolas Ley 18.910 → 11 años)** (prórrogas previas: Ley 21.586 (D.O. 13-Jul-2023) → 6-Abr-2025; Ley 21.727 (D.O. 18-Feb-2025) → 6-Abr-2027) — Reforma del Código de Aguas; uso prioritario consumo humano; nuevos DAA con plazo.
-  - **NCh 433 Of.96 mod. 2009 + DS 61/2011** — post-2010 Maule revision; reforzó estándar diseño sísmico.
+  - **NCh 433 Of.96 mod. 2009 + DS 61/2011** — post-2010 Maule revision; reforzó estándar diseño sísmico. NCh433:2026 reemplaza a la NCh433:2010 como norma oficial desde el 10 Feb 2027 (Decreto exento 28 MINVU, [Diario Oficial 10 Aug 2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/10/44521/01/2850138.pdf), seis meses tras su publicación).
 
 ---
 
@@ -307,7 +307,7 @@ Chile lies on the **subduction zone Nazca-Sudamericana** (Cinturón de Fuego del
 - **1 Apr 2014 Iquique M 8.2**.
 - **16 Sep 2015 Illapel M 8.3**.
 
-Norma sísmica chilena: **NCh 433 Of.96 mod. 2009** + **DS 61/2011 MINVU** (post-2010 revisión). Diferenciación crítica en build-era:
+Norma sísmica chilena: **NCh 433 Of.96 mod. 2009** + **DS 61/2011 MINVU** (post-2010 revisión). NCh433:2026 reemplaza a la NCh433:2010 como norma oficial desde el 10 Feb 2027 (Decreto exento 28 MINVU, [Diario Oficial 10 Aug 2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/10/44521/01/2850138.pdf), seis meses tras su publicación); el decreto no menciona el DS 61, dictado para aplicarse hasta que el INN confeccione la norma técnica y MINVU la declare oficial ([DS 61/2011, considerando 6](https://www.bcn.cl/leychile/navegar?idNorma=1034101)). Diferenciación crítica en build-era:
 
 | Era construcción | Hazard sismic |
 |---|---|

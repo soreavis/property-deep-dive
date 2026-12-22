@@ -41,9 +41,9 @@ ISO2: `eg`. Status: PARTIALLY RESTRICTED for foreign buyers + currency-volatile 
 ### Forbidden / restricted zones for foreign ownership
 
 - **Sinai Peninsula (entire)** — North Sinai + South Sinai governorates (incl. Sharm El Sheikh, Dahab, Nuweiba, Taba). Most of Sinai falls under **Law 14/2012 on Integrated Development of Sinai**: with Defence, Interior and General Intelligence approval, non-Egyptians may own built structures only, never the land, and hold **usufruct (حق انتفاع) of residential units for up to 50 years** (Art. 2; usufruct contracts up to 50 years renewable to a 75-year total, Art. 3; border-adjacent areas per Presidential Decree 444/2014 are closed). **Sharm El Sheikh, Dahab and the Gulf of Aqaba tourism sector** were taken out of Law 14/2012 by **Presidential Decree 128/2022** (in force 1 Apr 2022): land and built real estate there can be owned only by Egyptians and wholly Egyptian-owned companies, and state land is granted by usufruct of **up to 75 years in total**. NOT freehold for foreigners anywhere in Sinai. (Source: Law 14/2012 consolidated text, MIFT + Presidential Decree 128/2022, Government Printing Office text; verified 2026-10-21)
-- **Border governorates without security clearance** — Matrouh (parts), Red Sea (parts), New Valley, Aswan border belts: case-by-case Ministry of Defense + Interior security review
-- **Within 5 km of Suez Canal** — restricted under canal-zone strategic regulations
-- **Designated military / strategic zones** — case-by-case; gazetted by Presidential Decree (recent expansions 2017–2023 for "national projects" lands)
+- **Border governorates without security clearance** — Matrouh (parts), Red Sea (parts), New Valley, Aswan border belts: case-by-case Ministry of Defense + Interior security review (not verified to a primary source — 2026-12-22)
+- **Within 5 km of Suez Canal** — restricted under canal-zone strategic regulations (not verified to a primary source — 2026-12-22)
+- **Designated military / strategic zones** — case-by-case; gazetted by Presidential Decree (recent expansions 2017–2023 for "national projects" lands; not verified to a primary source — 2026-12-22)
 - **Agricultural land (الأراضي الزراعية)** — **Egyptian nationals only** under Law 15/1963 (still in force despite reform proposals). Foreigners cannot own farmland in any quantity, irrespective of Law 230/1996 quotas
 - **Antiquities buffer zones** — UNESCO/SCA-designated heritage perimeters (Giza Plateau, Luxor West Bank, etc.) have separate restrictions
 
@@ -561,7 +561,7 @@ MEDIUM — HCWW + governorate operators are the authoritative source per parcel;
 - **Compound vs non-compound**: in foreign-buyer practice, gated compounds (Mountain View, Sodic, Palm Hills, Mountain View Hyde Park, ORA, Marassi, Hacienda, El Gouna, etc.) offer dramatically simpler title + utilities + security than non-compound stock. The premium reflects this
 - **Dual currency contracts**: a contract may say "USD 200,000 or EGP equivalent at time of signing" — clarify which currency is binding for installment payments + EGP devaluation interim
 - **Furniture transfer**: in resale, "with furniture (مفروشة)" can be a sleight to inflate apparent value; insist on itemized inventory
-- **5-year holding rule waiver**: the Cabinet-of-Ministers approval to sell within 5 years exists in theory but is opaque + slow in practice. Plan to hold 5 years minimum
+- **5-year holding rule waiver**: the Prime Minister may authorise a sale within 5 years (Law 230/1996 Art. 5, powers entrusted to the Minister of Justice, [GAFI](https://gafiadmin.gafi.gov.eg/media/ujrot2de/ownership-of-real-property-for-private-residential-purposes-by.pdf)), but the route is opaque + slow in practice. Plan to hold 5 years minimum
 - **Visa / residency renewal annual nuisance**: even with property residency, Egyptian residency permits typically require annual renewal at Mogamma / Abbassia immigration — bureaucratic, time-consuming
 - **Two parallel exchange rates historically**: until Mar 2024 there was a parallel/black market premium of 30–60% over CBE rate; post-float these have largely converged but stress events can re-create a gap. Always transact at CBE rate for documentation purposes
 

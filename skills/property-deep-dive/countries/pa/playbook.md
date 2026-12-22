@@ -125,7 +125,7 @@ ISO2: `pa`. Status: ✅ Fully populated (researched 2026-04).
 
 ### Territorial tax — UNIQUE
 
-**No Panamanian income tax on foreign-source income** — UNIQUE territorial system: residents and non-residents are taxed only on Panamanian-source income (2026 data, source PwC Worldwide Tax Summaries Panama, last reviewed 4 Aug 2026).
+**No Panamanian income tax on foreign-source income** — UNIQUE territorial system: individuals, resident or not, are taxed only on Panamanian-source income (2026 data, source PwC Worldwide Tax Summaries Panama, last reviewed 4 Aug 2026).
 
 ### Total transaction cost (buyer side)
 

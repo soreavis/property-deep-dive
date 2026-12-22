@@ -2,7 +2,7 @@
 
 ISO2: `ph`. Status: ✅ Fully populated (researched 2026-04 / 2026-05).
 
-> **🇵🇭 LEAD WARNING — read before any other section.** The Philippines is a **constitutionally foreign-restricted** market. Under **1987 Constitution Art. XII §7**, only Filipino citizens (or corporations ≥60% Filipino-owned) may own LAND. Foreigners may own **condominium units** within a project's 40% foreign equity cap (Republic Act 4726, Condominium Act of 1966) and **buildings/improvements** on land held under a long-term lease (Republic Act 7652, Investors' Lease Act of 1993, max 50 + 25 yrs). Nominee structures ("Filipino fronting for a foreigner") are criminalized under the **Anti-Dummy Law (Commonwealth Act 108, as amended)**: imprisonment 5–15 years + fine up to twice the value of the right transferred + forfeiture. Six- to seven-figure decisions in the Philippines demand a Philippine-licensed real-estate / property lawyer — non-negotiable.
+> **🇵🇭 LEAD WARNING — read before any other section.** The Philippines is a **constitutionally foreign-restricted** market. Under **1987 Constitution Art. XII §7**, only Filipino citizens (or corporations ≥60% Filipino-owned) may own LAND. Foreigners may own **condominium units** within a project's 40% foreign equity cap (Republic Act 4726, Condominium Act of 1966) and **buildings/improvements** on land held under a long-term lease (Republic Act 7652, Investors' Lease Act, as amended by [RA 12252](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html) of 3 Sep 2025: up to 99 yrs, only for an approved and registered investment; other foreigners stay under [PD 471](https://lawphil.net/statutes/presdecs/pd1974/pd_471_1974.html): 25 yrs, renewable for 25). Nominee structures ("Filipino fronting for a foreigner") are criminalized under the **Anti-Dummy Law (Commonwealth Act 108, as amended)**: imprisonment 5–15 years + a fine of not less than the value of the right (minimum PHP 5,000) + forfeiture ([CA 108 text](https://lawphil.net/statutes/comacts/ca_108_1936.html)). Six- to seven-figure decisions in the Philippines demand a Philippine-licensed real-estate / property lawyer — non-negotiable.
 
 ## Country profile
 
@@ -38,7 +38,7 @@ ISO2: `ph`. Status: ✅ Fully populated (researched 2026-04 / 2026-05).
 The 1987 Constitution Art. XII §7 reserves **land** for Filipino citizens (or corps with ≥60% Filipino equity). The foreigner's clean ownership paths are narrow:
 
 1. **Condominium unit (CCT)** within the project's 40% foreign equity cap — **the only freehold title a foreigner may hold in their own name**.
-2. **Long-term lease of land + freehold ownership of the building** (Investors' Lease Act, RA 7652: 50 yr + 25 yr renewal).
+2. **Long-term lease of land + freehold ownership of the building** (Investors' Lease Act, RA 7652 as amended by [RA 12252](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html): up to 99 yrs for an approved and registered investment; other foreigners [PD 471](https://lawphil.net/statutes/presdecs/pd1974/pd_471_1974.html): 25 yrs + 25 yr renewal).
 3. **Inheritance** by hereditary succession (constitutional exception under Art. XII §7).
 4. **Filipino spouse owns the land**, foreigner has no legal claim to that land (only to improvements built with conjugal funds — and even those are evidentiary).
 5. **60/40 corporation** with the Filipino majority — legal in form but fraught: see Anti-Dummy Law below.
@@ -56,16 +56,16 @@ The 1987 Constitution Art. XII §7 reserves **land** for Filipino citizens (or c
 
 ### Path 2: Long-term land lease + own the building
 
-- **Statute**: RA 7652 (Investors' Lease Act, 1993) — foreign investors may lease private land up to **50 yrs + 25 yr renewal** (max 75). Source: `https://www.officialgazette.gov.ph/1993/06/04/republic-act-no-7652/`.
+- **Statute**: RA 7652 (Investors' Lease Act, 1993) — since [RA 12252](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html) (approved 3 Sep 2025, in force 15 days after publication) a foreign investor with an approved and registered investment may lease private land for up to **99 yrs** in aggregate; the original act allowed 50 yrs + 25 yr renewal. Original act: [Lawphil text](https://lawphil.net/statutes/repacts/ra1993/ra_7652_1993.html), `https://www.officialgazette.gov.ph/1993/06/04/republic-act-no-7652/`.
 - **Building separately titled**: foreigner registers the building via a Tax Declaration in their name + a separate Deed of Sale of Improvement annotated on the parent land TCT at the RD. Improvements by Tax Declaration are weaker than Torrens titles — verify the annotation.
 - **Practical use**: villa / house-and-lot in Cebu, Boracay, Palawan, Batangas, La Union often sold on this structure (Filipino lessor = developer SPV or family trust).
-- **Renewal risk**: 25-yr renewal is NOT automatic — needs mutual agreement at renewal date. Enforceability against successor landowners requires the lease to be registered + annotated on the TCT.
-- **PD 471 (1974)**: 50-yr cap (no renewal) for non-investor foreign lessees; RA 7652 +25-yr renewal applies only for **business purposes** registered with BOI/DTI. Pure residential leases by foreigners typically fall under Civil Code Art. 1643 (cap 99 yrs) with patchy litigation enforceability — consult counsel.
+- **Renewal risk**: renewal is NOT automatic — it needs mutual agreement, even where the lease gives the lessee an option ([RA 12252 §4](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html)); [PD 471 §1](https://lawphil.net/statutes/presdecs/pd1974/pd_471_1974.html) also makes renewal subject to mutual agreement. Enforceability against successor landowners requires the lease to be registered + annotated on the TCT.
+- **PD 471 (1974)**: 25 yrs, renewable for another 25 by mutual agreement, for foreign lessees without a registered investment ([PD 471 §1](https://lawphil.net/statutes/presdecs/pd1974/pd_471_1974.html)); a longer lease is void. The 99-yr term needs an approved and registered investment, so a pure residential lease by a foreigner stays under PD 471 ([RA 12252 §4](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html)) — consult counsel.
 
 ### Path 3: Filipino-majority corporation (⚠️ Anti-Dummy Law risk)
 
 - **Mechanism**: PH domestic corp with ≥ 60 % voting capital held by Filipinos; foreigner ≤ 40 %. Corp owns the land freehold.
-- **Anti-Dummy Law (CA 108, 1936, amended by PD 715, 1975) §2-A**: unlawful for a Filipino to "allow his name or citizenship to be used" to evade Filipino-ownership requirements. Penalty: imprisonment **5–15 yrs** + fine not exceeding value of right enjoyed + **property forfeiture** + perpetual disqualification from public office (for the Filipino dummy). Foreigner inducer is equally liable. Source: Senate `https://legacy.senate.gov.ph/`; DOJ `https://doj.gov.ph/`.
+- **Anti-Dummy Law (CA 108, 1936, amended by PD 715, 1975) §§1 and 2-A**: §1 punishes a citizen who "allows his name or citizenship to be used" to evade a nationality requirement, and any alien profiting from it; §2-A punishes letting an unqualified person use or acquire a right or property reserved to Filipinos, and anyone who knowingly aids it. Penalty: imprisonment **5–15 yrs** + a fine of **not less than** the value of the right (minimum PHP 5,000); §2-A adds **forfeiture of the right and the property**. Source: [CA 108 as amended](https://lawphil.net/statutes/comacts/ca_108_1936.html).
 - **SEC enforcement**: SEC (`https://www.sec.gov.ph/`) can revoke corp registration of dummy structures. **Gamboa v. Teves** (G.R. 176579, 2013) clarified "capital" means **voting capital** — tightened scrutiny.
 - **Practical**: reputable PH law firms decline 60/40 setups for purely residential foreign holding; acceptable only with genuine Filipino capital + real operating purpose (hotel / commercial).
 
@@ -572,7 +572,7 @@ Sources: PSA Labor Force Survey `https://psa.gov.ph/`, JobStreet Salary Report 2
 
 - **Constitutional foreign-land bar is unmoving** — Art. XII §7 has stood since 1987; multiple Charter Change attempts (2003, 2006, 2014, 2018, 2024) failed. Do not assume liberalisation is imminent.
 - **CCT within 40 % foreign quota is the only safe freehold** — get the Foreign Ownership Certification in writing BEFORE any deposit.
-- **Residential land lease structurally weaker than RA 7652 investor lease** — RA 7652 50+25 yrs is for business investors; residential lease falls under Civil Code Art. 1643 (cap 99 yrs) with patchy enforceability.
+- **Residential land lease structurally weaker than RA 7652 investor lease** — the 99-yr term ([RA 12252](https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html)) is for approved and registered investments; a residential lease by a foreigner is capped at 25 yrs + 25 yr renewal ([PD 471](https://lawphil.net/statutes/presdecs/pd1974/pd_471_1974.html)).
 - **Anti-Dummy Law is criminal, not just civil** — 60/40 corporation structures are prosecuted. Do not assume historical "everyone does it" still applies.
 - **Pre-selling completion risk** — historically notable share of projects faced delayed handover or cancellation; verify developer track record + DHSUD Licence to Sell + escrow under PD 957.
 - **Typhoon Aug–Nov + earthquake background** — combine with HazardHunterPH parcel report; budget typhoon-rated openings + NSCP 2015-compliant construction.

@@ -58,7 +58,7 @@
 - **Contract**: contrat de courtage exclusive 3-6 mo; adoul (notarial witness) or notaire moderne for deed
 - **MLS**: no MLS; Mubawab + Avito + Sarouty
 - **Discount**: 10-20% off asking; Marrakech riad/medina deeper
-- **Sell-side**: **TPI (Taxe sur les Profits Immobiliers) 20% on net gain**; minimum 3% of sale price (whichever higher); exempt if **primary residence held 6+ yrs**; commission 2.5%+TVA; conservation foncière 1% buyer-side
+- **Sell-side**: **TPI (Taxe sur les Profits Immobiliers) 20% on net gain**; minimum 3% of sale price (whichever higher); exempt if **primary residence held 5+ yrs** (above MAD 4M, 3% minimum on the part of the price above it; [CGI 2026](https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf)); commission 2.5%+TVA; conservation foncière 1.5% buyer-side ([ANCFCC tariff](https://www.ancfcc.gov.ma/media/1234/Tarifs.pdf))
 - **Liquidity**: 🟠 MEDIUM Casablanca prime / Marrakech expat zones; 🔴 LOW Rabat/Tangier/Agadir; VERY LOW medina/riad inventory
 - **Quirks**: **Repatriation**: with foreign-currency financing the bank transfers net proceeds against the settlement justificatifs, acte d'achat / acte de vente copies and proof of taxes paid (IGOC 2026); without it a non-resident foreign seller's proceeds leave via a compte convertible à terme in four annual 25 % tranches; medina/riad properties often have **fragmented inheritance ownership** (multi-heir consent required); melk (private freehold) vs habous/collective land critical distinction — foreigners restricted from agricultural land
 

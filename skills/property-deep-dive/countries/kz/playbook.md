@@ -17,7 +17,7 @@ ISO2: `kz`. Status: ✅ Fully populated (researched 2026-05).
 - **Foreign-buyer rule**:
   - **Residential**: Foreigners with **permanent residence permit** (PRP / тұрақты тұру рұқсаты) — same rights as KZ citizens to own residential housing per Law on Legal Status of Foreigners Art. 9 + Civil Code (see [Gratanet legal analysis](https://gratanet.com/publications/legal-aspects-of-real-estate-transactions-in-kazakhstan?region=kazakhstan)). **Foreigners temporarily residing CANNOT own residential housing** — Article 9 of the Law on Legal Status of Foreigners is the cited statutory restriction; widely reported across legal practitioner guides. **Practical workaround**: many foreign buyers obtain PRP first (qualifying via investor visa, family reunification, or 8 years TRP) OR purchase via a KZ-registered legal entity (LLP / ТОО)
   - **Land**: Per **Land Code Art. 23**, foreigners + foreign legal entities may own land only **for construction purposes** OR **with existing buildings/structures + the land servicing those structures**. Dachas, garden plots, agricultural plots NOT available to foreigners
-  - **Agricultural land**: **BANNED for foreigners** since 2021 (Law signed by President Tokayev May 2021 — [Diplomat coverage](https://thediplomat.com/2021/05/kazakhstan-bans-sale-of-agricultural-lands-to-foreigners/) + [Caspian Policy Center analysis](https://www.caspianpolicy.org/research/central-asia/kazakhstans-senate-to-review-the-bill-banning-foreigners-from-purchasing-or-leasing-farmland)) following the 2016 land-code protests — foreigners may not purchase OR lease agricultural land in any form. Pre-2021 leases are grandfathered to expiry (typically 10–25-year terms ending 2026–2046)
+  - **Agricultural land**: **BANNED for foreigners** since 2021 ([Law No. 39-VII of 13 May 2021](https://old.adilet.zan.kz/rus/docs/Z2100000039), Land Code Art. 24 — [Diplomat coverage](https://thediplomat.com/2021/05/kazakhstan-bans-sale-of-agricultural-lands-to-foreigners/) + [Caspian Policy Center analysis](https://www.caspianpolicy.org/research/central-asia/kazakhstans-senate-to-review-the-bill-banning-foreigners-from-purchasing-or-leasing-farmland)) following the 2016 land-code protests — foreigners may not purchase OR lease agricultural land in any form. Leases granted to foreigners before 1 July 2016 run to the end of the contract and cannot be renewed ([Land Code Art. 171](https://old.adilet.zan.kz/rus/docs/K030000442_), 2026-12-22 verified)
 - **Visa**:
   - **30-day visa-free entry** for ~80 nationalities incl. EU, UK, US, CA, AU, NZ, JP, KR (US State Dept 2025 Investment Climate Statement cites 54 countries with 30-day visa-free; verify per nationality at [mfa.gov.kz](https://www.mfa.gov.kz/en))
   - **"Neo Nomad" digital nomad visa** introduced 2024 — up to 1-year stay for remote workers earning from non-KZ employers; verify current rules at [Astana Hub Digital Nomad Residency](https://astanahub.com/en/article/kazakhstan-zapustil-proekt-digital-nomad-residency-dlia-privlecheniia-mirovykh-it-talantov)
@@ -145,7 +145,7 @@ KZT, USD/KZT = 447.94 (free-floating; NBK official 23 Oct 2026; 2026 range to da
 KZ underwent a **major tax reform in 2025**:
 - **Current Tax Code** (Code No. 99-IV of 25 December 2017, as amended through 2025) — governs taxation **through 31 December 2025**
 - **New Tax Code** ([K2500000214](https://adilet.zan.kz/eng/docs/K2500000214)) — adopted by Mazhilis 2nd reading 30 April 2025; **signed into law by President Tokayev 18 July 2025**; **entered into force 1 January 2026** (2026-05-27 verified, source [Astana Times — Tokayev signs new Tax Code 18 July 2025](https://astanatimes.com/2025/07/kazakh-president-signs-new-tax-code/))
-- **MCI 2026 = KZT 4,325** (up from KZT 3,932 in 2025) (2026-05-27 verified, source [Tengrinews](https://en.tengrinews.kz/kazakhstan_news/new-mci-in-kazakhstan-changes-to-fines-in-2026-270388/) + Moore Kazakhstan 2026 indicators); **MCI 2027 proposed = KZT 4,693** (+8.5 %, Art. 8 of the draft Law on the republican budget for 2027–2029; first reading 14 Oct 2026, adopted by the Kurultai (Akorda, 23 Nov 2026; third reading 18 Nov 2026 per Kazinform, secondary; not verified to a primary source — 2026-11-25), signed by the President on 30 Nov 2026 ([Akorda](https://www.akorda.kz/ru/glavoy-gosudarstva-podpisan-zakon-respubliki-kazahstan-o-respublikanskom-byudzhete-na-2027-2029-gody-301022)), in force 1 Jan 2027 per the draft; the signed text was not seen at 2026-12-01, so the figure is the draft's — see shared/regulatory-watch.md). If the signed text keeps it (computed, MCI × multiple): 8,500 MCI = KZT 39,890,500; 10,000 MCI = KZT 46,930,000; 30 MCI = KZT 140,790
+- **MCI 2026 = KZT 4,325** (up from KZT 3,932 in 2025) (2026-05-27 verified, source [Tengrinews](https://en.tengrinews.kz/kazakhstan_news/new-mci-in-kazakhstan-changes-to-fines-in-2026-270388/) + Moore Kazakhstan 2026 indicators); **MCI 2027 = KZT 4,693** from 1 Jan 2027 (+8.5 %, Art. 8 of [Law No. 14-I of 30 Nov 2026](https://adilet.zan.kz/rus/docs/Z2600000014) on the republican budget for 2027–2029; 2026-12-22 verified). Computed for 2027 (MCI × multiple in the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214)): 8,500 MCI = KZT 39,890,500; 10,000 MCI = KZT 46,930,000; 30 MCI = KZT 140,790
 - **Key 2026 changes affecting property buyers**:
   - **Progressive PIT**: previously 10 % flat → **now 10 % up to 8,500 MCI/year, 15 % above** (8,500 × KZT 4,325 = **KZT ~36.76 M / ~$77k threshold for 2026 MCI**). Applies to rental income + capital gains for resident individuals
   - **Dividend WHT**: 5 % up to 230,000 MCI; 15 % above
@@ -210,11 +210,11 @@ A Krisha listing: Almaty Bostandyk 70 m² 2-bedroom apartment, 2010 build, askin
 
 ### Capital gains tax (CGT) on sale
 
-Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet — Tax Code, Art. 331](https://adilet.zan.kz/eng/docs/K1700000120)):
-- **Resident individual**, residential immovable held **≥ 2 years** from registration date: **EXEMPT** from PIT on gain — holding period raised from 1 year to 2 years by the new Tax Code for **properties acquired on/after 1 Jan 2026**; properties acquired ≤ 31 Dec 2025 keep the old **1-year** period (Krisha.kz 2026 rules explainer) (2026-07-03 verified)
-- **Held < 2 years** (< 1 year for pre-2026 acquisitions) AND sold at a gain: gain taxed at progressive PIT (10 % up to 8,500 MCI ≈ KZT 36.8 M for 2026, 15 % above). No gain → no tax regardless of holding period
-- **Non-resident individual** sale of KZ-located residential (any holding period): **15 % flat** on gross or net depending on whether buyer is a tax agent withholding (Tax Code Art. 644 + 645). 20 % rate if non-resident is from a tax-haven jurisdiction
-- **Capital gains general rate** (other property types, securities, etc.): **15 %** (resident or non-resident)
+Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force since 1 Jan 2026 (the flat 15 % in the last line is the non-resident rate, Art. 682(1); residents pay the 10 % / 15 % scale, Art. 363):
+- **Resident individual**, residential immovable held **≥ 2 years** from registration date: **EXEMPT** from PIT on gain — holding period raised from 1 year to 2 years by the new Tax Code for **ownership rights registered from 1 Jan 2026**; rights registered before that date keep the old **1-year** period ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 382(5), 383(1), 841 and 842) (2026-12-22 verified)
+- **Held < 2 years** (< 1 year if the right was registered before 1 Jan 2026) AND sold at a gain: gain taxed at progressive PIT (10 % up to 8,500 MCI ≈ KZT 36.8 M for 2026, 15 % above; [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 363 and 842, [2026 MCI KZT 4,325](https://old.adilet.zan.kz/rus/docs/Z2500000239)). No gain → no tax regardless of holding period
+- **Non-resident individual** sale of KZ-located residential (any holding period): **15 % flat** on the gain, withheld by the buyer (private individuals included), or on the full sale price if the seller does not document the acquisition cost ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 682(1), 687, 692(9)). 20 % rate if non-resident is from a tax-haven jurisdiction (Art. 682(2))
+- **Capital gains general rate** (other property types, securities, etc.): **15 %** for non-residents (Art. 682(1)); residents pay the 10 % / 15 % scale (Art. 363)
 
 ### Personal income tax — general (Tax Code Art. 320)
 
@@ -222,7 +222,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
 |---|---|
 | **2025 (current)** | **10 % flat** for residents (worldwide income); 10 % for non-residents on KZ-source employment; 5–20 % for non-resident other income |
 | **From 1 Jan 2026 (new Tax Code)** | **10 % up to 8,500 MCI/year; 15 % above** for residents — progressive scale, applies to rental + capital gains + other income |
-| Non-resident employment income | 10 % flat (unchanged) |
+| Non-resident employment income | 10 % flat in 2025; from 1 Jan 2026 10 % up to 8,500 MCI, 15 % above (Arts 682(1)(8), 692(3)) |
 
 - **MCI 2025**: **KZT 3,932** (Monthly Calculation Index — base unit for tax, fees, social benefits; revised annually)
 - 8,500 MCI 2025 = **KZT 33,422,000** (~$70k) — bracket trigger
@@ -257,7 +257,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
    - Annual filing on **Form 270.00** by **15 September** year+1; payment by 25 September year+1
    - Example: Almaty 2-bed flat at KZT 300,000/month → KZT 3.6 M annual income → **KZT 360,000 PIT (~$750/year at 480 KZT/USD)**
    - Source: [BCC Bank — How to legally rent out an apartment](https://www.bcc.kz/en/bcc-journal/rent-out-apartment/)
-   - **Non-resident landlord**: **10 %** WHT on KZ-source rental (Tax Code Art. 644)
+   - **Non-resident landlord**: **20 %** of the gross rent, no deductions ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force since 1 Jan 2026, Arts 679(1)(16), 682(1)(1), 692(1)). A legal entity or individual entrepreneur paying the rent withholds it (Art. 692(9)); if the tenant is a private individual, the landlord pays it himself (Art. 695) (2026-12-22 verified)
 
 2. **Patent regime (Патент)** — **2025 and earlier; no patent regime under the new Tax Code from 1 Jan 2026** (patent IEs deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime) — for individual entrepreneur (IE / ИП / Жеке кәсіпкер) operating without employees:
    - **1 % of gross income** + minimal social contributions
@@ -278,7 +278,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
    - Simplified for low-income occasional landlords
    - Source: [Moore Kazakhstan tax 2025 changes](https://kazakhstan.moore-global.com/tax-legislation-changes-effective-from-2025/)
 
-> The **patent regime (1 % of gross)** was the canonical low-tax path for a single-property foreign landlord with PRP until 2025, but the new Tax Code has no patent regime from 1 Jan 2026: patent IEs were deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime (4 %; maslikhats may move it by up to 50 %), which also needs IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) filings (Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru)). The **Form 270.00 PIT path (10 %)** is simpler administratively (annual return only).
+> The **patent regime (1 % of gross)** was the canonical low-tax path for a single-property foreign landlord with PRP until 2025, but the new Tax Code has no patent regime from 1 Jan 2026: patent IEs were deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime (4 %; maslikhats may move it by up to 50 %), which also needs IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) filings (Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru)). For a tax resident the **Form 270.00 PIT path (10 %, 15 % above 8,500 MCI)** is simpler administratively (annual return only); a non-resident landlord pays 20 % of the gross rent (see above).
 
 ### Short-term rentals (STR / Airbnb / Booking)
 
@@ -286,7 +286,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
 
 #### Tax classification
 
-- **Individual operating informally**: 10 % PIT on net rental + risk of being reclassified as "entrepreneurial activity" (предпринимательская деятельность) → triggers IE registration + retroactive penalty
+- **Individual operating informally**: 10 % PIT on net rental for tax residents + risk of being reclassified as "entrepreneurial activity" (предпринимательская деятельность) → triggers IE registration + retroactive penalty
 - **IE under Patent (1 %)**: worked for STR if cap respected, until 2025; no patent regime from 1 Jan 2026 (new Tax Code)
 - **IE under Simplified (3 %; 4 % from 1 Jan 2026 under the new Tax Code; maslikhats may move it by up to 50 %)**: works for STR with employees / higher turnover (2026 data, source Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 - **VAT registration**: threshold reduced from **20,000 MCI → 10,000 MCI** from 1 Jan 2026 under the new Tax Code (was ~KZT 78.6 M / ~$164k at 2025 MCI) — VAT standard rate now **16 %** (raised from 12 % on 1 Jan 2026) (2026-07-02 verified, source [eGov.kz Tax Code Q&A](https://egov.kz/cms/en/information/help/tax_code))
@@ -315,7 +315,7 @@ Per Tax Code Art. 331 (current) + new Code 2026 carry-over (verify in [Adilet �
 
 For an Almaty Bostandyk 2-bed (70 m², asking KZT 55 M / ~$115k) under STR:
 
-| Option | Annual gross (est.) | Net (Patent IE 1 %, 2025 and earlier: no patent regime from 1 Jan 2026) | Net (PIT 10 %) |
+| Option | Annual gross (est.) | Net (Patent IE 1 %, 2025 and earlier: no patent regime from 1 Jan 2026) | Net (PIT 10 %, for tax residents) |
 |---|---:|---:|---:|
 | Long-term, KZT 280,000/month | KZT 3.36 M (~$7.0k) | KZT 3.33 M (~$6.9k) | KZT 3.0 M (~$6.3k) |
 | STR 60 % occupancy × KZT 18,000/night | ~KZT 3.94 M (~$8.2k) | ~KZT 3.90 M | ~KZT 3.55 M |
@@ -358,7 +358,7 @@ For an Almaty Bostandyk 2-bed (70 m², asking KZT 55 M / ~$115k) under STR:
 - **Average monthly nominal wage 2024 Q4 (BNS)**: **~KZT 411,000/month gross** (~$855 USD) economy-wide; 2025 levels expected ~KZT 460–490k
 - **Almaty/Astana CBD finance + IT mid-level**: ~KZT 800,000–2,500,000/month (HH.kz reports 2024–2025)
 - **Oil & gas (Tengizchevroil / KazMunayGas / Karachaganak / NCOC Kashagan)**: ~KZT 1,500,000–6,000,000/month senior technical (industry sources)
-- **Minimum wage 2025**: **KZT 85,000/month** (~$177; unchanged since 2024 per [Moore Kazakhstan tax brief](https://kazakhstan.moore-global.com/tax-legislation-changes-effective-from-2025/)); the President's Address of 28 Oct 2026 instructs a rise to KZT 110,000 from 1 Jan 2027 ([Akorda, 28 Oct 2026](https://www.akorda.kz/ru/poslanie-prezidenta-kasym-zhomarta-tokaeva-narodu-kazahstana-aktualnye-zadachi-kazahstana-v-novom-istoricheskom-cikle-2894356)); the 2027–2029 budget the Kurultai adopted in Nov 2026 funds the rise (KZT 75.9 bn, Kazinform, secondary; not verified to a primary source — 2026-11-25) and was signed on 30 Nov 2026 ([Akorda](https://www.akorda.kz/ru/glavoy-gosudarstva-podpisan-zakon-respubliki-kazahstan-o-respublikanskom-byudzhete-na-2027-2029-gody-301022)); its text was not seen at 2026-12-01, so KZT 110,000 is not yet confirmed in law
+- **Minimum wage 2025**: **KZT 85,000/month** (~$177; unchanged since 2024 per [Moore Kazakhstan tax brief](https://kazakhstan.moore-global.com/tax-legislation-changes-effective-from-2025/)); **KZT 110,000/month from 1 Jan 2027** (Art. 8 of [Law No. 14-I of 30 Nov 2026](https://adilet.zan.kz/rus/docs/Z2600000014) on the republican budget for 2027–2029; 2026-12-22 verified)
 - **MCI 2025**: **KZT 3,932** (raised from KZT 3,692 in 2024) — base unit for tax brackets, fees, fines
 
 ### Catchment heuristics
@@ -666,9 +666,9 @@ KZ has a **free-floating tenge** since 20 August 2015 devaluation event. Key dyn
 - **Cadastral USREC system unified 1 July 2023**: cadastral passport + technical passport now combined; verify all sales reflect post-2023 registration
 - **Annual property tax negligibly low** (~$5–$50/year for a typical Almaty flat) — **except** high-value owners: combined assessed value >KZT 450 M pays KZT 2,946,600 + 2 % of the excess (Art. 602, tax year 2026 onward, first billed 2027) (2026-07-03)
 - **Transaction costs ~0.2–2.0 %** — among Asia/CIS lowest (no transfer tax, low notary, low USREC fees)
-- **CGT exemption after 2-year holding** for residents (raised from 1 year for acquisitions from 1 Jan 2026; pre-2026 purchases keep 1 year) — still short vs most jurisdictions
+- **CGT exemption after 2-year holding** for residents (raised from 1 year for ownership rights registered from 1 Jan 2026; earlier registrations keep 1 year, [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 841 and 842) — still short vs most jurisdictions
 - **2026 progressive PIT** (10 %/15 % above 8,500 MCI) — verify rental + capital gains impact for high-end portfolios
-- **VAT rate change 1 Jan 2026** — verify exact new rate at KGD before relying
+- **VAT rate 16 % since 1 Jan 2026** ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Art. 503)
 - **Currency risk**: KZT free-floating, 22 % depreciation 2020–2025; high NBK base rate 15.75 % (cut 50 bps at the 23 Oct 2026 decision, effective 27 Oct); inflation 9.3 % (Sep 2026, BNS)
 - **Almaty seismic exposure**: highest in country (MSK 9–10 zone); pre-1991 panel stock requires structural survey
 - **Almaty mudflow exposure**: foothill + canyon-mouth properties require Kazselezashchita / akimat zoning confirmation; Medeu dam protects upper Malaya Almatinka but other catchments variable
@@ -757,5 +757,5 @@ KZ has a **free-floating tenge** since 20 August 2015 devaluation event. Key dyn
 ## Status
 
 **Status**: ✅ fully populated (initially populated 2026-05-07)
-**Confidence**: HIGH for cadastre + tax (current 2025 + new Tax Code 2026 transition) + foreign-buyer rules (Land Code Art. 23 + Law on Legal Status of Foreigners Art. 9 + 2021 ag-land ban — multi-source corroborated against KPMG TIES 2025, PwC Tax Summary, Gratanet legal practitioner note, Adilet primary statute). MEDIUM for short-let regulation (no national STR statute as of 2025; municipal layer in flux), parcel-level seismic data (Almaty SP RK 2.03-31-2020 microzoning is district-level — parcel certification requires NCSOR request), parcel-level mudflow zoning (Kazselezashchita maps commune-level for Almaty foothill; parcel certification on request). LOW for VAT-rate-change exact landing post-1 Jan 2026 (verify at KGD before relying), 2026 MCI value (verify at MoF), and local Akimat 2026 property-tax coefficient adjustments.
+**Confidence**: HIGH for cadastre + tax (current 2025 + new Tax Code 2026 transition) + foreign-buyer rules (Land Code Art. 23 + Law on Legal Status of Foreigners Art. 9 + 2021 ag-land ban — multi-source corroborated against KPMG TIES 2025, PwC Tax Summary, Gratanet legal practitioner note, Adilet primary statute). MEDIUM for short-let regulation (no national STR statute as of 2025; municipal layer in flux), parcel-level seismic data (Almaty SP RK 2.03-31-2020 microzoning is district-level — parcel certification requires NCSOR request), parcel-level mudflow zoning (Kazselezashchita maps commune-level for Almaty foothill; parcel certification on request). LOW for local Akimat 2026 property-tax coefficient adjustments.
 **Last verified**: 2026-10-23 (NBK base rate re-checked — 23 Oct 2026 decision cut it to 15.75 % effective 27 Oct 2026 (NBK press release 20503 + decision schedule, read 2026-10-23); CPI 9.3 % Sep 2026 per BNS; USD/KZT and EUR/KZT re-pulled from NBK official rates; draft 2027 Tax Code amendments (Altyn Visa land/property-tax exemption) and draft 2027 MCI logged as PROPOSED; previous stamp 2026-09-17: 4 Sep 2026 cut to 16.25 % effective 7 Sep, CPI 9.8 % Aug 2026; previous stamp 2026-08-05: 24 Jul 2026 cut to 16.75 %, CPI 10.2 % Jul 2026; balance of 2026-07-03 Tier-A refresh unchanged; Almaty mobility department and AML obligated-entity basis corrected 2026-09-18 per gov.kz + Law 191-IV Art. 3). Macro / mains / visa tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Mains / visa tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md).

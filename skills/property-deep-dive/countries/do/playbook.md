@@ -127,7 +127,7 @@ Governed by **Ley 18-88** (as amended) + **DGII Norma 06-2017** + annual indexat
 
 For property in a CONFOTUR-registered project under **Ley 158-01 + 195-13**:
 
-- **100 % IPI exemption** for **15 years** from CONFOTUR resolution date
+- **100 % IPI exemption** for **15 years** from completion of the project's construction and equipment, not from the CONFOTUR resolution date (Ley 158-01 art. 7 as amended by [Ley 195-13](https://dgii.gov.do/legislacion/leyesTributarias/Documents/Leyes%20de%20Incentivos%20y%20Fomentos/195-13.pdf)); reserved for buyers who invest directly with the promoter or developer — **a later resale buyer is excluded** (art. 4 párr. IV)
 - **100 % transfer-tax exemption** on the first transfer from the developer
 - **ITBIS exemption** on materials + services during construction (developer-side, but reflected in price)
 - **Verification**: MITUR maintains CONFOTUR resolution registry — request `Resolución CONFOTUR` number from seller/developer; **never rely on marketing claim alone**.
@@ -156,15 +156,15 @@ For property in a CONFOTUR-registered project under **Ley 158-01 + 195-13**:
 
 ### Capital gains — Ganancia de capital
 
-- Treated as ordinary income under **Código Tributario art. 289**.
-- **Resident individuals**: progressive PIT (currently up to **25 %** above DOP ~867k bracket — annual indexation).
-- **Resident corporations**: **27 %** flat.
-- **Non-residents selling DR property**: buyer (or notary) **withholds 1 % of sale price** as advance payment; final liability reconciled on filing — withholding is a credit, not a final tax.
+- **Individuals**: separate regime since [**Ley 30-26**](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf) (June 2026), **Código Tributario art. 296-1**; companies: ordinary income under **art. 289**, except the holding-only entities below.
+- **Individuals**: single, final **10 %** on the gain, settled within 6 months of the transfer. Main-home gain exempt if the full proceeds buy a new main home within 6 months (pro rata if partial); main-home sale by over-65s exempt (Ley 30-26 arts. 14, 16; [text](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf)).
+- **Resident corporations**: **27 %** (30 % for fiscal 2026–2028 at income of DOP 1,000,000,000 or more); entities that only hold real estate with no commercial use may opt for the 10 % ([Ley 30-26](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf) arts. 14-15).
+- **Non-residents selling DR property**: art. 296-1 taxes gains of individuals at 10 % and its text makes no residence distinction ([Ley 30-26 art. 14](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf)). CORRECTION: earlier text said the buyer or notary withholds 1 % of the sale price. The 1 % withholding found in DGII's norms applies where a company buys shares or quotas ([Norma General 07-2011](https://dgii.gov.do/legislacion/normasGenerales/Compilado%20Normas%20Generales/COMPENDIO_NORMAS_GENERALES_DGII.pdf)); one on a direct property sale is `not verified to a primary source — 2026-12-22`. DGII's [draft norm](https://dgii.gov.do/publicacionesOficiales/foroContribuyentes/Documents/Borrador-NG-Ganancia-Capital-rentas-inmobiliarias.pdf) on these gains creates no withholding (draft art. 14) and is in public forum until 19 Jan 2027 ([Aviso 18-26](https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/18-26.pdf)).
 - **Cost basis**: original acquisition price + documented improvements + inflation adjustment per DGII published indexes.
 
 ### Inheritance / estate tax — Sucesiones
 
-- **3 % flat** on the net taxable estate (after deductions). Among the **lowest in the Americas** — material for estate planning. (Ley 2569 + Ley 288-04.)
+- **3 % flat** on the net taxable estate (after deductions). Among the **lowest in the Americas** — material for estate planning. (Ley 2569 + Ley 288-04.) Since [Ley 30-26](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf) (art. 55) estates under **DOP 1,000,000** are exempt, **DOP 2,000,000** for direct-line heirs, indexed annually.
 
 ### Summary
 
@@ -175,8 +175,8 @@ For property in a CONFOTUR-registered project under **Ley 158-01 + 195-13**:
 | Transfer + notary + legal + registry (non-CONFOTUR) | **~6 % of price** |
 | Transfer + notary + legal + registry (CONFOTUR new) | **~1.5–2.5 %** |
 | ITBIS on new construction | 18 % (in developer price; explicit on invoice) |
-| Capital gains (resident individual) | up to 25 % progressive |
-| Capital gains (non-resident) | 1 % withholding + final reconciliation |
+| Capital gains (individual) | **10 %** single, final ([Ley 30-26](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf)) |
+| Capital gains (non-resident individual) | 10 % by the text of [art. 296-1](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf); 1 % advance withholding `not verified to a primary source — 2026-12-22` |
 | Estate / inheritance | **3 %** |
 
 ⚠️ Verification: request seller's last **IPI receipt** (`recibo de pago IPI`) AND their **DGII Avalúo Catastral**. Confirm CONFOTUR resolution number directly with MITUR if claimed.
@@ -191,7 +191,7 @@ Governed by **Ley 4314 + Ley 17-88** + **Reglamento del Inquilinato**. Standard 
 
 ### Long-term rental tax (resident landlord)
 
-- **Individual**: progressive PIT up to **25 %** on net rental income (gross minus 30 % standard deduction per **Código Tributario art. 314** OR documented expenses).
+- **Individual**: progressive PIT up to **25 %** on net rental income (gross minus documented expenses); for residents a **27 %** band applies above DOP 4,800,000 from fiscal 2027 ([Ley 30-26](https://www.hacienda.gob.do/wp-content/uploads/2026/06/Ley-30-26.pdf) art. 10). CORRECTION: earlier text cited Código Tributario art. 314 for a 30 % standard deduction; that article governs advance payments (Ley 30-26 art. 23), and the deduction is `not verified to a primary source — 2026-12-22`. Since 1 Jul 2026 rent paid to an individual by a withholding agent carries a **15 %** withholding on gross rent that is single and final (art. 309 as amended by Ley 30-26 art. 17; [DGII Aviso 10-26](https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/10-26.pdf)).
 - **Corporate (SA/SRL)**: **27 %** flat on net.
 - **Non-resident landlord**: **27 % withholding on gross rents** (no deduction allowed at withholding stage; deductions claimed only via DGII filing).
 - **ITBIS 18 %**: long-term residential rentals **exempt**; commercial rentals + short-term hotel-like rentals **subject**.

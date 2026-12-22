@@ -187,7 +187,7 @@
       "min_threshold": "Sponsored employment OR self-employment with Sammarinese resident-business linkage",
       "property_linked": "No",
       "pr_citizenship": "Renewable; 30-yr continuous residence to citizenship",
-      "caveats": "Italian-resident-cross-border commuter common (Rimini-Riccione 30-min); 2-property cap per foreign individual (Legge 173/2018) UNLOCKED at residence",
+      "caveats": "Italian-resident-cross-border commuter common (Rimini-Riccione 30-min); foreign citizens need prior Consiglio dei XII authorisation to buy from 1 Jan 2027 (deeds up to 31 Dec 2026: 2-property cap, no authorisation, Legge 173/2018; Consiglio Grande e Generale, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))",
       "region": "Western & Central Europe (EU/EEA)"
     },
     {
@@ -1320,7 +1320,7 @@
       "min_threshold": "**THB 500,000** savings + freelance/remote-worker proof",
       "property_linked": "No",
       "pr_citizenship": "5-yr multi-entry, 180 days/stay",
-      "caveats": "Digital-nomad targeted",
+      "caveats": "Digital-nomad targeted; since 31 Aug 2026 also needs a criminal-record certificate and proof of permanent residence",
       "region": "Asia-Pacific"
     },
     {
@@ -1833,11 +1833,11 @@
       "id": "mu-golden-visa-efmmp-act-2026",
       "country": "mu",
       "programme": "Golden Visa (EFMMP Act 2026)",
-      "status": "ENACTED 13 Aug 2026 — applications opening unconfirmed",
+      "status": "ENACTED 13 Aug 2026 — applications via EDB NELS",
       "min_threshold": "**USD 1,000,000** invested in a business activity within 12 months of issue (PRP condition, EDB Act First Schedule Part IV item 5)",
       "property_linked": "NO — residential property under the EDB property schemes explicitly excluded",
       "pr_citizenship": "Permanent Residence Permit once the USD 1M is invested; EDB: renewable 2-yr e-visa, spouse + dependent children",
-      "caveats": "Act 13 of 2026 (in force 13 Aug 2026); premium-visa tax treatment extended by Finance Act 2026 (ITA s.73B, s.74A); whether applications are open — verify with the EDB",
+      "caveats": "Act 13 of 2026 (in force 13 Aug 2026); premium-visa tax treatment extended by Finance Act 2026 (ITA s.73B, s.74A); the 12 Nov 2026 go-live is reported by KickOff Mauritius (secondary), not verified to a primary source — 2026-12-22; no processing fee (EDB Guidelines Aug 2026)",
       "region": "Africa"
     },
     {

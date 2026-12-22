@@ -107,24 +107,24 @@ Paid to the Public Registry / Judicial Greffe when the contract is passed before
 
 Paid to the Comptroller of Revenue on the transfer of shares conferring exclusive occupation rights. Same band structure as Stamp Duty (mirroring) so the regime is broadly equivalent.
 
-> **2026 one-year reform — P.93/2025, ADOPTED.** The States Assembly's **Finance (2026 Budget) (Jersey) Law** ([statesassembly.je P.93/2025](https://statesassembly.je/), debated December 2025) enacts a **one-year reduction in the higher-rate surcharge on Stamp Duty, LTT and EPTT — from +3 percentage points above the standard rate to +2 percentage points** (BTL / second-home / non-principal-residence purchases for 2026 only). Standard-rate bands unchanged. Adoption confirmed on the [gov.je 2026 budget tax summary](https://www.gov.je/TaxesMoney/IncomeTax/Technical/Guidelines/pages/2026budgetsummary.aspx) — "reduced for 2026 to 2-percentage points above the standard rate" (checked 2026-07-02).
+> **2026 reform, kept for 2027 — P.93/2025 and P.79/2026, ADOPTED.** The States Assembly's **Finance (2026 Budget) (Jersey) Law** ([statesassembly.je P.93/2025](https://statesassembly.je/), debated December 2025) enacts a **reduction in the higher-rate surcharge on Stamp Duty, LTT and EPTT — from +3 percentage points above the standard rate to +2 percentage points** (BTL / second-home / non-principal-residence purchases), first for 2026 only. Standard-rate bands unchanged. Adoption confirmed on the [gov.je 2026 budget tax summary](https://www.gov.je/TaxesMoney/IncomeTax/Technical/Guidelines/pages/2026budgetsummary.aspx) — "reduced for 2026 to 2-percentage points above the standard rate" (checked 2026-07-02). The [Finance (2027 Budget) (Jersey) Law 202-](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx), adopted by the States on 10 Dec 2026, keeps +2 percentage points for 2027 ("This reduction is kept in place for 2027", [P.79/2026 report](https://www.statesassembly.je/getmedia/c8aa082f-daa9-474c-864f-88dbf4d94f19/P-79-2026_1.pdf?ext=.pdf)); it comes into force on 1 Jan 2027 (Art. 76(2)), and [R&O.134/2026](https://www.jerseylaw.je/laws/enacted/Pages/RO-134-2026.aspx) of 10 Dec 2026 gives it immediate effect as if sanctioned and registered. The [Proposed Budget 2027–2030](https://www.gov.je/SiteCollectionDocuments/Government%20and%20administration/Proposed%20Budget%202027%20to%202030.pdf) says the longer-term position will be reviewed for the next Budget.
 
-**Both regimes use these tiered bands** per [gov.je LTT rates](https://www.gov.je/TaxesMoney/PropertyTransactionTaxes/LandTransaction/pages/landtransactiontaxrates.aspx) (verified 2026-05-27):
+**Both regimes use these tiered bands** per [gov.je LTT rates](https://www.gov.je/TaxesMoney/PropertyTransactionTaxes/LandTransaction/pages/landtransactiontaxrates.aspx) (standard and +2pp columns read 2026-12-22):
 
-| Band (£) | Standard rate (main residence) | Higher rate **2026 only** (+2pp, BTL / 2nd home) | Higher rate **2025 and prior / 2027 onward** (+3pp) |
+| Band (£) | Standard rate (main residence) | Higher rate **2026 and 2027** (+2pp, BTL / 2nd home) | Higher rate **2025 and prior** (+3pp) |
 |---|---:|---:|---:|
 | 0–50,000 | 0.5 % (min £10) | 2.5 % (min £10) | 3.5 % (min £10) |
 | 50,000–300,000 | 1.5 % | 3.5 % | 4.5 % |
 | 300,000–500,000 | 2 % | 4 % | 5 % |
 | 500,000–700,000 | 3 % | 5 % | 6 % |
-| 700,000–1,000,000 | **3 %** *(corrected — draft erratum)* | 5 % | 6 % |
+| 700,000–1,000,000 | 3.5 % | 5.5 % | 6.5 % |
 | 1,000,000–1,500,000 | 4.5 % | 6.5 % | 7.5 % |
 | 1,500,000–2,000,000 | 5.5 % | 7.5 % | 8.5 % |
 | 2,000,000–3,000,000 | 7.5 % | 9.5 % | 10.5 % |
 | 3,000,000–6,000,000 | 10 % | 12 % | 13 % |
 | Over 6,000,000 | 11 % | 13 % | 14 % |
 
-Plus a **flat £90 documentary charge** on every transaction (gov.je LTT page). The "Higher rate 2026 only" column reflects the temporary P.93/2025 reduction; the "+3pp" column reflects the standing regime that resumes from 2027 (P.93/2025 adopted as a one-year measure — gov.je 2026 budget tax summary, checked 2026-07-02). Date stamp: rates verified on gov.je as currently published 2026-05-27.
+Plus a **flat £90 documentary charge** on every transaction (gov.je LTT page). The "+2pp" column is the P.93/2025 reduction for 2026, kept for 2027 by the [Finance (2027 Budget) (Jersey) Law 202-](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx) (adopted 10 Dec 2026, in force 1 Jan 2027, given immediate effect by [R&O.134/2026](https://www.jerseylaw.je/laws/enacted/Pages/RO-134-2026.aspx)); the "+3pp" column is the earlier rate and does not return in 2027. Date stamp: standard and +2pp rates read on gov.je 2026-12-22.
 
 #### First-time-buyer relief
 
@@ -139,7 +139,7 @@ Plus a **flat £90 documentary charge** on every transaction (gov.je LTT page). 
 
 #### Enveloped Property Transaction Tax (EPTT)
 
-Where a residential property is acquired via the transfer of an entity (most commonly a Jersey company), EPTT applies at the same rate as Stamp Duty/LTT — closing the "wrap into a company to avoid SD" loophole. **EPTT higher-rate column is subject to the same 2026 +2pp / +3pp framing above.** See [gov.je EPTT factsheet](https://www.gov.je/TaxesMoney/PropertyTransactionTaxes/EnvelopedPropertyTransactionTax/Pages/FactSheet.aspx).
+Where a residential property is acquired via the transfer of an entity (most commonly a Jersey company), EPTT applies at the same rate as Stamp Duty/LTT — closing the "wrap into a company to avoid SD" loophole. **The EPTT higher rate follows the same +2pp for 2026 and 2027** (Art. 56 of the [Finance (2027 Budget) (Jersey) Law 202-](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx), adopted 10 Dec 2026). See [gov.je EPTT factsheet](https://www.gov.je/TaxesMoney/PropertyTransactionTaxes/EnvelopedPropertyTransactionTax/Pages/FactSheet.aspx).
 
 ### Recurring property taxes
 
@@ -454,9 +454,9 @@ See [`shared/visa-programs.md`](../../shared/visa-programs.md) for the cross-jur
 | Conveyancing — freehold purchase | 2,500–6,000 |
 | Conveyancing — share transfer | 1,500–3,500 |
 | Pre-purchase building survey | 800–1,800 |
-| Stamp Duty on £750k main residence | **£15,590** (standard-rate bands: 250 + 3,750 + 4,000 + 6,000 + 50k×3%=1,500 = 15,500 + £90) |
-| Stamp Duty on £1.5m main residence | **£45,590** (standard-rate bands: 15,500 + 300k×3%=9,000 + 500k×4.5%=22,500 = 45,500 + £90) |
-| Stamp Duty on £3.5m HVR house (main residence, standard-rate) | **~£198,090 est.** (band-by-band — see worked example below) |
+| Stamp Duty on £750k main residence | **£15,840** (standard-rate bands: 250 + 3,750 + 4,000 + 6,000 + 50k×3.5%=1,750 = 15,750 + £90) |
+| Stamp Duty on £1.5m main residence | **£47,090** (standard-rate bands: 14,000 to £700k + 300k×3.5%=10,500 + 500k×4.5%=22,500 = 47,000 + £90) |
+| Stamp Duty on £3.5m HVR house (main residence, standard-rate) | **~£199,590 est.** (band-by-band — see worked example below) |
 | Rented-dwellings licence application | Verify at gov.je rented-dwellings page |
 | Parish rates (mid-market home, combined Foncier+Occupier+Island-wide) | ~£500–£2,500/yr est. (per parish — verify with parish secretariat) |
 
@@ -466,13 +466,13 @@ Worked tax example (HVR principal residence, £3.5 m house) — corrected band-b
 - £250 k × 1.5 % = £3,750
 - £200 k × 2 % = £4,000
 - £200 k × 3 % = £6,000
-- £300 k × **3 %** = £9,000 *(corrected from prior 3.5 % erratum — gov.je primary band is 3 % at £700k–£1m)*
+- £300 k × 3.5 % = £10,500
 - £500 k × 4.5 % = £22,500
 - £500 k × 5.5 % = £27,500
 - £1,000 k × 7.5 % = £75,000
 - £500 k × 10 % = £50,000
 
-Subtotal: £198,000 + £90 documentary = **£198,090** est. — `verify on gov.je LTT ready-reckoner before signing`
+Subtotal: £199,500 + £90 documentary = **£199,590** est. — `verify on gov.je LTT ready-reckoner before signing`
 
 ---
 
@@ -486,7 +486,7 @@ Subtotal: £198,000 + £90 documentary = **£198,090** est. — `verify on gov.j
 - **No equivalent of HMLR title guarantee** — your advocate's title-investigation is your only assurance
 - **Probate**: separate Probate Registry for movable estate; immovable estate transmits under the `Loi sur la propriété foncière` — both lodged at the Royal Court
 - **GST 5 %** applies to many transaction services (legal fees, surveys) — factor into closing costs
-- **2026 transient regime** — LTT/SD/EPTT higher-rate surcharge dropped from +3pp to +2pp for 2026 only (P.93/2025); mortgage-interest relief gone from YA 2026; mandatory independent taxation for couples from YA 2026
+- **2026 changes** — LTT/SD/EPTT higher-rate surcharge dropped from +3pp to +2pp for 2026 (P.93/2025) and kept at +2pp for 2027 (P.79/2026, [adopted 10 Dec 2026](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx)); mortgage-interest relief gone from YA 2026; mandatory independent taxation for couples from YA 2026
 
 ---
 
@@ -526,6 +526,7 @@ Subtotal: £198,000 + £90 documentary = **£198,090** est. — `verify on gov.j
 | `Companies (Jersey) Law 1991` | [jerseylaw.je l_18_1991](https://www.jerseylaw.je/laws/current/l_30_1991) |
 | Budget 2026–2029 | [gov.je Budget 2026 PDF](https://www.gov.je/SiteCollectionDocuments/Government%20and%20administration/Budget%202026%20to%202029.pdf) |
 | States Assembly P.93/2025 (Draft Finance Law 2026) | [statesassembly.je](https://statesassembly.je/) — `verify direct URL at statesassembly.je publications/propositions/2025/p-93-2025` |
+| States Assembly P.79/2026 (Finance (2027 Budget) (Jersey) Law 202-) | [jerseylaw.je adopted text](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx) — adopted 10 Dec 2026, given immediate effect the same day by [R&O.134/2026](https://www.jerseylaw.je/laws/enacted/Pages/RO-134-2026.aspx) (read 2026-12-22) |
 | States Assembly P.19/2026 (HVR cap) | [statesassembly.je](https://statesassembly.je/) — REJECTED 26 Feb 2026; `direct URL statesassembly.je publications/propositions/2026/p-19-2026` |
 | Island Plan 2022 | [gov.je Island Plan](https://www.gov.je/PlanningBuilding/LawsRegs/IslandPlan/pages/bridgingislandplan.aspx) |
 | Parishes hub | [gov.je Parishes](https://www.gov.je/Home/Parish/pages/index.aspx) |
@@ -542,7 +543,7 @@ Subtotal: £198,000 + £90 documentary = **£198,090** est. — `verify on gov.j
 
 ✅ **Initial populated** as of 2026-05-27 (Crown Dependency standalone playbook — see `CONTRIBUTING.md` § Sub-sovereign jurisdictions). Patched 2026-05-27 to integrate independent-validation findings. Patched 2026-07-02 — HVR cap proposition P.19/2026 flipped PENDING → REJECTED (States Assembly, 26 Feb 2026).
 
-**Confidence**: MEDIUM-HIGH — tax / LTT / HVR / residential-status data sourced to gov.je primary pages and verified 2026-05-27. LTT 700k–1m band corrected (3 % standard, not 3.5 % — gov.je primary). 2026 Budget P.93/2025 (+3pp → +2pp higher-rate surcharge), HVR statutory-cap proposal P.19/2026 (rejected 26 Feb 2026), and 2026 mandatory independent taxation now integrated. Property-type and Royal-Court process verified against multiple secondary (Mourant, Viberts, Voisin) cross-referenced to jerseylaw.je primaries. **Parish rates**, **rented-dwellings licence fee**, **EPTT current band figures**, **HVR £3.5m/£1.75m thresholds (gov.je page does not expose figures — needs direct Locate Jersey lookup)**, **Voisin 2018 PDF staleness**, and **2026-specific allowance refresh** marked as `verify` placeholders — primary URL given.
+**Confidence**: MEDIUM-HIGH — tax / LTT / HVR / residential-status data sourced to gov.je primary pages and verified 2026-05-27. LTT 700k–1m band corrected (3.5 % standard, 5.5 % at +2pp — gov.je rates page, read 2026-12-22). 2026 Budget P.93/2025 (+3pp → +2pp higher-rate surcharge, kept for 2027 by P.79/2026, adopted 10 Dec 2026), HVR statutory-cap proposal P.19/2026 (rejected 26 Feb 2026), and 2026 mandatory independent taxation now integrated. Property-type and Royal-Court process verified against multiple secondary (Mourant, Viberts, Voisin) cross-referenced to jerseylaw.je primaries. **Parish rates**, **rented-dwellings licence fee**, **EPTT current band figures**, **HVR £3.5m/£1.75m thresholds (gov.je page does not expose figures — needs direct Locate Jersey lookup)**, **Voisin 2018 PDF staleness**, and **2026-specific allowance refresh** marked as `verify` placeholders — primary URL given.
 
 **Last verified**: 2026-07-02 (Public Registry fee schedule and drainage department corrected 2026-09-18 per courts.je + gov.je). Rental / tax / visa tracker entries re-checked 2026-09-24 (October and November regwatch waves, the November wave run early; see shared/regulatory-watch.md). Rental / tax tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md).
 
@@ -560,7 +561,7 @@ Subtotal: £198,000 + £90 documentary = **£198,090** est. — `verify on gov.j
 
 **Regulatory-watch entries to seed on PR merge** (none currently exist for JE in [`shared/regulatory-watch.md`](../../shared/regulatory-watch.md) — verified empty 2026-05-27):
 
-1. **JE LTT/SD/EPTT higher-rate surcharge +3pp → +2pp (one-year, 2026)** — Tier-2, effective 1 Jan 2026 (P.93/2025 adopted — gov.je 2026 budget tax summary), source `statesassembly.je P.93/2025`, revisit cadence 12 months. Affected playbook sections: `--tax` (Property-transaction taxes), `--rental` (BTL implications), `--foreign-buyer` (HVR cost computation).
+1. **JE LTT/SD/EPTT higher-rate surcharge +3pp → +2pp (2026, kept for 2027)** — Tier-2, effective 1 Jan 2026 (P.93/2025 adopted — gov.je 2026 budget tax summary; kept for 2027 by P.79/2026, [adopted 10 Dec 2026](https://www.jerseylaw.je/laws/pending/Pages/Finance%282027Budget%29Law202-_ADOPTED.aspx)), source `statesassembly.je P.93/2025`, revisit cadence 12 months. Affected playbook sections: `--tax` (Property-transaction taxes), `--rental` (BTL implications), `--foreign-buyer` (HVR cost computation).
 2. **JE HVR statutory-cap proposition P.19/2026 (REJECTED 26 Feb 2026)** — no cap enacted; Tier-3, revisit 2026-10-01 for any revived proposal, source `statesassembly.je P.19/2026`. Affected sections: `--foreign-buyer` (HVR), `--visa`.
 3. **JE Mortgage Interest Tax Relief — final phase-out** — Tier-2, last tax year of relief is 2025; relief gone from YA 2026, source `gov.je 2025 tax allowances` + BBC. Affected sections: `--tax` (Income tax), `--rental` (landlord net-of-mortgage compute), `--finance`.
 4. **JE Mandatory independent taxation for all married couples (including HVRs)** — Tier-2, effective YA 2026, source `gov.je HVR tax page`. Affected sections: `--tax` (Income tax), `--foreign-buyer` (HVR).

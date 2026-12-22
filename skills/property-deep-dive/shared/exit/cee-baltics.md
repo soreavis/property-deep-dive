@@ -46,7 +46,7 @@
 - **MLS**: no; Njuškalo + Crozilla
 - **Sell-side**: CGT 24% if sold <2 yrs (exempt after); commission 2-3%+VAT
 - **Liquidity**: 🟢 MEDIUM-HIGH coast (Adriatic, Dalmatia); MEDIUM Zagreb; 🔴 LOW inland Slavonia
-- **Quirks**: Cadastre vs land registry mismatches still drag (legacy, gradually resolved); foreign-buyer reciprocity rules; agricultural land 10-yr lock for non-EU
+- **Quirks**: Cadastre vs land registry mismatches still drag (legacy, gradually resolved); foreign-buyer reciprocity rules; agricultural land closed to non-EU/EEA buyers unless a treaty or special law provides otherwise, inheritance under reciprocity only (Zakon o poljoprivrednom zemljištu Art. 2(2)–(3), [NN 20/2018](https://narodne-novine.nn.hr/clanci/sluzbeni/2018_03_20_402.html); the ban on EU and EEA buyers ended on 30 Jun 2023, [Decision (EU) 2020/787](https://www.legislation.gov.uk/eudn/2020/787))
 
 ## 🇪🇪 Estonia
 - **DOM**: Tallinn ~50-80 / Tartu ~70 / national ~100
