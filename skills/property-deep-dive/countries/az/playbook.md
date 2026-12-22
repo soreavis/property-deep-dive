@@ -379,10 +379,10 @@ A 200 m² Baku Sahil flat, AZN 1.2 million market value, cadastral value AZN 800
 ### Climate change projections (MENR 4th National Communication 2021)
 
 - Mean annual temperature: +1.0–1.5 °C since 1961; +1–4 °C (RCP4.5) or +2.5–6 °C (RCP8.5) projected for 2071–2098 against 1971–2000; Mil-Mughan + Kura-Aras lowlands warming faster
-- Annual precipitation: regional shift — south + east drier (Salyan, Imishli, Mil-Mughan), Greater Caucasus wetter + flood-prone
+- Annual precipitation by 2071–2100 against 1985–2014 ([National Adaptation Plan 2024](https://unfccc.int/sites/default/files/resource/2024_NAP_Azerbaijan.pdf)): 5–30 mm less in Aran, 10–55 mm less in the south; more in the Greater Caucasus highlands, by 70–105 mm (RCP4.5) or up to 150 mm (RCP8.5)
 - Drought: eastern + central AZ (Aran economic region) projected drier; cotton + wheat agriculture under stress
 - Caspian sea-level: 2010–2024 declining ~1m → coastal infrastructure mismatch (port silting, beach loss, sewer outfalls); long-run trajectory uncertain
-- Heat: Baku summer days > 35 °C projected to triple by 2050 (MENR 2024); urban heat island Baku CBD pronounced
+- Heat: Baku days of 35 °C and above projected at 25–39 per summer in 2041–2070 (RCP4.5), against 3 in 1961–1990 and about 12 in 1991–2020 (365 days over 30 summers) ([4th National Communication 2021](https://unfccc.int/documents/299472)); urban heat island Baku CBD pronounced
 - **Climate Resilience Strategy 2024** (Cabinet Decision; verify current at eco.gov.az)
 - AZ NDC: 35 % GHG reduction by 2030 vs 1990; LT-LEDS: net zero by 2060, conditional on international finance (submitted to the UNFCCC on 4 Nov 2026)
 
