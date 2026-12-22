@@ -222,7 +222,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
 |---|---|
 | **2025 (current)** | **10 % flat** for residents (worldwide income); 10 % for non-residents on KZ-source employment; 5–20 % for non-resident other income |
 | **From 1 Jan 2026 (new Tax Code)** | **10 % up to 8,500 MCI/year; 15 % above** for residents — progressive scale, applies to rental + capital gains + other income |
-| Non-resident employment income | 10 % flat (unchanged) |
+| Non-resident employment income | 10 % flat in 2025; from 1 Jan 2026 10 % up to 8,500 MCI, 15 % above (Arts 682(1)(8), 692(3)) |
 
 - **MCI 2025**: **KZT 3,932** (Monthly Calculation Index — base unit for tax, fees, social benefits; revised annually)
 - 8,500 MCI 2025 = **KZT 33,422,000** (~$70k) — bracket trigger
@@ -278,7 +278,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
    - Simplified for low-income occasional landlords
    - Source: [Moore Kazakhstan tax 2025 changes](https://kazakhstan.moore-global.com/tax-legislation-changes-effective-from-2025/)
 
-> The **patent regime (1 % of gross)** was the canonical low-tax path for a single-property foreign landlord with PRP until 2025, but the new Tax Code has no patent regime from 1 Jan 2026: patent IEs were deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime (4 %; maslikhats may move it by up to 50 %), which also needs IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) filings (Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru)). The **Form 270.00 PIT path (10 %)** is simpler administratively (annual return only).
+> The **patent regime (1 % of gross)** was the canonical low-tax path for a single-property foreign landlord with PRP until 2025, but the new Tax Code has no patent regime from 1 Jan 2026: patent IEs were deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime (4 %; maslikhats may move it by up to 50 %), which also needs IE registration via [eGov](https://egov.kz/cms/en/psc-services) + [E-Salyq Business](https://kgd.gov.kz/en) filings (Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru)). For a tax resident the **Form 270.00 PIT path (10 %, 15 % above 8,500 MCI)** is simpler administratively (annual return only); a non-resident landlord pays 20 % of the gross rent (see above).
 
 ### Short-term rentals (STR / Airbnb / Booking)
 
@@ -286,7 +286,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
 
 #### Tax classification
 
-- **Individual operating informally**: 10 % PIT on net rental + risk of being reclassified as "entrepreneurial activity" (предпринимательская деятельность) → triggers IE registration + retroactive penalty
+- **Individual operating informally**: 10 % PIT on net rental for tax residents + risk of being reclassified as "entrepreneurial activity" (предпринимательская деятельность) → triggers IE registration + retroactive penalty
 - **IE under Patent (1 %)**: worked for STR if cap respected, until 2025; no patent regime from 1 Jan 2026 (new Tax Code)
 - **IE under Simplified (3 %; 4 % from 1 Jan 2026 under the new Tax Code; maslikhats may move it by up to 50 %)**: works for STR with employees / higher turnover (2026 data, source Ministry of Finance Q&A, [gov.kz](https://www.gov.kz/org/minfin/documents/details/1030415?lang=ru))
 - **VAT registration**: threshold reduced from **20,000 MCI → 10,000 MCI** from 1 Jan 2026 under the new Tax Code (was ~KZT 78.6 M / ~$164k at 2025 MCI) — VAT standard rate now **16 %** (raised from 12 % on 1 Jan 2026) (2026-07-02 verified, source [eGov.kz Tax Code Q&A](https://egov.kz/cms/en/information/help/tax_code))
@@ -315,7 +315,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
 
 For an Almaty Bostandyk 2-bed (70 m², asking KZT 55 M / ~$115k) under STR:
 
-| Option | Annual gross (est.) | Net (Patent IE 1 %, 2025 and earlier: no patent regime from 1 Jan 2026) | Net (PIT 10 %) |
+| Option | Annual gross (est.) | Net (Patent IE 1 %, 2025 and earlier: no patent regime from 1 Jan 2026) | Net (PIT 10 %, for tax residents) |
 |---|---:|---:|---:|
 | Long-term, KZT 280,000/month | KZT 3.36 M (~$7.0k) | KZT 3.33 M (~$6.9k) | KZT 3.0 M (~$6.3k) |
 | STR 60 % occupancy × KZT 18,000/night | ~KZT 3.94 M (~$8.2k) | ~KZT 3.90 M | ~KZT 3.55 M |
