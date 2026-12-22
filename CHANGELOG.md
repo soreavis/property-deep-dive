@@ -104,6 +104,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Canada's buyer ban extended, Dutch box 3 reform enacted ([#757](https://github.com/soreavis/property-deep-dive/pull/757)) — by @soreavis
 
+- fix(regwatch): San Marino buyer permit returns, Irish Finance Act signed ([#759](https://github.com/soreavis/property-deep-dive/pull/759)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
