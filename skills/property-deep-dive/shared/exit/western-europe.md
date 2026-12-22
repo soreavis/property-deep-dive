@@ -128,7 +128,7 @@
 - **Contract**: sole agency 8-12 weeks
 - **MLS**: no MLS; Daft.ie + MyHome.ie de-facto duopoly, good transparency
 - **Discount**: -2 to +5% vs asking; bidding common Dublin
-- **Sell-side**: CGT 33% on gain (PPR exemption primary); BER cert mandatory; commission 1-2.5%
+- **Sell-side**: CGT 31% on gain for disposals on or after 7 Oct 2026, 33% before ([Finance (No. 2) Act 2026](https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf) s.41); development land stays at 33% (PPR exemption primary); BER cert mandatory; commission 1-2.5%
 - **Liquidity**: 🟢 HIGH Dublin commuter belt; 🟠 MEDIUM rest
 - **Quirks**: Severe stock shortage = strong seller's market; **gazumping legal** until contracts exchanged; sealed-bid common above €750k
 

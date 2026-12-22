@@ -214,7 +214,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
 - **Resident individual**, residential immovable held **≥ 2 years** from registration date: **EXEMPT** from PIT on gain — holding period raised from 1 year to 2 years by the new Tax Code for **ownership rights registered from 1 Jan 2026**; rights registered before that date keep the old **1-year** period ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 382(5), 383(1), 841 and 842) (2026-12-22 verified)
 - **Held < 2 years** (< 1 year if the right was registered before 1 Jan 2026) AND sold at a gain: gain taxed at progressive PIT (10 % up to 8,500 MCI ≈ KZT 36.8 M for 2026, 15 % above; [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 363 and 842, [2026 MCI KZT 4,325](https://old.adilet.zan.kz/rus/docs/Z2500000239)). No gain → no tax regardless of holding period
 - **Non-resident individual** sale of KZ-located residential (any holding period): **15 % flat** on the gain, withheld by the buyer (private individuals included), or on the full sale price if the seller does not document the acquisition cost ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) Arts 682(1), 687, 692(9)). 20 % rate if non-resident is from a tax-haven jurisdiction (Art. 682(2))
-- **Capital gains general rate** (other property types, securities, etc.): **15 %** (resident or non-resident)
+- **Capital gains general rate** (other property types, securities, etc.): **15 %** for non-residents (Art. 682(1)); residents pay the 10 % / 15 % scale (Art. 363)
 
 ### Personal income tax — general (Tax Code Art. 320)
 
@@ -257,7 +257,7 @@ Under the [Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force si
    - Annual filing on **Form 270.00** by **15 September** year+1; payment by 25 September year+1
    - Example: Almaty 2-bed flat at KZT 300,000/month → KZT 3.6 M annual income → **KZT 360,000 PIT (~$750/year at 480 KZT/USD)**
    - Source: [BCC Bank — How to legally rent out an apartment](https://www.bcc.kz/en/bcc-journal/rent-out-apartment/)
-   - **Non-resident landlord**: **10 %** WHT on KZ-source rental (Tax Code Art. 644)
+   - **Non-resident landlord**: **20 %** of the gross rent, no deductions ([Tax Code](https://old.adilet.zan.kz/rus/docs/K2500000214) in force since 1 Jan 2026, Arts 679(1)(16), 682(1)(1), 692(1)). A legal entity or individual entrepreneur paying the rent withholds it (Art. 692(9)); if the tenant is a private individual, the landlord pays it himself (Art. 695) (2026-12-22 verified)
 
 2. **Patent regime (Патент)** — **2025 and earlier; no patent regime under the new Tax Code from 1 Jan 2026** (patent IEs deregistered automatically on 1 Mar 2026 unless they notified the simplified-declaration regime) — for individual entrepreneur (IE / ИП / Жеке кәсіпкер) operating without employees:
    - **1 % of gross income** + minimal social contributions
