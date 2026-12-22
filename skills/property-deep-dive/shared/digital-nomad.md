@@ -57,7 +57,7 @@ For the property's country, return:
 | **BR** | VITEM XIV — Digital Nomad | US$1,500/mo OR US$18,000 savings | 1-yr renewable once (max 2 yrs) | |
 | **AL** | Unique Permit (Digital Nomad / Self-Employed) | 32,000 ALL/mo (~€385) OR 300,000 ALL (~€3,614) deposit | 1-yr renewable up to 5× (max 6 yrs) | Law 79/2021 |
 | **JP** | Digital Nomad Visa | JPY 10M/yr income proof (~US$65k) | 6 months (NOT renewable in-country; not residency) | Launched Apr 2024; treaty-country nationals only |
-| **TH** | DTV (Destination Thailand Visa) | THB 500k savings (~US$14k) + remote-employer / freelance proof | 5-yr multi-entry; 180 days/stay (extendable +180) | Launched mid-2024; replaces tourist-visa workarounds |
+| **TH** | DTV (Destination Thailand Visa) | THB 500k savings (~US$14k) + remote-employer / freelance proof + criminal-record certificate + proof of permanent residence ([since 31 Aug 2026](https://london.thaiembassy.org/en/content/adjustment-of-supporting-docdtv?cate=5d6636c215e39c3bd0006cb5)) | 5-yr multi-entry; 180 days/stay (extendable +180) | Launched mid-2024; replaces tourist-visa workarounds |
 | **CO** | Migrante V — Visitante remote-worker | COP 5.25M ≈ US$1,671/mo (3× the 2026 SMMLV COP 1,750,905 at TRM 3,144.14 — computed) | 2 yrs (renewable) | Decreto 1209/2022 |
 | **UY** | Digital Nomad Visa (Decreto 162/023) | ~US$1,500/mo income claim (declarative) | Initial 6 months → 1-yr extension | Live since 2023 |
 | **CL** | Visa de Residencia Temporaria (DN sub-category) | No fixed threshold; remote-work contract required | 1-yr renewable | Used as DNV in practice |

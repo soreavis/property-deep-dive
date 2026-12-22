@@ -13,7 +13,7 @@ ISO2: `ma`. Status: ✅ Fully populated (researched 2026-05).
 - **Admin levels**: 12 régions → 75 provinces/préfectures → 1,538 communes (urban + rural)
 - **Major reforms tracked**:
   - **Loi 39-08** (2011) Code des droits réels — modernised real-rights law
-  - **Loi de finances 2018**: TPI exemption period extended from 6 to 10 years for secondary residences
+  - **Loi de finances 2023**: TPI main-home exemption period cut from 6 to 5 years; TPI rate unified at 20 % ([DGI circular 733](https://www.finances.gov.ma/Publication/dgi/2023/NoteCirculaireN733-2023.pdf))
   - **2020 Bank Al-Maghrib FX band widening** ±5 % (matters for repatriation timing)
   - **Loi de finances 2024**: confirmed registration duty 4 % standard; specific rates for social/affordable housing
   - **OECD onboarding programme** (Morocco accession discussions advanced 2023–2025; not yet a member as of 2026)
@@ -32,10 +32,10 @@ Morocco is **mostly permissive** for foreign buyers — but the **title status o
 | **Titré (immatriculé)** | عقار محفظ / *immatriculé / titre foncier (TF)* | ✅ YES | Full Torrens title, ANCFCC-registered with unique TF number (e.g., `12345/12`). Indefeasible once registered. **Default safe choice.** |
 | **En cours d'immatriculation** | في طور التحفيظ | ⚠️ CAUTION | Réquisition d'immatriculation filed, not yet finalised. Foreigners can buy but title not yet bullet-proof; opposition period may still be open (3 months from publication). |
 | **Non-titré (melkia / moulkia)** | الملكية / *melkia* | ⚠️ DO NOT BUY without first triggering immatriculation | Customary deed established by adoul (Islamic notary) + 12 witnesses. Older medina riads, rural land. Foreigners legally can buy but transfer registration is fragile — chain-of-title disputes common. |
-| **Habous (waqf)** | الأحباس / *habous* | ❌ NO | Religious endowment under **Ministry of Habous and Islamic Affairs** (`https://www.habous.gov.ma`). Cannot be sold to non-Muslims under Sharia interpretation; rarely sold to Muslims either (usually only long-lease / bail emphytéotique). Affects parcels in old medinas (Fès, Marrakech, Salé). |
-| **Collectif (terres collectives)** | الأراضي الجماعية | ❌ NO (without conversion) | Tribal/community land (Soulaliyat regime, Loi 62-17 of 2019). Cannot be alienated to non-tribe-members without a melk-conversion process via Ministry of the Interior. |
+| **Habous (waqf)** | الأحباس / *habous* | ❌ NO | Religious endowment under **Ministry of Habous and Islamic Affairs** (`https://www.habous.gov.ma`). Can be disposed of only under the [Code des habous](https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7488-bis_Fr.pdf) (art. 51): public habous leaves the endowment by exchange, in cash or in kind, through the Habous administration; the Code sets no rule on the buyer's religion. Affects parcels in old medinas (Fès, Marrakech, Salé). |
+| **Collectif (terres collectives)** | الأراضي الجماعية | ❌ NO | Tribal/community land (Soulaliyat regime, Loi 62-17 of 2019). Can be ceded only in the cases [Law 62-17](https://www.sgg.gov.ma/BO/FR/2873/2023/BO_7258_Fr.pdf) allows, otherwise the sale is void (art. 15): to State bodies, other such collectivities, or public or private operators, always with the approval of the central tutelage council (art. 20). |
 | **Domaine privé de l'État** | ملك الدولة الخاص | ⚠️ Specific procedure | State-owned land sometimes sold via call-for-tender (SMIT, AMDIE). Foreigners can participate. |
-| **Agricultural land outside urban perimeter** | الأراضي الفلاحية | ❌ NO for foreigners directly | Dahir of 1973 (still in force) restricts foreign acquisition of *agricultural* land outside urban perimeters. Workarounds: (a) **Vivendi authorisation** from Ministry of Interior (rarely granted, project-specific); (b) Moroccan-controlled SCI (foreigner ≤ 49 % shares, Moroccan partner ≥ 51 %); (c) buy parcel that has been formally reclassified urban/touristique (verify in **Plan d'Aménagement** at the commune). Source: Dahir 1-73-645 of 23 April 1975 + Circular MIB 2019. |
+| **Agricultural land outside urban perimeter** | الأراضي الفلاحية | ❌ NO for foreigners directly | Dahir of 1973 (still in force) restricts foreign acquisition of *agricultural* land outside urban perimeters. Workarounds: (a) **attestation de vocation non agricole (AVNA)** from the region's Wali, project-specific and provisional until the project is built ([Sotheby's Morocco](https://sothebysrealty.ma/fr/how-to-buy-i-fr-i-en-zone-rurale), secondary); (b) Moroccan-controlled SCI (foreigner ≤ 49 % shares, Moroccan partner ≥ 51 %): not verified to a primary source — 2026-12-22, and the same guide counts any company not wholly Moroccan-owned as foreign; (c) buy parcel that has been formally reclassified urban/touristique (verify in **Plan d'Aménagement** at the commune). Source: Dahir 1-73-645 of 23 April 1975 + Circular MIB 2019. |
 
 ### Key verification steps before signing
 
@@ -48,7 +48,7 @@ Morocco is **mostly permissive** for foreign buyers — but the **title status o
 2. **If "non titré" appears**: do not proceed without first launching **réquisition d'immatriculation** (typical 6–24 months, costs ~3,000–10,000 MAD + survey). Have your *adoul* or *notaire* drive this.
 3. **If parcel is rural / agricultural**: pull the **Plan d'Aménagement Communal** at the commune to confirm urban/touristique reclassification BEFORE offer. If not reclassified → not buyable for foreigners.
 4. **If habous suspected** (old medina, religious district): walk away. Don't try to "structure around it."
-5. **If collectif**: walk away unless you have a Moroccan partner running the conversion process.
+5. **If collectif**: walk away; a sale outside the cases in [Law 62-17](https://www.sgg.gov.ma/BO/FR/2873/2023/BO_7258_Fr.pdf) is void (art. 15).
 
 ### Office des Changes — mandatory currency repatriation mechanics
 
@@ -77,7 +77,7 @@ This is the second-biggest foreign-buyer trap. Get it right at *purchase*: only 
 
 ### Confidence
 
-**HIGH** for the four-regime decision tree (Loi 14-07 + Dahir 1913 are stable primary sources; **IGOC 2026** is the current consolidated FX rulebook in force 1 Jan 2026, replacing prior Instruction format). **MEDIUM** for the agricultural-land workaround details (Vivendi authorisations are case-by-case and the Ministry of Interior does not publish granular decision criteria).
+**HIGH** for the four-regime decision tree (Loi 14-07 + Dahir 1913 are stable primary sources; **IGOC 2026** is the current consolidated FX rulebook in force 1 Jan 2026, replacing prior Instruction format). **MEDIUM** for the agricultural-land workaround details (AVNA certificates are case-by-case).
 
 ---
 
@@ -203,8 +203,8 @@ Source: aggregated from Mubawab + Sarouty + agency listings, Q1–Q2 2025. For *
 - **Headline rate**: **20 %** on net gain (sale price − acquisition cost − works − inflation coefficient)
 - **Minimum tax**: **3 %** of sale price (acts as a floor when net gain low/negative)
 - **Exemptions**:
-  - **Primary residence held ≥ 5 years** (reduced from 6 years by LdF 2024; **sale-price ceiling 4,000,000 MAD** above which the exemption no longer applies; 1-year post-departure grace window): full exemption (2026-05-27 verified, source demarchesmaroc.com + expertisium.ma + valfoncier.ma + LdF 2024 dispositions)
-  - **Secondary residence held ≥ 10 years** (raised from 6 to 10 years by Loi de finances 2018, retained 2024 LdF — verify current at DGI)
+  - **Primary residence held ≥ 5 years** (reduced from 6 years by LF 2023; not rented or used professionally; 1-year grace window after moving out): exempt. If the sale price is above **4,000,000 MAD**, a 3 % minimum applies to the part above that amount (2026 data, source [CGI 2026](https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf) art. 63-II-B and 144-II)
+  - **Secondary residence**: no holding-period exemption in [CGI 2026](https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf) art. 63. Sales totalling up to 140,000 MAD in a calendar year are exempt, 200,000 MAD for sales from 1 Jan 2027 ([LF 2027, BO 7568 bis](https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7568-bis_Ar.pdf))
   - First sale of a low-cost social housing under conditions
 - **Inflation coefficient (coefficient de réévaluation)** published annually by DGI — increases the deductible acquisition cost
 - **Declaration**: within 30 days of the deed, via DGI portal (Simpl-TPI online filing)
@@ -221,7 +221,7 @@ Sale 2026 of a Marrakech apartment held 8 years:
 - TPI 20 %: **60,000 MAD**
 - Minimum 3 % of sale: 75,000 MAD
 - **TPI due: 75,000 MAD** (the 3 % floor binds)
-- 8 years < 10-year exemption for secondary → no exemption available
+- Secondary home: no holding-period exemption, whatever the years held
 
 ### Other taxes worth knowing
 
@@ -233,7 +233,7 @@ Sale 2026 of a Marrakech apartment held 8 years:
 ### Future risk
 
 - DGI publishes the **Référentiel des prix de l'immobilier** to set minimum tax bases; periodic updates (latest national update 2022–2023) raise effective registration tax even when listing price is honest. Expect another upward adjustment cycle.
-- TPI exemption thresholds have moved once (6 → 10 years for secondary, 2018). Could move again.
+- The TPI main-home period moved in 2023 (6 → 5 years, [DGI circular 733](https://www.finances.gov.ma/Publication/dgi/2023/NoteCirculaireN733-2023.pdf)) and the small-sales threshold moves on 1 Jan 2027 (140,000 → 200,000 MAD, [LF 2027](https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7568-bis_Ar.pdf)). Could move again.
 - Verify all rates at `https://www.tax.gov.ma` and the current **Loi de Finances** before relying.
 
 ---
@@ -522,7 +522,7 @@ Net yields after TPI + management + maintenance + commune taxes typically 50–6
 - **Title-status > location > price**: a 30 % discount on a non-titré melkia parcel may cost 3 years of immatriculation procedure and a chain-of-title dispute. **Always start with the extrait de la conservation foncière.** (See Foreign buyer eligibility § four-regime decision tree.)
 - **Riad médina restoration permits**: heritage-zone parcels (Marrakech, Fès, Essaouira, Tétouan) require **autorisation de restauration** from the Ministère de la Culture in addition to the commune's permit. Façade modifications, structural changes, even paint colours can be refused. Restoration timelines 12–36 months realistic.
 - **Riverbank (oued) zoning**: flash-flood corridors in High Atlas valleys + interior cities. Plan d'Aménagement should mark **zone non aedificandi** along oueds. Verify before any rural / valley purchase. (See `--risks` § Flood.)
-- **Habous parcels in old medinas**: cannot be sold to non-Muslims; bail emphytéotique (long lease) is the only structure — but resale + repatriation rights are weaker than freehold. (See Foreign buyer eligibility § habous row.)
+- **Habous parcels in old medinas**: no ordinary sale to any buyer, only an exchange through the Habous administration (Code des habous); under a lease, resale + repatriation rights are weaker than freehold. (See Foreign buyer eligibility § habous row.)
 - **Agricultural land trap**: Dahir 1973 restriction on foreign acquisition outside urban perimeters. Even an SCI must be Moroccan-controlled for agri parcels. Many "country property" listings (Atlas valleys, Souss plain) are agri-classified — verify the Plan d'Aménagement reclassification status.
 - **Foreign-currency financing at purchase**: skip it = no garantie de transfert. Sale proceeds of a non-resident foreign seller then leave only through a compte convertible à terme in four annual 25 % tranches; rental income stays payable to non-resident foreigners (IGOC 2026).
 - **Infrastructure variation outside major cities**: water + sewer + reliable electricity + fibre internet drop sharply outside the Casablanca–Rabat–Marrakech–Tangier–Agadir axis. Don't assume EU norms in interior small towns.
@@ -573,7 +573,7 @@ Net yields after TPI + management + maintenance + commune taxes typically 50–6
 ## Quirks to know
 
 - **Adoul vs notaire (mentioned above)**: foreigners always use notaire public for titré purchases.
-- **Hbous permission impossibility**: don't try to "structure around" habous parcels for non-Muslim acquisition — the Sharia-derived inalienability is the regulator's enforcement basis, and the Ministry of Habous does not negotiate.
+- **Hbous permission impossibility**: don't try to "structure around" habous parcels — the Code des habous (art. 51) allows disposal only by its own procedures, whoever the buyer is.
 - **French-civil-law transfer process**: similar to France in general structure (compromis → délai de rétractation → acte authentique → registration), but the Moroccan equivalent is **compromis de vente → délai (often 60–90 days for the foreign-currency transfer and the bank's settlement justificatif) → acte de vente notarié → enregistrement DGI → inscription ANCFCC**. Total timeline 3–6 months typical.
 - **Compromis de vente ≠ binding under all circumstances**: even after compromis, sellers can sometimes withdraw without the same penalties as in France. Negotiate a **clause pénale** (penalty clause) and substantial **arrhes** (earnest money) explicitly held by the notary in séquestre.
 - **Plomb (lead pipes) + amiante (asbestos) in pre-1980 buildings** — common, no statutory diagnostic; commission your own.
@@ -628,5 +628,5 @@ Net yields after TPI + management + maintenance + commune taxes typically 50–6
 
 ✅ **Fully populated** as of 2026-05-01.
 **Coverage check**: Foreign buyer eligibility (4-regime decision tree + Office des Changes mechanics), pricing, traffic, tax, rental, work, risks, mains all have primary government sources or transparent estimates with calibration.
-**Confidence**: HIGH for the title/regime framework + tax base rates + ANCFCC/Office des Changes process (all primary state agencies, multi-source). MEDIUM for short-let regulation (fragmented, in transition, enforcement uneven) and price benchmarks (listing-derived est. ranges, not transaction-data-grade). LOW only for the agricultural-land Vivendi authorisation specifics (case-by-case, no published criteria).
+**Confidence**: HIGH for the title/regime framework + tax base rates + ANCFCC/Office des Changes process (all primary state agencies, multi-source). MEDIUM for short-let regulation (fragmented, in transition, enforcement uneven) and price benchmarks (listing-derived est. ranges, not transaction-data-grade). LOW only for the agricultural-land AVNA specifics (case-by-case, no published criteria).
 **Last verified**: 2026-05-27 (validation sweep — droit d'enregistrement terrains nus 5% (CGI art. 133-I-B, LdF 2024); TPI primary-residence exemption 5 yrs + 4M MAD ceiling; IGOC 2026 in force 1 Jan 2026; CFC corporate-tax rate and basin-agency count corrected 2026-09-18 per CGI 2026 + ABHSHOD). Risks tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Foreign-buyer / risks tracker entries re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md).

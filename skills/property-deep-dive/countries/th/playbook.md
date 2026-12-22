@@ -212,7 +212,7 @@ Foreigners **cannot own land freehold in Thailand**. The Land Code BE 2497 (1954
 
 **Primary statute**: Land and Building Tax Act BE 2562 (2019), effective 1 January 2020. Royal Gazette Vol 136, Special Part 30 ก, 12 March 2019. Replaced the old House and Land Tax (1932) and Local Development Tax (1965). Administered by **local administrative organizations** (อปท. — municipalities/subdistrict councils) and the **Bangkok Metropolitan Administration** for BMA-area parcels.
 
-**Tax base**: appraised value (ราคาประเมิน) per the Treasury Department, NOT market value (typically 30–60% of market in Bangkok). Lookup: `https://assessprice.treasury.go.th/`
+**Tax base**: appraised value (ราคาประเมิน) per the Treasury Department, NOT market value (typically 30–60% of market in Bangkok). The BE 2566–2569 appraisal accounts stay in use through 31 Dec 2027; new accounts start 1 Jan 2028 ([Thung Khwai Kin municipality](https://www.tungkhwaikin.go.th/news_detail.php?hd=1&id=5170) citing the Treasury Department; the order itself not verified to a primary source — 2026-12-22). Lookup: `https://assessprice.treasury.go.th/`
 
 **Rate ceilings under the Act** (the 2019 statute caps; actual rates set by Royal Decree, currently the rates below):
 
@@ -224,7 +224,7 @@ Foreigners **cannot own land freehold in Thailand**. The Land Code BE 2497 (1954
 | **Other (commercial, industrial)** | 0.30–0.70 % | Hotel, retail, office, warehouse |
 | **Vacant / unused** (ที่ดินรกร้างว่างเปล่า) | 0.30–0.70 % | Increases by 0.30 percentage points every 3 years up to a 3% ceiling |
 
-**Current effective rates (Royal Decree 2563/2020, extended; for 2026/BE 2569 NO across-the-board Royal Decree reduction was issued — full statutory rates apply; verify the 2027/BE 2570 decree via Royal Gazette)**:
+**Current effective rates ([Royal Decree BE 2564/2021](https://ratchakitcha.soc.go.th/documents/17190183.pdf), for tax years from BE 2565/2022; for 2026/BE 2569 NO across-the-board Royal Decree reduction was issued — full rates apply; no 2027/BE 2570 reduction decree found as of 2026-12-22, not verified to a primary source — 2026-12-22)**:
 
 | Appraised value bracket (residential primary, owner-occupied) | Rate |
 |---|---|
@@ -240,9 +240,9 @@ Foreigners **cannot own land freehold in Thailand**. The Land Code BE 2497 (1954
 | 75,000,001–100,000,000 | 0.05 % |
 | > 100,000,000 | 0.10 % |
 
-**Temporary reductions**: the Cabinet has issued Royal Decrees reducing the effective rate for specific years, but these were **episodic, not an automatic annual renewal** (90% reduction 2020–2021 COVID; ~15% reduction 2023; **none for 2026/BE 2569** — the pandemic-era discounts have expired and full statutory rates apply). **As of 2026-07-02 no across-the-board Royal Decree reduction was issued for the 2026 tax year.** Verify any 2027/BE 2570 decree and the four-year rate/threshold-review Gazette notice due late 2026 at `https://resolution.soc.go.th/` and the Royal Gazette (2026-07-02 verified, source: LEX Bangkok / Dansiam Property / Thailand Law Online 2026).
+**Temporary reductions**: the Cabinet has issued Royal Decrees reducing the effective rate for specific years, but these were **episodic, not an automatic annual renewal** (90% reduction 2020–2021 COVID; ~15% reduction 2023; **none for 2026/BE 2569** — the pandemic-era discounts have expired and full statutory rates apply). **As of 2026-07-02 no across-the-board Royal Decree reduction was issued for the 2026 tax year.** No 2027/BE 2570 reduction decree was found as of 2026-12-22 ([Cleemo](https://cleemo.com/th/blog/thailand-real-estate-changes-2027-transfer-fee-land-tax), secondary; not verified to a primary source — 2026-12-22). Verify any later BE 2570 decree and the four-year rate/threshold-review Gazette notice due late 2026 at `https://resolution.soc.go.th/` and the Royal Gazette (2026-07-02 verified, source: LEX Bangkok / Dansiam Property / Thailand Law Online 2026).
 
-**Filing**: bills are issued by the local authority (กทม. for Bangkok, municipal/SAO elsewhere) by April; pay by August (penalty 1 %/month after due). Source: Ministry of Interior `https://www.moi.go.th/` and Department of Local Administration (DOLA) `https://www.dla.go.th/`.
+**Filing**: bills are issued by the local authority (กทม. for Bangkok, municipal/SAO elsewhere) by end-April 2027 and payment is due by end-June 2027, or in three instalments by end-June, end-July and end-August, after the Interior Ministry extended the 2027 timetable by two months (statutory dates: end-February and end-April; [announcement of 23 Nov 2026, attached to That Na Weng municipality's notice](https://thatnaweng.go.th/download/5894.html)) (penalty 1 %/month after due). Source: Ministry of Interior `https://www.moi.go.th/` and Department of Local Administration (DOLA) `https://www.dla.go.th/`.
 
 **Example calculation** (Bangkok, secondary residence, 8M THB appraised value):
 - 8,000,000 × 0.0002 = **1,600 THB/yr** (~$45/yr) — modest by international standards.
@@ -382,7 +382,7 @@ Foreigners **cannot own land freehold in Thailand**. The Land Code BE 2497 (1954
 
 - **LTR Visa portal**: `https://ltr.boi.go.th/`
 - **Thailand Privilege**: `https://thailandprivilege.co.th/`
-- **DTV**: applied via Royal Thai Embassies / e-Visa portal `https://www.thaievisa.go.th/`
+- **DTV**: applied via Royal Thai Embassies / e-Visa portal `https://www.thaievisa.go.th/`. Since 31 Aug 2026 every applicant also needs a certificate of criminal record clearance and proof of permanent residence, which replaces the document showing current location ([Royal Thai Embassy London](https://london.thaiembassy.org/en/content/adjustment-of-supporting-docdtv?cate=5d6636c215e39c3bd0006cb5)); check the embassy's own list, because London accepts only residents of its area
 - **Source for the rules**: Immigration Bureau `https://www.immigration.go.th/` and Royal Decrees per visa.
 
 ### Self-employment / freelance reality

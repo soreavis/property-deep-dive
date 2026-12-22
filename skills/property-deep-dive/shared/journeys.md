@@ -349,7 +349,7 @@ Combine with country playbook output: `/property-deep-dive <addr> --all --journe
 ### Country-specific grants (2025-2026)
 
 - 🇫🇷 **MaPrimeRénov'**: up to €70k for full renovation
-- 🇩🇪 **BAFA + KfW**: 40% subsidy on heat pumps + 70% on EE-loans
+- 🇩🇪 **KfW 458**: heating-replacement grant of 30% to 80% of eligible costs, capped at €28,000 for the first unit until 31 Jan 2027 (see DE playbook)
 - 🇪🇸 **PREE / Bono Reto Demográfico**: regional grants
 - 🇮🇹 **Ecobonus / Superbonus**: Ecobonus (art. 14 DL 63/2013) 65% / 50% to 31 Dec 2024; spese 2025-2026 50% on the abitazione principale / 36% other homes (fossil-fuel-only boilers excluded); 36% / 30% for spese 2027 under current law (L. 199/2025 art. 1 c. 22) — no extension adopted as of 2026-12-22 (budget bill A.C. 3174-bis-A/R art. 1 c. 19 would keep 50% / 36% for spese 2027; before the Camera, then the Senate; bill, not law). General Superbonus 110% → 90% (spese 2023) → 70% (2024) → 65% (spese to 31 Dec 2025, works started by 15 Oct 2024 only), no general 2026 rate; residual 110% on spese 2026 only in the 2009/2016 central-Italy earthquake crater, above the reconstruction contribution and with the discount / credit-transfer option exercised (DL 95/2025 art. 4 c. 2, conv. L. 118/2025) (2026 data, sources Camera dei deputati dossier + Agenzia delle Entrate)
 - 🇸🇪 **Skattereduktion ROT/RUT** (rotavdrag): 30% on labour
@@ -514,7 +514,7 @@ Combine with country playbook output: `/property-deep-dive <addr> --all --journe
 | 🇪🇸 Impuesto sucesiones | 7.65–34% | Per CCAA (huge variation) |
 | 🇩🇪 Erbschaftsteuer (children) | 7–30% | €400k abatement per child |
 | 🇬🇧 IHT | 40% | £325k nil-rate band |
-| 🇮🇪 CAT (Group A) | 33% | €400k threshold; €420k from 7 Oct 2026 (Finance (No. 2) Bill 2026, not enacted) |
+| 🇮🇪 CAT (Group A) | 33% | €400k threshold; €420k from 7 Oct 2026 (Finance (No. 2) Act 2026; [Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-thresholds.aspx)) |
 | 🇸🇪 No inheritance tax | 0% | (abolished 2005) |
 | 🇳🇴 No inheritance tax | 0% | (abolished 2014) |
 | 🇵🇹 Imposto Selo | 10% (non-direct heirs) | Spouses + children exempt |

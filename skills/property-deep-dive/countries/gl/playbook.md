@@ -30,7 +30,7 @@ Source: Inatsisartutlov nr. 17 af 17. november 2010 om planlægning og arealanve
 
 > "In Greenland there is no privately owned land, all rights to any use of land is administered by the Government of Greenland."
 
-Source: [govmin.gl Mineral Resources Act page](https://govmin.gl/exploitation/get-an-exploitation-licence/mineral-resources-act/) — `primary-verified` (confirmed verbatim in a search snippet; the page itself could not be read but the snippet is verbatim-attested by an independent search engine). Community corroboration: one on-topic r/greenland thread ([1cq7b5b](https://www.reddit.com/r/greenland/comments/1cq7b5b/buying_a_land_renting_in_greenland/)) where locals confirm "no one's able to buy land here" — anecdotal, not load-bearing but consistent with primary.
+Source: [govmin.gl Mining Act page](https://govmin.gl/exploration-prospecting/get-an-exploration-licence/mining-act) — `primary-verified` (sentence read on the page 2026-12-22). The use right itself is personal, needs approval to transfer and cannot be bought, sold or mortgaged ([Planning and Land Use Act § 37, consolidated text](https://nalunaarutit.gl/groenlandsk-lovgivning/2024/selvstyrets-lovbekendtgoerelse-nr-4-af-25_01_2024?sc_lang=da)). Community corroboration: one on-topic r/greenland thread ([1cq7b5b](https://www.reddit.com/r/greenland/comments/1cq7b5b/buying_a_land_renting_in_greenland/)) where locals confirm "no one's able to buy land here" — anecdotal, not load-bearing but consistent with primary.
 
 The system is sometimes summarised in legal commentary as a "legal anachronism" (Arctic Institute) because Greenland never developed Roman / feudal land-ownership concepts; land allocation is administrative-customary, descended from Inuit common-use practice and codified into the modern brugsret regime.
 
@@ -179,7 +179,7 @@ The system is sometimes summarised in legal commentary as a "legal anachronism" 
 
 ## Section: `--registry` (Land + building title)
 
-**There is NO Greenland land-title registry.** Land is not titled — primary-confirmed by MLSA (Mineral Licence and Safety Authority, govmin.gl, under Naalakkersuisut): *"In Greenland there is no privately owned land, all rights to any use of land is administered by the Government of Greenland."* ([govmin.gl Mineral Resources Act page](https://govmin.gl/exploitation/get-an-exploitation-licence/mineral-resources-act/)) — `primary-verified` via a verbatim search snippet.
+**There is NO Greenland land-title registry.** Land is not titled — primary-confirmed by MLSA (Mineral Licence and Safety Authority, govmin.gl, under Naalakkersuisut): *"In Greenland there is no privately owned land, all rights to any use of land is administered by the Government of Greenland."* ([govmin.gl Mining Act page](https://govmin.gl/exploration-prospecting/get-an-exploration-licence/mining-act)) — `primary-verified` (2026-12-22).
 
 For **buildings**, ownership + mortgages are recorded in the Danish national tinglysning system administered by:
 
@@ -450,13 +450,13 @@ For GL-resident buyers moving abroad. **Doorway only** — see [`shared/cross-bo
 
 **Last verified**: 2026-05-27. Ownership tracker entries re-checked 2026-09-24 (November regwatch wave, run early; see shared/regulatory-watch.md). Ownership tracker entry re-checked 2026-10-21 (December regwatch wave, run early; see shared/regulatory-watch.md). Rental tracker entry (EM2026 punkt 242 bill) re-checked 2026-10-28; see shared/regulatory-watch.md.
 
-**Tracker entries**: three GL entries live in `shared/regulatory-watch.md` § GL — Inatsisartutlov nr. 78 af 21. november 2025 (ownership, in force 1 Jan 2026, tier 1); the rental act Inatsisartutlov nr. 55 af 20. november 2026 (EM2026 punkt 242, adopted 18 Nov 2026, in force 1 Jan 2027, tier 3); and the no-private-land / Mineral Resources Act 2010 anchor (tier 4).
+**Tracker entries**: three GL entries live in `shared/regulatory-watch.md` § GL — Inatsisartutlov nr. 78 af 21. november 2025 (ownership, in force 1 Jan 2026, tier 1); the rental act Inatsisartutlov nr. 55 af 20. november 2026 (EM2026 punkt 242, adopted 18 Nov 2026, in force 1 Jan 2027, tier 3); and the no-private-land anchor, now sourced to [Inatsisartutlov nr. 17 af 17. november 2010 § 37](https://nalunaarutit.gl/groenlandsk-lovgivning/2024/selvstyrets-lovbekendtgoerelse-nr-4-af-25_01_2024?sc_lang=da) (tier 4).
 
 ## ⚠️ Run quality notes
 
 - Inatsisartutlov nr. 78/2025 was identified during validation (2026-05-27) as having been **enacted** on 21 November 2025 with effective date 1 January 2026 — superseding the 3 Feb 2025 FFL annotation that the original draft treated as the operative source. The `--ownership` section has been rewritten against the primary statute (nalunaarutit.gl) and forarbejder; the 3 Feb 2025 announcement is retained as a policy-rationale source.
 - Tax-rate table sourced from PwC 2026 cross-reference; **primary citation now points to the aka.gl 2025 EN withholding guide (PDF, July 2025)** rather than PwC's reproduction. Re-verify the per-municipality column against the PDF before reliance.
-- The govmin.gl "no privately owned land" quote is `primary-verified` via a verbatim search snippet from the live MLSA page, though the page itself could not be read. Confidence on this structural fact is HIGH.
+- The govmin.gl "no privately owned land" quote is `primary-verified`: the sentence was read on the [Mining Act page](https://govmin.gl/exploration-prospecting/get-an-exploration-licence/mining-act) on 2026-12-22. Confidence on this structural fact is HIGH.
 - Reddit signal: thin, as expected. Only one on-topic operator thread ([r/greenland 1cq7b5b](https://www.reddit.com/r/greenland/comments/1cq7b5b/buying_a_land_renting_in_greenland/)) corroborates the no-private-land claim; cited as community signal, not load-bearing.
 - The Greenlandic rental-law reform (`forslag til Inatsisartutlov om leje af boliger`) was in public consultation 6 Mar – 3 Apr 2026 and went through Inatsisartut as EM2026 punkt 242 (2nd reading listed for 23 Oct 2026 put on hold and the bill re-referred to committee; 2nd reading held 10 Nov 2026 with both Naalakkersuisut amendments adopted; adopted at the 3rd reading 18 Nov 2026) — promulgated as Inatsisartutlov nr. 55 af 20. november 2026, in force 1 Jan 2027; `the 2005 forordning applies until then`.
 - Price/m² figures in `--price` are orientation `est.` only — no sold-price register equivalent to DVF / Catastro exists for Greenland.

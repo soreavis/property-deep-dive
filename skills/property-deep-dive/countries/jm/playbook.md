@@ -149,7 +149,7 @@ Source: **TAJ Property Tax** `https://www.jamaicatax.gov.jm/property-tax2` + **L
 
 ### Transfer Tax (one-time at sale) — Transfer Tax Act
 
-- **Rate**: **2 %** of the **gross consideration** (sale price) **or market value, whichever is higher** (TAJ; PwC Worldwide Tax Summaries).
+- **Rate**: **2 %** of the **gross consideration** (sale price) **or market value, whichever is higher** (TAJ; PwC Worldwide Tax Summaries). **Announced relief**: on 19 Mar 2026 the Prime Minister announced a 50% cut in transfer tax for two years on property in Trelawny, Hanover, Westmoreland and St Elizabeth ([JIS](https://jis.gov.jm/50-per-cent-transfer-tax-break-for-hurricane-hit-parishes/)); no order or effective date found (`not verified to a primary source — 2026-12-22`), so confirm with TAJ before pricing it in.
 - **Statutory liability**: **vendor pays** (per Transfer Tax Act); commonly **borne by vendor in practice** — distinguish from purchaser-side stamp duty.
 - **Refund mechanism**: where transfer tax > **37.5 % of the actual capital gain**, vendor can claim refund of excess (since Jamaica has no separate CGT, this caps the effective burden on low-gain sales — PwC).
 

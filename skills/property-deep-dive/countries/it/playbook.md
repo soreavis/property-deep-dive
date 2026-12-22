@@ -153,7 +153,7 @@ For **new builds (vendita da impresa)**:
 - Optional alternative: regime ordinario IRPEF on rental income
 
 **Other obligations**:
-- **Tassa di soggiorno**: collected from guests, set per comune — e.g. Milan 2026 €9.50/n per person for locazioni brevi / B&B (2026 data, source Confcommercio Milano, secondary — verify at the comune's imposta di soggiorno page)
+- **Tassa di soggiorno**: collected from guests, set per comune — e.g. Milan €9.50/n per person for locazioni brevi / B&B in 2026, **€4.80/n from 1 Jan 2027** (2026-12-22 verified, sources [Comune di Milano](https://www.comune.milano.it/argomenti/tributi/imposta-di-soggiorno-informazioni) + [Del. GC 1481 of 12 Nov 2026](https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d4234e&nome=475874_DIMUNIC-09mi27f205d.pdf)); the comune may revise the 2027 rate if the law changes (see shared/regulatory-watch.md)
 - **Comunicazione alle autorità di PS** — ogni guest registered via Alloggiati Web (Polizia)
 - **Ricevuta** issued to guest: €2 imposta di bollo when the amount exceeds €77.47 (DPR 642/1972 Tariffa parte I art. 13; 2026-11-25 verified, sources [AdE Risposta 491/2021](https://www.agenziaentrate.gov.it/portale/documents/20143/0/Risposta_491_20.07.2021.pdf/c0a023c7-7c30-1e11-8cf8-16460212d92a) + [Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/aspetti-generali))
 

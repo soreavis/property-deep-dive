@@ -790,7 +790,7 @@ Curaçao operates **no foreign-buyer restrictions** on residential or commercial
 - **No alien landholding licence** (differs from many CARICOM jurisdictions which impose 10–12.5% alien landholding fees)
 - **No nationality threshold** for ownership
 - **No government pre-approval** required for ownership transfer (only standard notarial / Kadaster process)
-- **No 2-property cap** (differs from San Marino regime)
+- **No 2-property cap** (San Marino has one for deeds signed by 31 Dec 2026 and requires prior authorisation from 1 Jan 2027, [sitting of 17 Dec 2026](https://www.consigliograndeegenerale.sm/on-line/documento17162321.html))
 - **Both eigendom AND erfpacht** available to foreign buyers
 
 ### Practical implication
