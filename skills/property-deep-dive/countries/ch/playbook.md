@@ -25,7 +25,7 @@ ISO2: `ch`. Status: ✅ Fully populated (researched 2026-04; Tier-A quarterly re
 - **Fahrländer Partner**: `https://www.fpre.ch/`
 - **Newhome.ch**, **RealAdvisor**
 - **BFS (Bundesamt für Statistik)** Wohnkostenindex + Immobilienpreisindex: `https://www.bfs.admin.ch/`
-- **SNB (Swiss National Bank)** financial stability reports + quarterly monetary-policy assessments (policy rate 0% since Jun 2025, held 18 Jun 2026 and 24 Sep 2026): `https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924` (2026-09-24 verified)
+- **SNB (Swiss National Bank)** financial stability reports + quarterly monetary-policy assessments (policy rate 0% since Jun 2025, held 18 Jun, 24 Sep and 10 Dec 2026): `https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210` (2026-12-22 verified)
 - **Cantonal Grundbuchämter** for actual sale-price extracts (paid)
 
 ### Listing/agency networks

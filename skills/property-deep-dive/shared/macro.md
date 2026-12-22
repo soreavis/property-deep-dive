@@ -149,7 +149,7 @@ For each country, primary macro sources:
 | **CBBH Bosnia** | n/a (currency board) | ECB Deposit indirect |
 | **NBRSM N. Macedonia** | 4.25% (Central Bank bills; overnight loan 4.75%, overnight deposit 3.75%) | hold — raised +0.25pp from 4.00% on 16 Jun 2026, then held 28 Jul and 15 Sep 2026 (2026 data, source NBRSM Monetary Policy Executive Board releases; 30 Sep 2026 release `https://www.nbrm.mk/ns-newsarticle-soopstenie-30092026-en.nspx` + rates panel of the 15 Oct 2026 release `https://www.nbrm.mk/ns-newsarticle-soopstenie-15102026-en.nspx`); verify against the next Executive Board release |
 | **BoA Albania** | 2.75% | hold |
-| **BoC Canada** | 2.75% | held; Budget 2026 proposes extending the foreign-buyer ban to 1 Jan 2029 for existing homes, new homes exempt; not enacted at 2026-11-06 |
+| **BoC Canada** | 2.75% | held; foreign-buyer ban extended to 1 Jan 2029 (S.C. 2026, c. 31, royal assent 16 Dec 2026); new homes not exempt yet |
 | **RBA Australia** | 4.10% | gradually cutting |
 | **RBNZ NZ** | 3.50% | gradually cutting |
 | **Banxico** | 7.00% | post-300bps-cut-in-2025; pausing |
@@ -158,16 +158,16 @@ For each country, primary macro sources:
 | **BCCR Costa Rica** | 3.50% | held |
 | **PA (USD-dollarized)** | follows Fed Funds 4.00-4.25% (since the 9 Dec 2026 FOMC decision) | Fed-bound |
 | **Fed Funds (US)** | 4.00-4.25% | raised 25 bp from 3.75-4.00% on 9 Dec 2026, 12-0 vote (2026 data, source federalreserve.gov FOMC statement of 9 Dec 2026); previous hike 16 Sep 2026; next FOMC 26-27 Jan 2027 — verify |
-| **TCMB (Turkey)** | 36.00% | cut 100 bp from 37% at PPK 22 Oct 2026 (TCMB 2026-45; 37% had applied from 23 Jan 2026); eased from 50% Mar-2024 peak; next PPK 10 Dec 2026 — verify against latest TCMB MPC |
+| **TCMB (Turkey)** | 36.00% | cut 100 bp from 37% at PPK 22 Oct 2026 (TCMB 2026-45; 37% had applied from 23 Jan 2026); eased from 50% Mar-2024 peak; held 10 Dec 2026 (2026-53); next PPK 21 Jan 2027 — verify against latest TCMB MPC |
 | **CBUAE (UAE)** | 4.15% Base Rate (from 10 Dec 2026) | raised 25 bp from 3.90% on 9 Dec 2026 after the Fed raised IORB (2026 data, source CBUAE release of 9 Dec 2026); Fed-bound via AED/USD peg 3.6725 |
-| **BoJ (Japan)** | 1.25% | 0.50% (Jan 2025) → 0.75% (Dec 2025) → 1.0% (16 Jun 2026) → 1.25% (18 Sep 2026, effective 24 Sep 2026; 2026 data, source BoJ MPM k260918a); held at 1.25% on 30 Oct 2026 (8-1; 2026 data, source BoJ MPM k261030a); first hike cycle since 2007 — next MPM 17-18 Dec 2026 |
+| **BoJ (Japan)** | 1.5% | 0.50% (Jan 2025) → 0.75% (Dec 2025) → 1.0% (16 Jun 2026) → 1.25% (18 Sep 2026, effective 24 Sep 2026; 2026 data, source BoJ MPM k260918a); held at 1.25% on 30 Oct 2026 (8-1; 2026 data, source BoJ MPM k261030a) → 1.5% (18 Dec 2026, effective 21 Dec 2026, 7-2; source BoJ MPM k261218a); first hike cycle since 2007 — next MPM 21-22 Jan 2027 |
 | **BoT (Thailand)** | 1.00% | hold since the 25 bp cut of 25 Feb 2026 (1.25% → 1.00%); held again at the 28 Oct 2026 MPC (2026 data, source bot.or.th MPC decisions 1/2026 and 5/2026) |
 | **BCRD (DR)** | 6.00% est. | gradual easing; verify latest BCRD comunicado |
 | **BanRep (Colombia)** | ~9.00% est. | mid-cycle cuts from 13.25% peak (Dec 2023) — verify |
 | **BCU (Uruguay)** | 8.50% est. | hold; TPM in restrictive territory — verify |
 | **BCCh (Chile)** | ~4.50% est. | cut cycle from 11.25% (Oct 2023) — verify against next IPoM |
 | **SARB (South Africa)** | 7.50% est. | gradual cuts since 2024 — verify next MPC |
-| **NBG (Georgia)** | 8.25% (2026 data, source NBG MPC 9 Sep 2026) | hold after +0.25pp hike 6 May 2026; Aug 2026 CPI 5.6% vs 3% target |
+| **NBG (Georgia)** | 8.50% (2026 data, source NBG MPC 16 Dec 2026) | +0.25pp hike 16 Dec 2026, after +0.25pp 6 May 2026; Nov 2026 CPI 5.9% vs 3% target; next MPC 27 Jan 2027 |
 | **BI (Indonesia)** | 6.00% est. | BI-Rate; FX-defence stance — verify |
 | **BNM (Malaysia)** | 3.00% (OPR) | held; CPI low — verify next MPC |
 | **SBV (Vietnam)** | 4.50% (refi) est. | accommodative; managed VND — verify |
@@ -343,14 +343,14 @@ Approximate (verify on FRED / Refinitiv / each central bank's website):
 - IS (CBI 8.00% — +25 bp hike 19 Aug 2026, held 7 Oct 2026; CPI 5.9% vs 2.5% target)
 - US (Fed 4.00-4.25% — 25 bp hikes 16 Sep and 9 Dec 2026; re-classify after the 26-27 Jan 2027 FOMC)
 - BR (BCB 13.75% since 17 Sep 2026 — high level, but easing: see Recovery / cutting above; BCB SGS 432)
-- TR (TCMB 36.0% — cut 100 bp on 22 Oct 2026, high level but easing from the 50% Mar-2024 peak; CPI 29.77% YoY Oct 2026)
+- TR (TCMB 36.0% — cut 100 bp on 22 Oct 2026, held 10 Dec 2026, high level but easing from the 50% Mar-2024 peak; CPI 30.08% YoY Nov 2026)
 - AR (volatile peso band)
 - EG (CBE ~22-24% post-IMF Mar 2024 devaluation; CPI declining from 30%+)
 - UY (BCU 8.5% — restrictive)
-- GE (NBG hiked 0.25pp to 8.25% on 6 May 2026, held 9 Sep 2026; EU candidate, accession de facto halted since 27 Jun 2024)
+- GE (NBG hiked 0.25pp to 8.25% on 6 May 2026 and to 8.5% on 16 Dec 2026; EU candidate, accession de facto halted since 27 Jun 2024)
 
 ### Normalization (post-deflation / post-NIRP)
-- JP (BoJ exited NIRP Mar 2024 → 0.5% Jan 2025 → 0.75% Dec 2025 → 1.0% Jun 2026 → 1.25% Sep 2026; first sustained hike cycle in ~17 years)
+- JP (BoJ exited NIRP Mar 2024 → 0.5% Jan 2025 → 0.75% Dec 2025 → 1.0% Jun 2026 → 1.25% Sep 2026 → 1.5% Dec 2026; first sustained hike cycle in ~17 years)
 
 ### Expansion / loose
 - VN (SBV accommodative; ~6% GDP)
@@ -412,7 +412,7 @@ US: ~2.5% est. (Q1 2026 print pending — verify BLS CPI release)
 HU: 4-5% (HUF volatility)
 PL: 3-4%
 RO: 4-5% (post-VAT-hike)
-TR: 29.77% YoY Oct 2026 (TÜFE, TÜİK via the TCMB CPI table — high-inflation regime, easing trajectory; verify TÜİK)
+TR: 30.08% YoY Nov 2026 (29.77% Oct) (TÜFE, TÜİK via the TCMB CPI table — high-inflation regime; verify TÜİK)
 AR: 30%+ (post-Milei normalization)
 BR: 4-5% (Selic being cut — 13.75% since 17 Sep 2026, BCB SGS 432)
 JP: ~2-3% (BoJ target met; first sustained 2%+ run since 1990s)
@@ -465,11 +465,11 @@ The 18 countries below were added to the skill in 2026-Q1/Q2 (Tier-1 PR #57; Tie
 
 **US** — CPI ~2.5% YoY (Q1 2026 est., verify BLS https://www.bls.gov/cpi/); GDP ~2.5% (2025 BEA advance est., verify https://www.bea.gov); Fed Funds 4.00-4.25% (25 bp hike 9 Dec 2026, after one on 16 Sep 2026, federalreserve.gov; next FOMC 26-27 Jan 2027); 10y UST ~4.30%; cyclical phase: tightening (re-check after the 26-27 Jan 2027 FOMC).
 
-**TR** — TÜFE 29.77% YoY Oct 2026 (TÜİK via the TCMB CPI table; high-inflation regime, easing from Oct-2022 peak 85.51%; verify TÜİK https://www.tuik.gov.tr); GDP ~3-4% (2025 est., verify); TCMB policy rate 36.00% (cut from 37% at PPK 22 Oct 2026, TCMB 2026-45; down from the 50% Mar-2024 peak — verify against latest MPC https://www.tcmb.gov.tr); 10y TRY yield ~28-32%; USD eurobond ~7.5% — that's the cleaner foreign-buyer reference. Macro flag: **post-hyperinflation normalization, FX risk extreme** — TRY lost ~80% vs USD 2021-2024.
+**TR** — TÜFE 30.08% YoY Nov 2026 (TÜİK via the TCMB CPI table; high-inflation regime, easing from Oct-2022 peak 85.51%; verify TÜİK https://www.tuik.gov.tr); GDP ~3-4% (2025 est., verify); TCMB policy rate 36.00% (cut from 37% at PPK 22 Oct 2026, TCMB 2026-45; held 10 Dec 2026; down from the 50% Mar-2024 peak — verify against latest MPC https://www.tcmb.gov.tr); 10y TRY yield ~28-32%; USD eurobond ~7.5% — that's the cleaner foreign-buyer reference. Macro flag: **post-hyperinflation normalization, FX risk extreme** — TRY lost ~80% vs USD 2021-2024.
 
 **AE** — CPI ~2-3% (low, pegged regime); GDP ~3-4% (2025); CBUAE Base Rate 4.15% from 10 Dec 2026 (CBUAE release of 9 Dec 2026) — Fed-bound via AED/USD peg 3.6725 (no independent monetary policy); USD-equivalent 10y ~4.40%. Macro flag: **stable / pegged**, USD-correlated.
 
-**JP** — CPI ~2-3% (BoJ 2% target met first sustained period since 1990s); GDP ~1% (slow); BoJ policy rate 1.25% (NIRP exit Mar 2024 → 0.50% Jan 2025 → 0.75% Dec 2025 → 1.0% Jun 2026 → 1.25% 18 Sep 2026, effective 24 Sep 2026; 2026 data, source BoJ MPM k260918a https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf); 10y JGB ~1.50%. Macro flag: **post-NIRP normalization** — first sustained tightening cycle since 2007.
+**JP** — CPI ~2-3% (BoJ 2% target met first sustained period since 1990s); GDP ~1% (slow); BoJ policy rate 1.5% (NIRP exit Mar 2024 → 0.50% Jan 2025 → 0.75% Dec 2025 → 1.0% Jun 2026 → 1.25% Sep 2026 → 1.5% 18 Dec 2026, effective 21 Dec 2026; 2026 data, source BoJ MPM k261218a https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf); 10y JGB ~1.50%. Macro flag: **post-NIRP normalization** — first sustained tightening cycle since 2007.
 
 **TH** — CPI ~1-2% (sub-target); GDP ~3% (2025); BoT 1.00% (hold since the 25 Feb 2026 cut; held again 28 Oct 2026); 10y THB ~2.50%. Macro flag: **stable / soft expansion**, THB strengthening.
 
@@ -485,7 +485,7 @@ The 18 countries below were added to the skill in 2026-Q1/Q2 (Tier-1 PR #57; Tie
 
 ### Tier-2 (PR #60)
 
-**GE** — CPI 5.6% Aug 2026 (2026 data, source NBG MPC 9 Sep 2026); GDP ~5-6%; NBG 8.25% (held 9 Sep 2026); 10y GEL ~8.5%, USD eurobonds ~7%. Macro flag: **EU candidate, accession de facto halted since 27 Jun 2024 (European Council)** — but watch geopolitical premium (Russia exposure, 2024 foreign-agent law tensions).
+**GE** — CPI 5.9% Nov 2026 (2026 data, source NBG MPC 16 Dec 2026); GDP ~5-6%; NBG 8.5% (raised 16 Dec 2026); 10y GEL ~8.5%, USD eurobonds ~7%. Macro flag: **EU candidate, accession de facto halted since 27 Jun 2024 (European Council)** — but watch geopolitical premium (Russia exposure, 2024 foreign-agent law tensions).
 
 **ID** — CPI ~3% (within BI 2.5±1% target); GDP ~5%; BI-Rate 6.00% est. (FX-defence stance protecting IDR); 10y IDR ~7%, USD eurobonds ~5-5.5%. Macro flag: **stable expansion**, BBB-rated.
 

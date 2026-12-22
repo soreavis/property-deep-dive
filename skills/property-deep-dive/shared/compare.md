@@ -152,7 +152,7 @@ These are computed from the per-country playbooks and refreshed on `--update`. T
 16. KE (open to foreigners; freehold for residential — but **agricultural land restricted to citizens** per Constitution Art. 65; 99-yr leasehold cap on non-citizen freehold-equivalents)
 
 ### Highest acquisition friction (permit / restriction-heavy)
-1. CA (foreign-buyer ban through 1 Jan 2027; Budget 2026 proposes 1 Jan 2029 for existing homes, not enacted)
+1. CA (foreign-buyer ban through 1 Jan 2029; S.C. 2026, c. 31; new homes not exempt yet)
 2. AU (established-homes ban 1 Apr 2025–30 Jun 2029, extended in the 2026-27 Budget)
 3. NZ (most existing homes banned since 2018)
 4. TH (no land freehold for foreigners; condo 49% quota)

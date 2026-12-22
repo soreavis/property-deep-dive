@@ -160,7 +160,7 @@ Country-specific tax terms:
 ```
 
 Country-specific regimes:
-- **FR**: Micro-BIC classé/non-classé, URSSAF 6%/21.2%, plafonds 15k/83.6k; régime-réel amortisation cap pending in PLF 2027 art. 7 (bill, see regulatory-watch)
+- **FR**: Micro-BIC classé/non-classé, URSSAF 6%/21.2%, plafonds 15k/83.6k; régime-réel amortisation cap adopted by Parliament on 18 Dec 2026 in PLF 2027 art. 17, not promulgated on 2026-12-22 (see regulatory-watch)
 - **DE**: Vermietung & Verpachtung Einkommensteuer; commercial threshold; gewerbesteuer if hotel-style
 - **UK**: Furnished Holiday Let (FHL) rules + new abolition 2025; income tax + property income allowance £1,000
 - **IT**: Cedolare secca short-let 26%, 21% on one unit the taxpayer names; max 2 short-let apartments from 2026 (above two = presumed business, partita IVA); national CIN mandatory since 1 Jan 2025 (a regional CIR only where a region adds it)

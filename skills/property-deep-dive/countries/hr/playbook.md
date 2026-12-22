@@ -190,7 +190,7 @@ _Approval (rješenje) and categorisation are issued by the county administrative
 
 - **Long-term letting** (porez na dohodak od imovine): **12%** on rent less a flat **30%** expense allowance = 8.4% of gross rent (computed 0.12 × 0.70) (2026 data, source Porezna uprava — Najmodavac stambenog prostora)
 - **Tourist letting in a household** (owner-let, max 20 beds or 10 camp units, outside VAT): no % income tax — an annual **paušalni porez per bed** (tax = beds × per-bed amount), set by the local council by 15 Dec for the next year within ranges by tourism-development category (ITR): Cat I €100–300 (€200 if no decision), Cat II €70–200 (€135), Cat III €30–150 (€90), Cat IV/0 €20–100 (€60); paid quarterly (2026 data, source Porezna uprava — Iznajmljivač turistima)
-- **PROPOSED from 1 Jan 2027, not adopted**: Government bill P.Z. 339 (sent to Sabor 10 Sep 2026; first reading accepted 25 Sep 2026, 79 for / 3 against / 37 abstentions; final bill sent to Sabor for second reading on 5 Nov 2026, figures unchanged; ZPD still cited as NN 115/16 … 152/24 in Narodne novine 120/2026 of 21 Oct 2026, and no amending act in issues 121–127 up to 4 Nov 2026) raises Cat I to €150–300 (default €225) and Cat II to €100–200 (default €150); Cat III and IV/0 unchanged; councils whose current amount falls outside the new range must adopt and file a new decision by 1 Mar 2027, otherwise the default applies (final bill Arts 6, 18, 21; source vlada.gov.hr 222nd session, 5 Nov 2026) — verify the enacted text in Narodne novine
+- **From 1 Jan 2027 (enacted)**: the amending act NN 142/2026, item 1785 (adopted by Sabor on 1 Dec 2026, bill P.Z. 339) raises Cat I to €150–300 (default €225) and Cat II to €100–200 (default €150); Cat III and IV/0 unchanged; councils whose current amount falls outside the new range must adopt a new decision and send it to Porezna uprava by 1 Mar 2027, otherwise the default applies (Arts 6, 18, 21; source narodne-novine.nn.hr, read 2026-12-22)
 - Above those household limits, or once inside the VAT system (threshold €60,000 since 1 Jan 2025), letting income is taxed as self-employment from business books
 
 ---
@@ -208,7 +208,7 @@ _Approval (rješenje) and categorisation are issued by the county administrative
 - **Obrt** = sole trader (registered at HOK)
 - **D.o.o.** = limited; min €2,500 share capital; **j.d.o.o.** (simplified, max 5 members) min €1 (Zakon o trgovačkim društvima Arts 389(2), 390.a(3); 2026 data, source zakon.hr consolidated text)
 - **PDV (VAT)** registration: above €60,000 annual domestic turnover, since 1 Jan 2025 (2026 data, source Narodne novine NN 152/24 Art. 90(1) + Porezna uprava)
-- **Paušalni obrt**: flat-rate tax for obrtnici outside VAT with receipts up to €60,000/yr; 12% on a fixed bracket base, paid quarterly (2026 data, source Porezna uprava — Obrtnici paušalisti). **PROPOSED from 1 Jan 2027, not adopted** (P.Z. 339): recognised expenses cut from 85% to 70% for receipts €40,000.01–50,000 and to 55% for €50,000.01–60,000; brackets up to €40,000 unchanged (source sabor.hr P.Z. 339 bill text)
+- **Paušalni obrt**: flat-rate tax for obrtnici outside VAT with receipts up to €60,000/yr; 12% on a fixed bracket base, paid quarterly (2026 data, source Porezna uprava — Obrtnici paušalisti). **From 1 Jan 2027 (enacted, NN 142/2026 item 1785, Art. 14)**: recognised expenses cut from 85% to 70% for receipts €40,000.01–50,000 and to 55% for €50,000.01–60,000; brackets up to €40,000 unchanged (source narodne-novine.nn.hr)
 
 ### Salary benchmarks (2026)
 

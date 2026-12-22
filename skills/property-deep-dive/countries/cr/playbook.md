@@ -106,7 +106,7 @@ ISO2: `cr`. Status: ✅ Fully populated (researched 2026-04).
 - **Impuesto de Traspaso**: **1.5%** (Ley 6999 art. 8); seller and buyer owe it in equal parts and are jointly liable (art. 6) — who finally bears it is a contract point
 - **Registry fee** (arancel de Registro, Ley 4564 art. 2(b)): **0.5%** of the higher of declared and registered value
 - **Timbre municipal** (Código Municipal art. 93): **0.2%**
-- **Timbre agrario** (Ley 5792 art. 14(e)): **0.15%**; housing up to the Impuesto Solidario exempt value (CRC 143M in 2026) **0.125%**; social-interest housing 0.1%
+- **Timbre agrario** (Ley 5792 art. 14(e)): **0.15%**; housing up to the Impuesto Solidario exempt value (CRC 143M in 2026, 144M from 1 Jan 2027) **0.125%**; social-interest housing 0.1%
 - **Colegio de Abogados stamp**: fixed tiers, CRC 55,000 above CRC 500M (Decreto 41457-JP art. 108); archive stamp CRC 20; no timbre fiscal on testimonios issued from 4 Dec 2024 (Ley 10586) (2025 data, source Registro Nacional — Guía de Calificación Registral Inmobiliaria v1.17, Oct 2025)
 - **Notary fees** (escritura, Decreto 41457-JP art. 74): marginal scale — 2% to CRC 11M, 1.5% to CRC 16.5M, 1.25% to CRC 33M, 1% above, minimum CRC 60,500; the arancel is a floor, and its colón brackets are indexed every two years (art. 113) — confirm the current table with the notary
 - **Total mandatory**: **≈3.4–3.5%** at CRC 100M–500M (computed: 1.5% + 0.5% + 0.2% + 0.125–0.15% = 2.33–2.35%, plus notary ≈1.18% at CRC 100M / ≈1.04% at CRC 500M)
@@ -114,15 +114,15 @@ ISO2: `cr`. Status: ✅ Fully populated (researched 2026-04).
 ### Other taxes
 
 - **IVA 13%** (Ley 6826 art. 10, as replaced by **Ley 9635** of 3 Dec 2018, effective 1 Jul 2019) does **not** apply to the sale of real estate: transfers taxed under Ley 6999 are outside IVA (Ley 6826 art. 9(3)). New builds carry it through **construction services**, at 13% since 1 Sep 2023 after the Transitorio V Bis phase-in (CFIA), so it sits inside developer pricing; commercial rent is taxed at 13% (micro / small MEIC- or MAG-registered tenants exempt up to 1.5 salarios base, art. 8(10)) (2026 data, source Ley 6826 consolidated text via vLex + CFIA help centre).
-- **Impuesto Solidario** (Ley 8683, luxury home tax) — **2026 exempt threshold CRC 143M**, tested on the fiscal value of the construction incl. fixed and permanent installations; above it the base is the fiscal value of the dwelling property — per **Decreto Ejecutivo 45358-H (9 Dec 2025, Alcance 164 a La Gaceta 239 del 19 dic 2025)**; marginal (progressive) schedule:
-  - ≤ CRC 359M: 0.25%
-  - CRC 359M – 720M: 0.30%
-  - CRC 720M – 1,081M: 0.35%
-  - CRC 1,081M – 1,443M: 0.40%
-  - CRC 1,443M – 1,800M: 0.45%
-  - CRC 1,800M – 2,162M: 0.50%
-  - > CRC 2,162M: 0.55%
-  - Filing and payment deadline 15 January (15 Jan 2026 for the 2026 period); threshold and brackets are re-indexed to CPI every December, so the 2027 decree is due December 2026 (2026 data, source SINALEVI — Decreto 45358-H art. 1 + considerandos + EY Tax Alert).
+- **Impuesto Solidario** (Ley 8683, luxury home tax) — **2027 exempt threshold CRC 144M** (2026: CRC 143M), tested on the fiscal value of the construction incl. fixed and permanent installations; above it the base is the fiscal value of the dwelling property — per **[Decreto Ejecutivo 46048-H](https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA172_21_12_2026.pdf) (18 Dec 2026, Alcance 172 a La Gaceta del 21 dic 2026)**, in force 1 Jan 2027; marginal (progressive) schedule:
+  - ≤ CRC 362M: 0.25%
+  - CRC 362M – 725M: 0.30%
+  - CRC 725M – 1,089M: 0.35%
+  - CRC 1,089M – 1,453M: 0.40%
+  - CRC 1,453M – 1,813M: 0.45%
+  - CRC 1,813M – 2,177M: 0.50%
+  - > CRC 2,177M: 0.55%
+  - Payment is due every year within the first 15 calendar days of January (15 Jan 2027 for the 2027 period), and the declaration every three years in the same window (current triennium 2025–2027) (source [Hacienda presentation on Ley 8683](https://www.hacienda.go.cr/docs/CharlaVirtualImpuestosolidarioparafortalecimientodeprogramasvivienda.pdf)), though the notice for 2026 also required form D-174 from owners who had bought in 2025 (source [Hacienda notice 2026](https://www.hacienda.go.cr/docs/Aviso_informativo_vencimiento_Impuesto_Solidario_2026.pdf)); threshold and brackets are re-indexed to CPI every December, so the 2028 decree is due December 2027 (2027 data, source [Decreto 46048-H](https://www.imprentanacional.go.cr/pub/2026/12/21/ALCA172_21_12_2026.pdf)).
 
 ### Capital gains (Ley 9635, CGT 15% effective 1 Jul 2019)
 
