@@ -102,6 +102,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Slovenia's ZIURS rejected, Croatia's new act published ([#701](https://github.com/soreavis/property-deep-dive/pull/701)) — by @soreavis
 
+- fix(regwatch): Canada's buyer ban extended, Dutch box 3 reform enacted ([#757](https://github.com/soreavis/property-deep-dive/pull/757)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
