@@ -182,7 +182,7 @@ The MENA / Gulf real-estate agency landscape splits cleanly between **regulated 
 - **OM**: licensed under Royal Decree 86/2008 — Ministry of Housing oversight; broker license required; **OpenSooq + Dubizzle Oman + Property Finder Oman**; foreign ownership restricted to ITC (Integrated Tourism Complex) zones.
 - **BH**: **RERA Bahrain (NOT same as Dubai RERA)** under Law 27/2017 — Real Estate Regulatory Authority of Bahrain; broker license + escrow account requirements; **Property Finder Bahrain + Bayut Bahrain**; foreign freehold ownership permitted in designated areas (Amwaj, Reef Island, Seef, Juffair, Bahrain Bay).
 - **KW**: **voluntary — no licensing regime**; **non-GCC foreigners generally CANNOT own real estate under Decree-Law 74/1979** — effectively gates the entire foreign-buyer market; **OpenSooq + 4Sale + Bayut Kuwait**; commission 2% each side reported (industry-reported).
-- **LB**: post-2019 banking-crisis informal market; no functional licensing enforcement; **OLX Lebanon + Property Finder Lebanon**; **USD-cash transactions dominant** (lollar/fresh-dollar distinction critical); foreign-buyer Decree 11614/1969 + reciprocity rule still nominally applies — verify with notary; very high informal-market risk.
+- **LB**: post-2019 banking-crisis informal market; no functional licensing enforcement; **OLX Lebanon + Property Finder Lebanon**; **USD-cash transactions dominant** (lollar/fresh-dollar distinction critical); foreign-buyer Decree 11614/1969 still nominally applies — verify with notary; very high informal-market risk.
 
 ### East Asia (JP, SG, HK, KR, TW, MO, CN)
 

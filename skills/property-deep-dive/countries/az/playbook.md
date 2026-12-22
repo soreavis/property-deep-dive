@@ -376,15 +376,15 @@ A 200 m² Baku Sahil flat, AZN 1.2 million market value, cadastral value AZN 800
 | **Border-zone / strategic-area clearance** | Properties near borders + strategic infrastructure | SCSI flags; foreigners often denied; verify before any deposit |
 | **Mine clearance certificate (ANAMA)** | Karabakh + East Zangezur reintegrated zones | Mandatory for any title transfer in reintegrated zones |
 
-### Climate change projections (MENR 4th National Communication 2024)
+### Climate change projections (MENR 4th National Communication 2021)
 
-- Mean annual temperature: +1.0–1.5 °C since 1961; +1.5–4.0 °C projected by 2100 (RCP4.5 / RCP8.5); Mil-Mughan + Kura-Aras lowlands warming faster
-- Annual precipitation: regional shift — south + east drier (Salyan, Imishli, Mil-Mughan), Greater Caucasus wetter + flood-prone
+- Mean annual temperature: +1.0–1.5 °C since 1961; +1–4 °C (RCP4.5) or +2.5–6 °C (RCP8.5) projected for 2071–2098 against 1971–2000; Mil-Mughan + Kura-Aras lowlands warming faster
+- Annual precipitation by 2071–2100 against 1985–2014 ([National Adaptation Plan 2024](https://unfccc.int/sites/default/files/resource/2024_NAP_Azerbaijan.pdf)): 5–30 mm less in Aran, 10–55 mm less in the south; more in the Greater Caucasus highlands, by 70–105 mm (RCP4.5) or up to 150 mm (RCP8.5)
 - Drought: eastern + central AZ (Aran economic region) projected drier; cotton + wheat agriculture under stress
 - Caspian sea-level: 2010–2024 declining ~1m → coastal infrastructure mismatch (port silting, beach loss, sewer outfalls); long-run trajectory uncertain
-- Heat: Baku summer days > 35 °C projected to triple by 2050 (MENR 2024); urban heat island Baku CBD pronounced
+- Heat: Baku days of 35 °C and above projected at 25–39 per summer in 2041–2070 (RCP4.5), against 3 in 1961–1990 and about 12 in 1991–2020 (365 days over 30 summers) ([4th National Communication 2021](https://unfccc.int/documents/299472)); urban heat island Baku CBD pronounced
 - **Climate Resilience Strategy 2024** (Cabinet Decision; verify current at eco.gov.az)
-- AZ NDC: 35 % GHG reduction by 2030 vs 1990; LT-LEDS 2050 net-zero ambition (announced COP29 Baku 2024)
+- AZ NDC: 35 % GHG reduction by 2030 vs 1990; LT-LEDS: net zero by 2060, conditional on international finance (submitted to the UNFCCC on 4 Nov 2026)
 
 ---
 
@@ -442,7 +442,7 @@ A 200 m² Baku Sahil flat, AZN 1.2 million market value, cadastral value AZN 800
 
 - AZ is a **net energy exporter** (Caspian oil + gas via BTC, BTE, TANAP, TAP pipelines); domestic supply secure with multiple generation sources
 - Renewables push 2024–2030: **30 % renewables in installed capacity by 2030** (Strategy 2030 Cabinet Decision); large solar + wind tenders Absheron + Caspian offshore
-- COP29 (Baku, Nov 2024) reinforced LT-LEDS net-zero 2050 ambition; reconstruction zones (Karabakh + East Zangezur) being built as "Green Energy Zone" pilot
+- LT-LEDS (submitted 4 Nov 2026, after the Nov 2024 COP29 in Baku) aims for net zero by 2060; reconstruction zones (Karabakh + East Zangezur) being built as "Green Energy Zone" pilot
 
 ---
 
@@ -485,7 +485,7 @@ Universal — see `shared/amenities-osm.md`. AZ is well-mapped on OpenStreetMap 
 
 ## Section: `--climate`
 
-Universal — see `shared/climate-projections.md`. National source: National Hydrometeorology Department (under MENR `https://eco.gov.az/`) + AZ UNFCCC 4th National Communication 2024. Key projections: +1.5–4.0 °C by 2100; drought intensifies south-east (Aran), wetter Greater Caucasus; Caspian sea-level uncertain (2010–2024 declining ~1m); urban heat island Baku CBD pronounced; LT-LEDS 2050 net-zero ambition (announced COP29 Baku Nov 2024).
+Universal — see `shared/climate-projections.md`. National source: National Hydrometeorology Department (under MENR `https://eco.gov.az/`) + [AZ UNFCCC 4th National Communication 2021](https://unfccc.int/documents/299472). Key projections: +1–4 °C (RCP4.5) or +2.5–6 °C (RCP8.5) by 2071–2098; less rain in Aran and more in the Greater Caucasus highlands by 2071–2100 ([National Adaptation Plan 2024](https://unfccc.int/sites/default/files/resource/2024_NAP_Azerbaijan.pdf)); Caspian sea-level uncertain (2010–2024 declining ~1m); urban heat island Baku CBD pronounced; [LT-LEDS](https://unfccc.int/documents/663198) (submitted 4 Nov 2026) aims for net zero by 2060, conditional on international finance.
 
 ---
 
@@ -791,7 +791,7 @@ AZ is a **niche** retirement destination — primarily for diaspora-return + Rus
 - **Oil + gas economy**: ~40 % of GDP; ~85 % of export earnings; SOCAR + BP-led BTC pipeline + TANAP + TAP gas-export to EU
 - **Non-oil diversification**: tech (YTP), tourism, agro-export — growing but slow
 - **Karabakh + East Zangezur reconstruction**: ~AZN 30bn (~US$18bn) committed 2024–2030; major infrastructure + housing pipeline
-- **COP29 (Baku, Nov 2024)**: signalled climate-finance + green-investment positioning; LT-LEDS 2050 net-zero
+- **COP29 (Baku, Nov 2024)**: signalled climate-finance + green-investment positioning; LT-LEDS (Nov 2026) aims for net zero by 2060
 - **Middle Corridor / Trans-Caspian transit**: post-2022 EU-Asia logistics shift increases AZ corridor volume → port + rail + road infrastructure tailwind
 - **CBAR + SOFAZ buffer**: combined FX reserves ~US$89bn (CBAR 30 Oct 2026 + SOFAZ 30 Sep 2026, computed) — robust cyclical defence
 
@@ -844,7 +844,7 @@ AZ is a **niche** retirement destination — primarily for diaspora-return + Rus
 
 - **Climate Resilience Strategy 2024** (Cabinet Decision; verify current at eco.gov.az)
 - **NDC under Paris Agreement**: 35 % GHG reduction by 2030 vs 1990 base
-- **LT-LEDS 2050 net-zero ambition** announced **COP29 Baku (Nov 2024)** — major signalling moment for AZ as host
+- **LT-LEDS net zero by 2060**, conditional on international finance: submitted to the UNFCCC on **4 Nov 2026**, two years after AZ hosted COP29
 - **Renewables target 30 % installed capacity by 2030** (Strategy 2030); large solar + wind tenders Absheron + Caspian offshore (Masdar, ACWA, BP — multi-GW pipeline)
 - **Buildings sector**: ~25 % of national CO₂; primary lever is heating-fuel switch + insulation retrofit + cooling-load efficiency
 
@@ -969,7 +969,7 @@ AZ is a **niche** retirement destination — primarily for diaspora-return + Rus
 - **AML cash limit AZN 10,000** practical bank-channel threshold (Law 767-IIIQ/2009); FMS supervision
 - **Karabakh + East Zangezur reintegrated zones** (post-2020 + post-2023): UXO/de-mining ongoing; ANAMA clearance certificate mandatory; AZ State Register only (former de-facto authority documents not recognised)
 - **2015–16 dual devaluation legacy**: AZN-denominated mortgages on pre-2015 properties may have residual collateral-chain complexity from IBA recapitalisation + bank licence revocations — verify carefully
-- **COP29 Baku (Nov 2024) host year** signalled climate-finance + green-investment positioning; LT-LEDS 2050 net-zero ambition
+- **COP29 Baku (Nov 2024) host year** signalled climate-finance + green-investment positioning; LT-LEDS (Nov 2026) aims for net zero by 2060
 - **Subsidised gas + electricity tariffs**: dampen energy-efficiency investment economics; tariff-adjustment risk over 2026–2030
 - **Iran border tensions** (Nakhchivan + southern AZ): periodic; baseline risk modest; verify per locality near border
 

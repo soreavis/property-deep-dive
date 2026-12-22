@@ -1,9 +1,9 @@
 # Lebanon 🇱🇧 — Property Due-Diligence Playbook
 
-ISO2: `lb`. Status: ✅ Fully populated (researched 2026-04 / 2026-05). Foreign-buyer regime: **HEAVILY RESTRICTED** under Decree-Law 11614/1969 as amended by **Law 296/2001** — non-Arab foreigners need **Council of Ministers (Cabinet) prior authorization via Decree**, capped at **3,000 m² nationally** per individual, with a **cumulative national 3% cap** (and per-district 3% cap) on total foreign ownership; mandatory **5-year build/develop deadline** post-purchase. **Beirut Central District (Solidere)** sits under a separate, more permissive regime. Lebanon is also in the **5th–7th year of one of the world's three worst economic crises since the mid-19th century** (World Bank framing): banking system effectively collapsed Oct 2019, mortgage market frozen, **de-facto USD-dollarization** (~80%+ of property transactions in fresh USD cash outside the banking system); **LBP devalued in two steps — 1 Feb 2023 (1,507.5 → 15,000 LBP/USD) then early/Mar 2024 (15,000 → 89,500 LBP/USD)** where it has remained through 2026-05 (2026-05-27 verified, source BDL + BLOMINVEST BRITE FX series + Trade.gov). **2024 Israel–Hezbollah war (Sep–Nov 2024)** caused extensive damage in South Lebanon + Bekaa + Beirut SE suburbs (Dahieh) and was followed by a Nov 2024 ceasefire. **BDL Governor Karim Souaid** appointed by Cabinet 27 Mar 2025 (took office 4 Apr 2025) — first permanent Governor since Riad Salameh's exit on 31 Jul 2023 (Salameh in detention since 3 Sep 2024 on financial-misconduct charges; Wassim Mansouri served as Acting Governor in the interim). The Aug 2020 Beirut Port explosion (~218 deaths, ~7,000 injured, ~300k displaced) reconstruction is ongoing.
+ISO2: `lb`. Status: ✅ Fully populated (researched 2026-04 / 2026-05). Foreign-buyer regime: **HEAVILY RESTRICTED** under Decree-Law 11614/1969 as amended by **Law 296/2001** — every non-Lebanese buyer, Arab nationals included, needs **Council of Ministers (Cabinet) prior authorization via Decree**, except for built property or building land of up to **3,000 m² in total nationally** per individual, with a **cumulative national 3% cap** (and per-district 3% cap, 10% in Beirut) on total foreign ownership; mandatory **5-year build/develop deadline** post-purchase. **Beirut Central District (Solidere)** sits under a separate, more permissive regime. Lebanon is also in the **5th–7th year of one of the world's three worst economic crises since the mid-19th century** (World Bank framing): banking system effectively collapsed Oct 2019, mortgage market frozen, **de-facto USD-dollarization** (~80%+ of property transactions in fresh USD cash outside the banking system); **LBP devalued in two steps — 1 Feb 2023 (1,507.5 → 15,000 LBP/USD) then early/Mar 2024 (15,000 → 89,500 LBP/USD)** where it has remained through 2026-05 (2026-05-27 verified, source BDL + BLOMINVEST BRITE FX series + Trade.gov). **2024 Israel–Hezbollah war (Sep–Nov 2024)** caused extensive damage in South Lebanon + Bekaa + Beirut SE suburbs (Dahieh) and was followed by a Nov 2024 ceasefire. **BDL Governor Karim Souaid** appointed by Cabinet 27 Mar 2025 (took office 4 Apr 2025) — first permanent Governor since Riad Salameh's exit on 31 Jul 2023 (Salameh in detention since 3 Sep 2024 on financial-misconduct charges; Wassim Mansouri served as Acting Governor in the interim). The Aug 2020 Beirut Port explosion (~218 deaths, ~7,000 injured, ~300k displaced) reconstruction is ongoing.
 
 > **🇱🇧 LEAD WARNING — read before any other section.** Three structural realities dominate any Lebanese real-estate decision:
-> (1) **Foreign-ownership Decree-Law 11614/1969 + Law 296/2001**: Cabinet authorization REQUIRED for non-Arab foreigners; max 3,000 m² nationally per individual; cumulative national 3% cap; 5-year build/develop-or-forfeit clause. Misreading these voids title and may forfeit deposit (`https://www.pcm.gov.lb/`, `https://www.finance.gov.lb/`).
+> (1) **Foreign-ownership Decree-Law 11614/1969 + Law 296/2001**: Cabinet authorization REQUIRED for every non-Lebanese buyer above 3,000 m² in total nationally, and at any size for land that is neither built nor building land; cumulative national 3% cap; 5-year build/develop-or-forfeit clause. Misreading these voids title and may forfeit deposit (`https://www.pcm.gov.lb/`, `https://www.finance.gov.lb/`).
 > (2) **2019–2026 banking crisis**: Lebanese banks effectively collapsed Oct 2019; pre-2019 USD deposits ("Lollars") locked under BDL Circular 158 / 161 + ongoing informal capital controls; mortgages essentially frozen; foreign buyers transact in **fresh USD cash** outside the banking system. Confirm fresh-vs-Lollar status of any USD shown by the seller (`https://www.bdl.gov.lb/`).
 > (3) **2024 war damage + cumulative geopolitical risk**: 2024 Israel–Hezbollah war damaged S Lebanon, Bekaa, Beirut Dahieh; Nov 2024 ceasefire holds (verify currency); Aug 2020 Beirut Port explosion zone reconstruction ongoing; political vacuum closed Jan 2025 with Joseph Aoun presidency after 2-year void. Always retain an independent Lebanese advocate (`محامي عقاري`) — never use the developer's lawyer.
 
@@ -20,7 +20,7 @@ ISO2: `lb`. Status: ✅ Fully populated (researched 2026-04 / 2026-05). Foreign-
   - **Online services**: partial digitization; full title abstracts typically pulled at the regional cadastre office. Source: Ministry of Finance cadastre directorate `https://www.finance.gov.lb/`.
 - **Major reforms / regulatory landscape** (verify date-stamps in `shared/regulatory-watch.md`):
   - **Decree-Law 11614/1969** — base foreign-ownership regime; multiple subsequent amendments.
-  - **Law 296/2001** — most consequential amendment: **3,000 m² national cap** per non-Arab foreign individual; cumulative 3% national + per-district caps; 5-year build/develop deadline; Cabinet-by-Decree authorization mandatory.
+  - **Law 296/2001** — most consequential amendment: one rule for all non-Lebanese buyers, ending the separate treatment of Arab nationals; Cabinet-by-Decree authorization, except up to **3,000 m² in total nationally** of built property or building land; cumulative 3% national + per-district caps; 5-year build/develop deadline.
   - **Banking crisis 2019–2026** — BDL Circulars 151 / 158 / 161 + ongoing informal capital controls; "Lollar" haircuts; mortgage market essentially frozen; no formal IMF program agreed as of 2026-05.
   - **LBP two-step devaluation 2023–2024**: 1 Feb 2023 (1,507.5 → 15,000 LBP/USD), then early/Mar 2024 (15,000 → 89,500 LBP/USD); Sayrafa platform 2022–2023 transition (2026-05-27 verified, source BDL + BLOMINVEST BRITE).
   - **BDL Governor transition 2023–2025**: Riad Salameh's 30-yr tenure ended 31 Jul 2023 (in detention since 3 Sep 2024 on financial-misconduct charges); Wassim Mansouri served as Acting Governor; **Karim Souaid appointed Governor 27 Mar 2025** by Cabinet (17 of 24 ministerial votes), officially took office 4 Apr 2025 — first permanent Governor since Salameh, reform-mandated on AML + anti-terror finance + currency stabilization (2026-05-27 verified, source The National 27 Mar 2025 + UPI 4 Apr 2025 + Al Jazeera 30 Mar 2025).
@@ -38,21 +38,21 @@ ISO2: `lb`. Status: ✅ Fully populated (researched 2026-04 / 2026-05). Foreign-
 
 ### Decree-Law 11614/1969 + Law 296/2001 — core regime
 
-Under **Decree-Law 11614/1969** as amended by **Law 296/2001**, real estate acquisition by **non-Arab foreigners** requires **prior Council of Ministers (Cabinet) authorization issued via Decree**. Without the Decree, the transaction is null, the title cannot be registered at the cadastre, and the deposit is at risk. Source: Council of Ministers (PCM) `https://www.pcm.gov.lb/`; Ministry of Finance cadastre directorate `https://www.finance.gov.lb/`.
+Under **Decree-Law 11614/1969** as amended by **Law 296/2001**, real estate acquisition by **any non-Lebanese person**, Arab nationals included, requires **prior Council of Ministers (Cabinet) authorization issued via Decree**. The main exception is built property or building land of up to **3,000 m² in total across Lebanon**, which needs no licence; a person without a nationality issued by a recognised state, or whose purchase would conflict with the constitution's rejection of permanent settlement (applied to Palestinians), cannot buy at all ([art. 1](https://lpdc.gov.lb/rights/property-ownership)). Where the Decree is needed and missing, the transaction is null, the title cannot be registered at the cadastre, and the deposit is at risk. Sources: [Ministry of Finance](https://www.finance.gov.lb/en-us/Finance/Rep-Pub/DRI-MOF/Sovereign%20and%20Investment%20Reports/Investment%20Climate%20in%20Lebanon.pdf); [IDAL](https://investinlebanon.gov.lb/Content/uploads/Legal_Framework_for_Ownership_of_Land_in_Lebanon.pdf).
 
 | Limit | Threshold | Notes |
 |---|---|---|
-| **Maximum aggregate area per non-Arab foreign individual nationally** | **3,000 m²** | Across all Lebanese territory; combined plot + building footprint. Family-aggregated in some readings — verify with cadastre directorate |
+| **Licence-free aggregate area per non-Lebanese individual nationally** | **3,000 m²** | Built property or building land, added up across all Lebanese territory; spouses and minor children count as one person. A Cabinet Decree is needed above it |
 | **Cumulative national cap (all foreign owners aggregated)** | **3% of total Lebanese territory** | Once reached, further foreign acquisitions paused pending Cabinet review |
-| **Per-district (caza/qadaa) cap** | **3% of district area** typical | Geographic dispersion constraint; some districts already near cap |
-| **Build / develop deadline** | **5 years** from registration | Foreigner must build or develop the property within 5 yrs or face forced sale / confiscation procedures (verify currency of enforcement) |
+| **Per-district (caza/qadaa) cap** | **3% of district area** (10% in Beirut) | Geographic dispersion constraint; some districts already near cap |
+| **Build / develop deadline** | **5 years** from registration | Foreigner must build or develop the property within 5 yrs or face forced sale / confiscation procedures (verify currency of enforcement); [Law 77 of 27 Nov 2026](https://pcm.gov.lb/wp-content/uploads/2026/12/gz2026-j52-n77.pdf) extends the deadlines in art. 11 of the Decree-Law by five years, expired ones included |
 | **Beirut Central District (Solidere zone)** | **More permissive separate regime** | Foreign ownership allowed more freely under Solidere's master-plan framework; verify with Solidere SAL `https://www.solidere.com/` and cadastre directorate |
-| **Arab nationals (Arab League members)** | **Largely treated equivalent to Lebanese** | Subject to bilateral arrangements + reciprocity; some restrictions still apply, e.g., border zones |
+| **Arab nationals (Arab League members)** | **Same rule as other non-Lebanese buyers** | Law 296/2001 ended their separate threshold (5,000 m² without approval) |
 | **Border zones + military / strategic zones** | **Forbidden** to non-Lebanese without special-case Cabinet approval | Title void if attempted |
 
 (Source: PCM `https://www.pcm.gov.lb/`; Ministry of Finance `https://www.finance.gov.lb/`; verify current numerical thresholds and procedural details with the cadastre directorate before contracting — Cabinet decisions adjust these.)
 
-### The Cabinet authorization process (non-Arab foreign buyer)
+### The Cabinet authorization process (above 3,000 m², or land that is not building land)
 
 1. **Pre-contract due diligence**: title abstract from cadastre directorate; confirm property is outside forbidden zones; verify 3% per-district cap is not breached.
 2. **Application to Cabinet**: filed via the cadastre directorate; supporting documents include passport copy, source-of-funds (AML), property identification triplet, intended use declaration, build-plan undertaking.
@@ -60,7 +60,7 @@ Under **Decree-Law 11614/1969** as amended by **Law 296/2001**, real estate acqu
 4. **Cabinet Decree issued**: published in the Official Gazette (Al-Jarida Al-Rasmiyya `https://www.pcm.gov.lb/Pages/RecentActivity.aspx`).
 5. **Registration at regional cadastre**: Decree presented + transaction registered + 5-year build/develop clock starts.
 
-**Practical timing**: factor **9–24 months** from offer to clean title for non-Arab foreign buyers; conditional sale contracts (with cancellation/refund clauses if Cabinet authorization is denied) are standard practice. Always retain an independent Lebanese advocate to draft the conditional clauses.
+**Practical timing**: factor **9–24 months** from offer to clean title where a Cabinet Decree is needed; conditional sale contracts (with cancellation/refund clauses if Cabinet authorization is denied) are standard practice. Always retain an independent Lebanese advocate to draft the conditional clauses.
 
 ### Beirut Central District (Solidere) — separate regime
 
@@ -102,7 +102,7 @@ Source: Banque du Liban (BDL) `https://www.bdl.gov.lb/`; Association of Banks in
 ### Buyer due diligence — minimum checklist
 
 1. **Cadastre directorate title abstract (إخراج قيد عقاري + كشف عقاري)** — verify ownership chain, encumbrances (`الرهونات` mortgages, `الحجوزات` attachments, easements). Pull at the regional cadastre office. Source: `https://www.finance.gov.lb/`.
-2. **Cabinet authorization Decree (non-Arab foreigners)** — copy of the published Decree (Official Gazette) authorizing the specific transaction. Without this, title cannot be registered.
+2. **Cabinet authorization Decree (non-Lebanese buyers above 3,000 m² or of land that is not building land)** — copy of the published Decree (Official Gazette) authorizing the specific transaction. Without this, title cannot be registered.
 3. **Plot identifier triplet match** — verify Property Number + Lot + Cadastral Zone against deed and survey map.
 4. **Survey extract (مخطط مساحي)** — confirm boundaries; commission a licensed surveyor for plot/villa purchases.
 5. **Building permit + occupancy certificate (رخصة بناء + شهادة إشغال)** — issued by the local municipality (Beirut Municipality `https://www.beirutmunicipality.gov.lb/` ❌ DEPRECATED — dead on 2026-10-21; verify with Beirut Municipality (بلدية بيروت) for Beirut; relevant baladiya elsewhere).
@@ -263,7 +263,7 @@ For a 250 m² villa in Broummana (Mount Lebanon) at ~USD 18,000 assessed annual 
 | **Stamp duty** | **0.4%** | Standard transaction stamp duty |
 | **Lawyer fees (independent)** | **1–3%** of price typical | Foreign buyer should always retain independent counsel |
 | **Brokerage** | **2–5%** typical (often split, sometimes seller-paid only) | Negotiable |
-| **Cabinet authorization fees (non-Arab foreigners)** | Variable nominal + processing fees | Specific to the Decree-issuance process |
+| **Cabinet authorization fees (where a Decree is needed)** | Variable nominal + processing fees | Specific to the Decree-issuance process |
 | **AML / KYC processing** | nominal flat fees | Bank-side and cadastre-side |
 
 **Total foreign-buyer transaction cost**: est. **~7–10% of price** (or **~9–13%** if Cabinet authorization route + full lawyer involvement) — broadly comparable to Jordan and Egypt at the higher end.
@@ -462,7 +462,7 @@ This is the **dominant risk dimension** for Lebanese real estate in 2026.
 | Document | Required because | Notes |
 |---|---|---|
 | **Cadastre directorate title abstract (إخراج قيد عقاري)** | Verify ownership chain | At regional cadastre office |
-| **Cabinet Decree (non-Arab foreign buyer)** | Confirm legal eligibility | Official Gazette publication |
+| **Cabinet Decree (non-Lebanese buyer above 3,000 m² or of land that is not building land)** | Confirm legal eligibility | Official Gazette publication |
 | **Building permit + occupancy certificate (رخصة بناء + شهادة إشغال)** | Legal building | At municipality |
 | **Real estate tax clearance (مخالصة)** | No outstanding annual tax | At municipality + MoF |
 | **Utility clearances** (EDL electricity, water, telecom) | No outstanding bills | At signing |
@@ -550,7 +550,7 @@ This is a **distinctive Lebanese quirk**. Even properties with mains EDL connect
 | **Registration Fee** | 5.8% of declared price | Cadastre directorate |
 | **Notary fees** | 0.6–1% | Sliding scale |
 | **Stamp duty** | 0.4% | — |
-| **Cabinet authorization processing (non-Arab)** | nominal + ~6–18 mo timeline | Decree pathway |
+| **Cabinet authorization processing (where a Decree is needed)** | nominal + ~6–18 mo timeline | Decree pathway |
 | **Total foreign-buyer transaction cost** | **~7–10% of price** (or 9–13% with full Cabinet route) | — |
 | **Annual Built Property Tax (residential, Beirut)** | USD 200–2,500 typical | Sliding 4–14% of assessed annual rental value |
 | Building inspection (independent) | USD 300–1,500 | Critical for post-2020 + post-2024 zones |
@@ -584,7 +584,7 @@ This is a **distinctive Lebanese quirk**. Even properties with mains EDL connect
 
 ## Caveats unique to LB (HEAVY — read all)
 
-- **Decree-Law 11614/1969 + Law 296/2001 cap structure**: 3,000 m² national per non-Arab foreigner, cumulative national 3% cap, per-district 3% cap, mandatory Cabinet Decree, 5-year build/develop deadline. These caps are not negotiable and the deposit is at risk if a transaction proceeds without authorization.
+- **Decree-Law 11614/1969 + Law 296/2001 cap structure**: Cabinet Decree for any non-Lebanese buyer above 3,000 m² in total nationally or of land that is not building land, cumulative national 3% cap, per-district 3% cap (10% in Beirut), 5-year build/develop deadline. These caps are not negotiable and the deposit is at risk if a transaction proceeds without a Decree it needs.
 - **Cabinet authorization timelines 6–18 months** typical (longer during political vacuums) — build conditional clauses into the contract.
 - **Banking crisis 2019–2026**: pre-2019 USD deposits ("Lollars") are NOT equivalent to fresh USD; haircuts apply; verify currency-class of any USD shown by counterparty in writing.
 - **Mortgage market essentially frozen** — foreign buyers transact in fresh USD cash; arrange home-country financing if needed.
@@ -646,8 +646,8 @@ This is a **distinctive Lebanese quirk**. Even properties with mains EDL connect
 
 ## Quirks to know
 
-- **Cabinet Decree mandatory for non-Arab foreigners**: 6–18 months typical processing; conditional sale clauses standard.
-- **3,000 m² national cap + 3% cumulative national + 3% per-district**: a hard structural ceiling on foreign aggregate ownership.
+- **Cabinet Decree mandatory for non-Lebanese buyers above 3,000 m² or of land that is not building land**: 6–18 months typical processing; conditional sale clauses standard.
+- **3% cumulative national + 3% per-district caps (10% in Beirut)**: a hard structural ceiling on foreign aggregate ownership.
 - **5-year build/develop deadline**: forfeiture risk; foreign buyers should align purchase with development plan.
 - **Solidere BCD separate regime**: more permissive; verify per-parcel master-plan compliance.
 - **Plot identifier triplet** (Property + Lot + Cadastral Zone): always verify all three.
@@ -725,4 +725,4 @@ This is a **distinctive Lebanese quirk**. Even properties with mains EDL connect
 
 **Researched by**: Sonnet 4.6 + Opus 4.7 (parallel-subagent batch, 2026-05)
 
-**Notes**: Foreign-buyer regime is among MENA's most restrictive — Decree-Law 11614/1969 as amended by Law 296/2001 caps non-Arab foreign individuals at **3,000 m² nationally**, layered with a **cumulative national 3% cap** plus **per-district (caza) 3% cap**, mandatory **Council of Ministers Cabinet Decree** authorization (6–18 months typical processing, longer during political vacuums), and a **5-year build/develop deadline** with forfeiture risk. **Beirut Central District (Solidere) sits under a separate, more permissive regime**. The **2019–2026 banking crisis** (one of the world's three worst since the mid-19th century per World Bank framing) has effectively frozen the mortgage market and produced **de-facto USD dollarization** — ~80%+ of property transactions are in fresh USD cash outside the banking system, and the fresh-USD vs. Lollar distinction is the single most consequential post-2019 financial-literacy item. The **LBP devalued in two steps — 1 Feb 2023 (1,507.5 → 15,000) then early/Mar 2024 (15,000 → 89,500 LBP/USD)** after hyperinflationary devaluation; pre-2023 LBP figures are not directly comparable. **2024 Israel–Hezbollah war (Sep–Nov 2024)** caused extensive damage in S Lebanon, Bekaa, and Beirut SE suburbs (Dahieh) — Nov 2024 ceasefire holds (verify currency); independent post-2024 structural assessment is mandatory in affected zones. **Aug 2020 Beirut Port explosion** reconstruction is ongoing in the ~3 km blast radius (Mar Mikhael, Gemmayzeh, Karantina, eastern Achrafieh, parts of BCD). **Joseph Aoun presidency (Jan 2025)** closed the most recent 2-year political vacuum but chronic governance dysfunction can pause Cabinet decisions including foreign-buyer Decrees. EDL electricity supply is only 3–12 hr/day, making private generator subscription (USD 80–250+/month in Beirut) a mandatory recurring cost; water rationing (1–4 days/week mains supply) makes rooftop tank capacity a critical liveability item. The ~13M-strong **Lebanese diaspora (Mahjar)** — far larger than the ~5.5M domestic resident population — is the dominant foreign-buyer cohort and the structural demand floor under Beirut + Mount Lebanon + Byblos + diaspora-second-home districts.
+**Notes**: Foreign-buyer regime is among MENA's most restrictive — Decree-Law 11614/1969 as amended by Law 296/2001 lets any non-Lebanese individual hold up to **3,000 m² nationally** of built property or building land without a licence, layered with a **cumulative national 3% cap** plus **per-district (caza) 3% cap** (10% in Beirut), mandatory **Council of Ministers Cabinet Decree** authorization for anything beyond that (6–18 months typical processing, longer during political vacuums), and a **5-year build/develop deadline** with forfeiture risk. **Beirut Central District (Solidere) sits under a separate, more permissive regime**. The **2019–2026 banking crisis** (one of the world's three worst since the mid-19th century per World Bank framing) has effectively frozen the mortgage market and produced **de-facto USD dollarization** — ~80%+ of property transactions are in fresh USD cash outside the banking system, and the fresh-USD vs. Lollar distinction is the single most consequential post-2019 financial-literacy item. The **LBP devalued in two steps — 1 Feb 2023 (1,507.5 → 15,000) then early/Mar 2024 (15,000 → 89,500 LBP/USD)** after hyperinflationary devaluation; pre-2023 LBP figures are not directly comparable. **2024 Israel–Hezbollah war (Sep–Nov 2024)** caused extensive damage in S Lebanon, Bekaa, and Beirut SE suburbs (Dahieh) — Nov 2024 ceasefire holds (verify currency); independent post-2024 structural assessment is mandatory in affected zones. **Aug 2020 Beirut Port explosion** reconstruction is ongoing in the ~3 km blast radius (Mar Mikhael, Gemmayzeh, Karantina, eastern Achrafieh, parts of BCD). **Joseph Aoun presidency (Jan 2025)** closed the most recent 2-year political vacuum but chronic governance dysfunction can pause Cabinet decisions including foreign-buyer Decrees. EDL electricity supply is only 3–12 hr/day, making private generator subscription (USD 80–250+/month in Beirut) a mandatory recurring cost; water rationing (1–4 days/week mains supply) makes rooftop tank capacity a critical liveability item. The ~13M-strong **Lebanese diaspora (Mahjar)** — far larger than the ~5.5M domestic resident population — is the dominant foreign-buyer cohort and the structural demand floor under Beirut + Mount Lebanon + Byblos + diaspora-second-home districts.
