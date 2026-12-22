@@ -106,6 +106,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): San Marino buyer permit returns, Irish Finance Act signed ([#759](https://github.com/soreavis/property-deep-dive/pull/759)) — by @soreavis
 
+- fix(source-audit): Lebanon's licence covers Arab buyers, and other fixes ([#760](https://github.com/soreavis/property-deep-dive/pull/760)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
