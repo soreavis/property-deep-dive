@@ -108,6 +108,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(source-audit): Lebanon's licence covers Arab buyers, and other fixes ([#760](https://github.com/soreavis/property-deep-dive/pull/760)) — by @soreavis
 
+- fix(regwatch): AySA sale completed, Kyoto Prefecture drafts minpaku rule ([#761](https://github.com/soreavis/property-deep-dive/pull/761)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
