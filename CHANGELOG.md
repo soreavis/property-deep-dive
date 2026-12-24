@@ -110,6 +110,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): AySA sale completed, Kyoto Prefecture drafts minpaku rule ([#761](https://github.com/soreavis/property-deep-dive/pull/761)) — by @soreavis
 
+- fix(regwatch): Portugal's OE2027 promulgated, 10% rent rate to end ([#763](https://github.com/soreavis/property-deep-dive/pull/763)) — by @soreavis
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
