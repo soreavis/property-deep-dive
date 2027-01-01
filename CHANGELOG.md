@@ -112,6 +112,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - fix(regwatch): Portugal's OE2027 promulgated, 10% rent rate to end ([#763](https://github.com/soreavis/property-deep-dive/pull/763)) — by @soreavis
 
+- chore(deps): bump the actions-minor-patch group with 5 updates ([#770](https://github.com/soreavis/property-deep-dive/pull/770)) — by @dependabot[bot]
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
