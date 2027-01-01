@@ -114,6 +114,8 @@ When a release ends a programme (golden visa scrapped, NHR-style regime closed),
 
 - chore(deps): bump the actions-minor-patch group with 5 updates ([#770](https://github.com/soreavis/property-deep-dive/pull/770)) — by @dependabot[bot]
 
+- chore(deps): bump the pip-minor-patch group across 2 directories with 2 updates ([#771](https://github.com/soreavis/property-deep-dive/pull/771)) — by @dependabot[bot]
+
 ## [2026.12.0] - 2026-12-01
 
 ### Fixed
